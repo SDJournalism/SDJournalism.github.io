@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:02:24.554Z",
+  "generatedAt": "2026-12-02T09:38:50.541Z",
   "teams": {
     "Arsenal": [
       "W",
@@ -44,11 +44,11 @@
       "L"
     ],
     "Coventry City": [
-      "L",
       "W",
       "L",
       "W",
-      "L"
+      "L",
+      "W"
     ],
     "Crystal Palace": [
       "L",
@@ -80,10 +80,10 @@
     ],
     "Ipswich Town": [
       "D",
+      "L",
+      "L",
       "D",
-      "L",
-      "L",
-      "D"
+      "L"
     ],
     "Leeds United": [
       "D",
