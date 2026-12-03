@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-02T09:38:50.541Z",
+  "generatedAt": "2026-12-03T14:01:35.573Z",
   "teams": {
     "Arsenal": [
       "W",
-      "W",
+      "D",
       "D",
       "D",
       "D"
     ],
     "Aston Villa": [
-      "L",
       "D",
       "D",
       "L",
-      "D"
+      "D",
+      "W"
     ],
     "Bournemouth": [
       "W",
       "W",
       "W",
       "W",
-      "W"
+      "D"
     ],
     "Brentford": [
-      "D",
       "W",
       "L",
       "W",
-      "W"
+      "W",
+      "D"
     ],
     "Brighton & Hove Albion": [
-      "L",
       "W",
       "W",
       "L",
-      "L"
+      "L",
+      "D"
     ],
     "Chelsea": [
-      "L",
       "W",
       "L",
       "L",
-      "L"
+      "L",
+      "W"
     ],
     "Coventry City": [
       "W",
@@ -58,11 +58,11 @@
       "L"
     ],
     "Everton": [
-      "L",
       "W",
       "W",
       "L",
-      "D"
+      "D",
+      "L"
     ],
     "Fulham": [
       "W",
@@ -73,10 +73,10 @@
     ],
     "Hull City": [
       "D",
-      "D",
       "L",
       "W",
-      "W"
+      "W",
+      "D"
     ],
     "Ipswich Town": [
       "D",
@@ -86,52 +86,52 @@
       "L"
     ],
     "Leeds United": [
-      "D",
       "L",
       "W",
       "W",
-      "W"
+      "W",
+      "L"
     ],
     "Liverpool": [
-      "L",
       "W",
       "W",
       "W",
-      "D"
+      "D",
+      "W"
     ],
     "Manchester City": [
-      "W",
       "L",
       "D",
       "D",
-      "D"
+      "D",
+      "W"
     ],
     "Manchester United": [
-      "W",
       "D",
       "L",
       "D",
+      "L",
       "L"
     ],
     "Newcastle United": [
-      "W",
       "L",
       "D",
       "D",
+      "W",
       "W"
     ],
     "Nottingham Forest": [
-      "D",
       "L",
       "W",
       "L",
-      "W"
+      "W",
+      "D"
     ],
     "Sunderland": [
-      "D",
       "L",
       "W",
       "D",
+      "L",
       "L"
     ],
     "Tottenham Hotspur": [
@@ -152,8 +152,8 @@
       "W",
       "W",
       "W",
-      "W",
-      "L"
+      "L",
+      "W"
     ],
     "Barcelona": [
       "W",
