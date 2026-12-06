@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T14:50:09.540Z",
+  "generatedAt": "2026-12-06T23:45:20.092Z",
   "teams": {
     "Arsenal": [
-      "W",
+      "D",
       "D",
       "D",
       "D",
@@ -59,16 +59,16 @@
     ],
     "Everton": [
       "W",
-      "W",
       "L",
       "D",
-      "L"
+      "L",
+      "D"
     ],
     "Fulham": [
       "D",
       "D",
-      "D",
       "L",
+      "D",
       "D"
     ],
     "Hull City": [
@@ -114,11 +114,11 @@
       "W"
     ],
     "Newcastle United": [
-      "L",
       "D",
       "D",
       "W",
-      "W"
+      "W",
+      "L"
     ],
     "Nottingham Forest": [
       "W",
@@ -128,17 +128,17 @@
       "D"
     ],
     "Sunderland": [
-      "L",
       "W",
       "D",
       "L",
-      "L"
+      "L",
+      "W"
     ],
     "Tottenham Hotspur": [
-      "W",
       "L",
       "W",
       "W",
+      "D",
       "D"
     ],
     "PSG": [
@@ -151,9 +151,9 @@
     "Real Madrid": [
       "W",
       "W",
-      "W",
       "L",
-      "W"
+      "W",
+      "D"
     ],
     "Barcelona": [
       "W",
@@ -165,19 +165,19 @@
     "Borussia Dortmund": [
       "W",
       "W",
-      "W",
       "D",
-      "L"
+      "L",
+      "W"
     ],
     "Juventus": [
-      "L",
       "W",
       "D",
       "W",
-      "L"
+      "L",
+      "W"
     ],
     "AC Milan": [
-      "L",
+      "W",
       "W",
       "W",
       "W",
@@ -192,10 +192,10 @@
     ],
     "Ajax": [
       "W",
-      "W",
       "D",
       "W",
-      "D"
+      "D",
+      "W"
     ],
     "Porto": [
       "W",
