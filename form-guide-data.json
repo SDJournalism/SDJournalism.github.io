@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T19:34:56.564Z",
+  "generatedAt": "2026-12-10T11:47:16.493Z",
   "teams": {
     "Arsenal": [
       "D",
       "D",
       "D",
       "D",
-      "D"
+      "L"
     ],
     "Aston Villa": [
       "L",
@@ -94,9 +94,9 @@
     ],
     "Liverpool": [
       "W",
-      "W",
       "D",
       "W",
+      "L",
       "L"
     ],
     "Manchester City": [
@@ -150,10 +150,10 @@
     ],
     "Real Madrid": [
       "W",
-      "W",
       "L",
       "W",
-      "D"
+      "D",
+      "W"
     ],
     "Barcelona": [
       "W",
@@ -164,9 +164,9 @@
     ],
     "Borussia Dortmund": [
       "W",
-      "W",
       "D",
       "L",
+      "W",
       "W"
     ],
     "Juventus": [
@@ -201,8 +201,8 @@
       "W",
       "W",
       "W",
-      "W",
-      "D"
+      "D",
+      "W"
     ]
   }
 }
