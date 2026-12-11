@@ -222,14 +222,8 @@ ${THEME_INIT_SCRIPT}
 <meta name="twitter:description" content="${description}">
 <meta name="twitter:image" content="${imageUrl}">
 
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F6G9RSG4MN"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag("js", new Date());
-  gtag("config", "G-F6G9RSG4MN");
-</script>
+<!-- Cookie banner + Google Analytics (Analytics only loads after the visitor clicks Accept) -->
+<script src="../js/consent.js"></script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

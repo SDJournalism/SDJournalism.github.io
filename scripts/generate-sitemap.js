@@ -46,6 +46,7 @@ const STATIC_PAGES = [
   { loc: "/about.html", changefreq: "monthly", priority: "0.5" },
   { loc: "/contact.html", changefreq: "monthly", priority: "0.4" },
   { loc: "/faq.html", changefreq: "monthly", priority: "0.3" },
+  { loc: "/privacy.html", changefreq: "yearly", priority: "0.2" },
   { loc: "/field-notes.html", changefreq: "monthly", priority: "0.4" }
 ];
 

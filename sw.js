@@ -11,11 +11,11 @@
    a big visual change (new CSS, renamed images) and want to force
    every returning visitor's cached copy to clear out immediately
    instead of updating gradually, bump the number in CACHE_VERSION
-   below (e.g. "sd-journalism-v1" -> "sd-journalism-v2") and upload
+   below (e.g. "sd-journalism-v2" -> "sd-journalism-v2") and upload
    this file to GitHub. The old cache deletes itself automatically.
    ============================================================ */
 
-const CACHE_VERSION = "sd-journalism-v1";
+const CACHE_VERSION = "sd-journalism-v2";
 
 // The core set of files needed for the site shell to work offline.
 // Individual articles/Tactical Lab pages and images get added to
@@ -29,6 +29,8 @@ const CORE_ASSETS = [
   "./about.html",
   "./contact.html",
   "./faq.html",
+  "./privacy.html",
+  "./js/consent.js",
   "./saved.html",
   "./field-notes.html",
   "./offline.html",
