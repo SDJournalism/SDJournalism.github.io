@@ -6,7 +6,23 @@
   <atom:link href="https://sdjournalism.github.io/rss.xml" rel="self" type="application/rss+xml" />
   <description>Student Football Writer and Analyst -- match reports, tactical analysis and Tactical Lab breakdowns.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sun, 22 Nov 2026 22:20:11 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 22:41:00 GMT</lastBuildDate>
+  <item>
+    <title>Manchester City vs Chelsea Preview: Maresca Faces His Old Club as Alonso&apos;s Side Arrive With Momentum</title>
+    <link>https://sdjournalism.github.io/articles/58.html</link>
+    <guid isPermaLink="true">https://sdjournalism.github.io/articles/58.html</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Match Preview</category>
+    <description>Enzo Maresca faces Chelsea for the first time since leaving Stamford Bridge, with second-placed City winning just one of their last seven league games and Xabi Alonso&apos;s Chelsea arriving on back-to-back wins.</description>
+  </item>
+  <item>
+    <title>Tottenham 1-1 Arsenal: Gabriel Cancels Out Kudus Stunner as De Zerbi&apos;s Spurs Hold the Leaders</title>
+    <link>https://sdjournalism.github.io/articles/57.html</link>
+    <guid isPermaLink="true">https://sdjournalism.github.io/articles/57.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Match Report</category>
+    <description>Mohammed Kudus&apos;s acrobatic finish put Spurs ahead in the north London derby, but Gabriel headed in Declan Rice&apos;s free-kick to earn Arsenal a 1-1 draw. The leaders go four points clear, but it is their fifth draw in a row.</description>
+  </item>
   <item>
     <title>Scouting Report: Luca Williams-Barnett, the Spurs Teenager De Zerbi Compares to Lamine Yamal</title>
     <link>https://sdjournalism.github.io/articles/56.html</link>
@@ -230,22 +246,6 @@
     <pubDate>Sat, 22 Aug 2026 00:00:00 GMT</pubDate>
     <category>Analysis</category>
     <description>Arsenal&apos;s win over Coventry got the season started on Friday night -- here&apos;s what to expect from the eight Premier League fixtures still to come across the rest of the opening weekend, headlined by Andoni Iraola&apos;s first game in charge of Liverpool at Newcastle.</description>
-  </item>
-  <item>
-    <title>Carlos Baleba to Manchester United: Third Midfield Signing Nears Completion in Deal Worth Up to £65m</title>
-    <link>https://sdjournalism.github.io/articles/31.html</link>
-    <guid isPermaLink="true">https://sdjournalism.github.io/articles/31.html</guid>
-    <pubDate>Fri, 21 Aug 2026 00:00:00 GMT</pubDate>
-    <category>Analysis</category>
-    <description>Manchester United are closing in on a deal worth up to £65m for Brighton&apos;s Carlos Baleba, their third midfield signing of the summer. Here&apos;s where the deal stands, and why the Cameroon international may take time to make an impact.</description>
-  </item>
-  <item>
-    <title>Tottenham&apos;s Double Manchester City Swoop: Spurs Agree £85m Savinho Deal, Close In on Omar Marmoush</title>
-    <link>https://sdjournalism.github.io/articles/30.html</link>
-    <guid isPermaLink="true">https://sdjournalism.github.io/articles/30.html</guid>
-    <pubDate>Fri, 21 Aug 2026 00:00:00 GMT</pubDate>
-    <category>Analysis</category>
-    <description>Tottenham have agreed an £85m deal for Manchester City winger Savinho and are closing in on a second signing in Omar Marmoush, as Spurs pursue a double swoop on the champions to strengthen their attack.</description>
   </item>
 </channel>
 </rss>
