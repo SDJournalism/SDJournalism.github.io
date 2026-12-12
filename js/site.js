@@ -2352,7 +2352,7 @@ function initFormationLightbox() {
 initFormationLightbox();
 
 /* ============================================================
-   FORM GUIDE (Match Report pages only)
+   FORM GUIDE (Match Report and Match Preview pages)
    ------------------------------------------------------------
    Shows each of a match's two teams' real recent form -- their
    last 5 results across ALL competitions, not just what's been
@@ -2364,7 +2364,9 @@ initFormationLightbox();
    .github/workflows/update-form-guide.yml for how it's built.
 
    Runs automatically on every page; only actually does anything
-   on a Match Report page. If either team isn't in that data file
+   on a Match Report page (teams taken from the scoreline) or a
+   Match Preview page (teams taken from its "teams" list, home
+   team first, spelled exactly as in form-guide-data.json). If either team isn't in that data file
    yet (for example a cup match against a club the free data
    service doesn't track), the whole widget is simply skipped for
    that page rather than showing incomplete info.
@@ -2408,11 +2410,22 @@ function formGuideTeamHTML(teamName, results) {
     </div>`;
 }
 
+function formGuideTeams(item) {
+  // Match Reports: take the two teams from the scoreline.
+  if (item.type === "Match Report") return parseScoreline(item.scoreline);
+  // Match Previews have no scoreline yet, so use the article's
+  // "teams" list instead (home team first, e.g. ["Liverpool", "Leeds United"]).
+  if (item.type === "Match Preview" && Array.isArray(item.teams) && item.teams.length === 2) {
+    return { teamA: item.teams[0], teamB: item.teams[1] };
+  }
+  return null;
+}
+
 function initFormGuide() {
   const meta = getCurrentContentMeta();
-  if (!meta || meta.kind !== "article" || meta.item.type !== "Match Report") return;
+  if (!meta || meta.kind !== "article") return;
 
-  const parsed = parseScoreline(meta.item.scoreline);
+  const parsed = formGuideTeams(meta.item);
   if (!parsed) return;
 
   loadFormGuideData().then(data => {

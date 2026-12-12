@@ -239,7 +239,7 @@ const articles = [
     type: "Match Report",
     competition: "Premier League",
     date: "2026-12-06",
-    scoreline: "Tottenham 1-1 Arsenal",
+    scoreline: "Tottenham Hotspur 1-1 Arsenal",
     image: "images/spursarsenalreport.jpg",
     imageLink: "https://cartilagefreecaptain.sbnation.com/tottenham-hotspur-match-reports/75241/tottenham-hotspur-1-1-arsenal-north-london-derby-ends-in-unsatisfying-draw",
     imageCredit: "Photo: Cartilage Free Captain",
