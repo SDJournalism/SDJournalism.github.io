@@ -66,6 +66,179 @@
 
 const articles = [
   {
+    id: 61,
+    title: "Arsenal vs Bournemouth Preview: Arteta's Leaders Look to End a Six-Game Winless Run",
+    type: "Match Preview",
+    competition: "Premier League",
+    date: "2026-12-12",
+    scoreline: "",
+    kickoff: "2026-12-13T14:00:00+00:00",
+    image: "images/arsenalbournemouthpreview.jpg",
+    imageLink: "https://commons.wikimedia.org/wiki/File:West_Ham_United_v_Arsenal_F.C.,_16_April_2023_(l).jpg",
+    imageCredit: "Photo: Thomas Dahlstrøm Nielsen / Wikimedia Commons (CC BY-SA 4.0)",
+    excerpt: "Arsenal are still top of the Premier League but have gone six games without a win after losing 4-2 to Real Madrid, while Bournemouth arrive at the Emirates after back-to-back defeats to Hull and Viktoria Plzen.",
+    content: [
+      "Premier League leaders Arsenal host Bournemouth at the Emirates on Sunday, with kick-off at 2pm and the game live on Sky Sports Main Event (TV Guide, 2026). Mikel Arteta's side went into the weekend top of the table on 31 points, four points clear, while Bournemouth sit eighth (Goal, 2026).",
+      "Six games without a win",
+      "The worry for Arsenal is form. They have gone six matches without a win in all competitions (Goal, 2026), the first time that has happened since Arteta took charge (Dongqiudi, 2026).",
+      "The latest setback came in midweek, when Real Madrid won 4-2 at the Emirates in the Champions League. Madrid boss Jose Mourinho said afterwards that his team had exploited Arsenal's DNA (Sky Sports, 2026).",
+      "The problem is at the back as much as in attack. Arsenal have gone six games without a clean sheet as well as six without a win (Arseblog, 2026). In his press conference on Friday, Arteta rejected the idea that the run was down to bad luck and pointed to the standards his side set on the way to last season's title (Arseblog, 2026).",
+      "He also said the run should be faced with excitement rather than fear, calling difficult spells part of the journey that big teams go through, and said his desire to win the league again has only grown (Arseblog, 2026).",
+      "Saka close but not ready",
+      "Bukayo Saka will miss out again. He has missed Arsenal's last 11 matches since being injured against Bayern Munich in October, and Arteta said he is around a week to ten days away from training with the squad (Sports Mole, 2026). Asked how near the winger is to a return, Arteta said: \"It's quite close\" (Sports Mole, 2026).",
+      ">> \"It's quite close.\"",
+      "There was better news on Martin Zubimendi, who Arteta expects to be available (Sports Mole, 2026).",
+      "Bournemouth's bad week",
+      "Marco Rose's side arrive in north London after back-to-back defeats. They had gone 12 matches unbeaten until Hull City won 2-0 at the Vitality Stadium last Saturday, with Lucas Gourna-Douath and Mohamed Belloumi scoring (AFC Bournemouth, 2026). Rose called his side \"sloppy\" after that game (beIN SPORTS, 2026).",
+      "Things got worse on Thursday night. Bournemouth were trying to become the first club ever to win their first six games in a major European competition, but Viktoria Plzen beat them 3-2 in the Europa League (ESPN, 2026). Before that game Rose had warned: \"We need a top performance. We need to be ready and it's going to be difficult\" (AFC Bournemouth News, 2026). Afterwards, midfielder Lewis Cook said the team's lack of energy was \"massively disappointing\" (ESPN, 2026).",
+      "Rose will also have to cope without Alex Toth and Juanlu Sanchez, who are both out injured (Yahoo Sports, 2026). They also had the later midweek game, on Thursday night.",
+      "Head-to-head",
+      "Bournemouth will take confidence from recent trips to this ground. They have won on each of their last two league visits to the Emirates (Goal, 2026).",
+      "What to expect",
+      "On paper this is a good chance for Arsenal to end the run. They are at home, they are top of the league, and Bournemouth have lost their last two games. But Arsenal have not kept a clean sheet in six matches, and Bournemouth have already shown that they can win at the Emirates.",
+      "If Arsenal win, the talk of a crisis will quieten down. If they slip again, the chasing pack will have a real chance to close the gap at the top before Christmas."
+    ],
+    sources: [
+      {
+        label: "TV Guide -- Arsenal vs Bournemouth: TV Channel, Kick-Off Time & Live Coverage",
+        url: "https://www.tvguide.co.uk/sport/football/fixtures/arsenal-vs-bournemouth-20261213-e5ac0dfc5b"
+      },
+      {
+        label: "Goal -- Arsenal vs AFC Bournemouth Premier League preview: Bruised Gunners welcome wounded Cherries",
+        url: "https://www.goal.com/en/news/arsenal-afc-bournemouth-premier-league-preview/bltc2ace775d393a2dc"
+      },
+      {
+        label: "Dongqiudi -- Arsenal lose 4-2 to Real Madrid, first six-game winless run under Arteta",
+        url: "https://m.dongqiudi.com/en/news/386074"
+      },
+      {
+        label: "Sky Sports -- Arsenal 2-4 Real Madrid: Jose Mourinho says his team exploited Arsenal's DNA as Jude Bellingham praises manager masterclass",
+        url: "https://www.skysports.com/football/news/13622142/arsenal-2-4-real-madrid-jose-mourinho-says-his-team-exploited-arsenals-dna-as-jude-bellingham-praises-manager-masterclass"
+      },
+      {
+        label: "Arseblog -- Arteta talks winless run, defensive standards, Konsa sub",
+        url: "https://arseblog.news/2026/12/arteta-talks-winless-run-defensive-standards-konsa-sub/"
+      },
+      {
+        label: "Sports Mole -- Arteta provides \"quite close\" Saka injury update before Arsenal host Bournemouth",
+        url: "https://www.sportsmole.co.uk/football/arsenal/injury-news/news/arteta-provides-quite-close-saka-injury-update-before-arsenal-host-bournemouth_611010.html"
+      },
+      {
+        label: "AFC Bournemouth -- Tigers end Cherries' record-breaking unbeaten run",
+        url: "https://www.afcb.co.uk/news/2026/december/05/match-report-v-hull-city"
+      },
+      {
+        label: "AFC Bournemouth News -- Rose motivated by prospect of making European history",
+        url: "https://www.afcb.co.uk/news/2026/december/09/rose-european-record-can-be-a-motivation-for-us"
+      },
+      {
+        label: "beIN SPORTS -- Bournemouth 'sloppy' in defeat to Hull, laments Rose",
+        url: "https://www.beinsports.com/en-us/soccer/premier-league/articles/bournemouth-sloppy-in-defeat-to-hull-laments-rose-2026-12-05"
+      },
+      {
+        label: "ESPN -- Bournemouth fall short of best-ever European start: 'Massively disappointing'",
+        url: "https://www.espn.com/soccer/story/_/id/50746457/bournemouth-uefa-europa-league-viktoria-plzen-record-europe"
+      },
+      {
+        label: "Yahoo Sports -- Arsenal XI vs Bournemouth: Confirmed team news, predicted lineup, injury latest",
+        url: "https://sports.yahoo.com/articles/arsenal-xi-vs-bournemouth-confirmed-115519888.html"
+      }
+    ],
+    featured: false,
+    players: [
+      "Bukayo Saka"
+    ],
+    teams: [
+      "Arsenal",
+      "AFC Bournemouth"
+    ]
+  },
+  {
+    id: 62,
+    title: "Coventry City vs Aston Villa Preview: Lampard and Emery Meet in the First League Clash for 25 Years",
+    type: "Match Preview",
+    competition: "Premier League",
+    date: "2026-12-12",
+    scoreline: "",
+    kickoff: "2026-12-13T16:30:00+00:00",
+    image: "images/coventryvillapreview.jpg",
+    imageLink: "https://commons.wikimedia.org/wiki/File:St._Louis_City_vs_Aston_Villa_(Jul_2025)_04.jpg",
+    imageCredit: "Photo: u/reepers_hellcat / Wikimedia Commons (CC BY 4.0)",
+    excerpt: "Coventry host Aston Villa in the clubs' first league meeting in 25 years, with Villa four points better off after a late comeback against Crystal Palace and Lampard's side shaking off a chaotic afternoon at Old Trafford.",
+    content: [
+      "Coventry City host Aston Villa on Sunday, with kick-off at 4.30pm (Aston Villa, 2026). It is the first league meeting between the two clubs in 25 years (Particle, 2026).",
+      "There is little between the sides in the table. Unai Emery's Villa are 11th with 19 points from 14 games, while Frank Lampard's Coventry are 14th on 15 points (The Analyst, 2026).",
+      "Villa's dramatic week",
+      "Villa arrive after a busy few days. Last Saturday they came from 3-0 down to draw 3-3 with Crystal Palace (Yahoo Sports, 2026), with Ibrahim Mbaye scoring a late equaliser (The False 9, 2026). On Tuesday they drew 1-1 with Paris Saint-Germain in the Champions League (Aston Villa News, 2026).",
+      "Emery has an almost fully fit squad to choose from. Matteo Ruggeri and Brian Madjo are both available, and Amadou Onana, who is aiming to return in the spring from a long-term knee injury, is the only absentee (Aston Villa, 2026).",
+      "Ruggeri's return is a boost after a long lay-off. \"He's progressing very well, working with the team the last two weeks after a long time,\" Emery said (Aston Villa, 2026).",
+      "Coventry and the Old Trafford chaos",
+      "Coventry lost 3-1 at Manchester United last Saturday. Matheus Cunha scored twice and Bruno Fernandes added a third, with Jack Rudoni scoring a penalty for Coventry (ESPN, 2026). That game was heavily delayed amid fan protests, and Lampard has confirmed that his club will be taking the matter to the Premier League.",
+      "\"The club are putting together a dossier on what happened from our point of view, which will go to the Premier League, and I've moved my energy on,\" he said (Goal, 2026).",
+      ">> \"The club are putting together a dossier on what happened from our point of view.\"",
+      "Before that, Coventry had beaten Ipswich Town 2-0 at home on 1 December, with Brandon Thomas-Asante scoring both goals (ESPN UK, 2026). The concern for Lampard is at the back: Coventry have conceded three goals in each of their last two defeats (The Analyst, 2026).",
+      "Lampard's injury list",
+      "Coventry have more problems than Villa. Taiwo Awoniyi is out with an ankle injury, Haji Wright is still a few weeks away from a return, and Josh Eccles has had a small operation on his ankle (Dave, 2026).",
+      "Head-to-head",
+      "The sides have already met this season. Villa won 3-1 at Coventry in the Carabao Cup in September, and Emery said afterwards: \"Winning this match, we are feeling confident\" (Yahoo Sports News, 2026).",
+      "Prediction",
+      "The Analyst's model makes Villa slight favourites, giving them about a 43% chance of winning compared with 32% for Coventry (The Analyst, 2026).",
+      "Villa have shown in the last week that they do not give up, but they have also shown that they can be got at. With only four points between the teams, this should be close. A Coventry win would cut the gap to a single point, while a Villa win would open it up to seven."
+    ],
+    sources: [
+      {
+        label: "Aston Villa -- Team news for Coventry clash",
+        url: "https://www.avfc.co.uk/news/2026/december/11/prematch-team-news-for-coventry-clash/"
+      },
+      {
+        label: "Aston Villa News -- Emery previews Coventry encounter",
+        url: "https://www.avfc.co.uk/news/2026/december/11/prematch-emery-previews-coventry-clash/"
+      },
+      {
+        label: "Particle -- Coventry Host Aston Villa in First League Meeting in 25 Years",
+        url: "https://particle.news/story/coventry-host-aston-villa-in-first-league-meeting-in-25-years"
+      },
+      {
+        label: "The Analyst -- Coventry vs Aston Villa Prediction: Premier League Preview",
+        url: "https://theanalyst.com/articles/coventry-vs-aston-villa-prediction-premier-league-preview-12-2026"
+      },
+      {
+        label: "Yahoo Sports -- Emery delighted with Aston Villa's 'courage' after dramatic late comeback to draw with Crystal Palace",
+        url: "https://sports.yahoo.com/soccer/articles/emery-delighted-aston-villa-courage-185400500.html"
+      },
+      {
+        label: "Yahoo Sports News -- Coventry 1-3 Aston Villa: What Emery said",
+        url: "https://sports.yahoo.com/articles/coventry-1-3-aston-villa-062558444.html"
+      },
+      {
+        label: "The False 9 -- Aston Villa News Today: Late Mbaye Equaliser, Emery Reaction and Injury Updates (7 December)",
+        url: "https://thefalse9.com/2026/12/aston-villa-news-today-7-december-2026.html"
+      },
+      {
+        label: "ESPN -- Man Utd 3-1 Coventry (5 Dec, 2026) Final Score",
+        url: "https://www.espn.com/soccer/match/_/gameId/401879210/coventry-city-manchester-united"
+      },
+      {
+        label: "ESPN UK -- Coventry 2-0 Ipswich (1 Dec, 2026) Final Score",
+        url: "https://www.espn.co.uk/football/match/_/gameId/401879221"
+      },
+      {
+        label: "Goal -- 'The club are putting together a dossier!' Frank Lampard confirms Coventry are taking Manchester United protest chaos to the Premier League",
+        url: "https://www.goal.com/en-ae/news/-dossier-frank-lampard-coventry-manchester-united-protest-chaos-premier-league-/blt31c54cb1c7462d88"
+      },
+      {
+        label: "Dave -- Coventry v Aston Villa: Kick-off, TV and Team News Preview",
+        url: "https://dave.sport/news/coventry-v-aston-villa-preview-team-news/"
+      }
+    ],
+    featured: false,
+    players: [],
+    teams: [
+      "Coventry City",
+      "Aston Villa"
+    ]
+  },
+  {
     "id": 60,
     "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
     "type": "Match Preview",
