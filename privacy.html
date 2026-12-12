@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>
+(function(){
+  try {
+    var t = localStorage.getItem("sd-theme");
+    var dark;
+    if (t === "dark" || t === "light") {
+      dark = t === "dark";
+    } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+      dark = true;
+    } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) {
+      dark = false;
+    } else {
+      var h = new Date().getHours();
+      dark = h >= 21 || h < 7;
+    }
+    if (dark) document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy &amp; Cookies -- Samuel Davies</title>
+<meta name="description" content="How this site uses cookies and personal information, and your rights under UK law.">
+
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="images/favicon-180.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#14224B">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sdjournalism.github.io/privacy.html">
+<meta property="og:title" content="Privacy &amp; Cookies -- Samuel Davies">
+<meta property="og:description" content="How this site uses cookies and personal information, and your rights under UK law.">
+<meta property="og:image" content="https://sdjournalism.github.io/images/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Privacy &amp; Cookies -- Samuel Davies">
+<meta name="twitter:description" content="How this site uses cookies and personal information, and your rights under UK law.">
+<meta name="twitter:image" content="https://sdjournalism.github.io/images/og-image.png">
+
+<!-- Cookie banner + Google Analytics (Analytics only loads after the visitor clicks Accept) -->
+<script src="js/consent.js"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="logo" href="index.html">
+      <img src="images/logo-badge.png" alt="" class="logo-badge">
+      <span class="logo-name">
+        <span class="js-site-name">Samuel Davies</span>
+        <span class="kicker js-tagline">Football Writer &amp; Analyst</span>
+      </span>
+    </a>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="articles.html">Articles</a>
+      <a href="tactical-lab.html">Tactical Lab</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="saved.html" class="nav-saved-link">Saved</a>
+    </nav>
+  </div>
+</header>
+
+<div id="main-content" class="wrap">
+  <div class="faq-hero">
+    <span class="eyebrow">Legal</span>
+    <h1>Privacy &amp; Cookies</h1>
+    <p>What information this site collects, why, and how you stay in control. Last updated: 11 December 2026.</p>
+  </div>
+
+  <div class="faq-list">
+    <div class="faq-item">
+      <h2 class="faq-question">Who runs this site?</h2>
+      <p class="faq-answer">This site is run by Samuel Davies, an independent football writer based in Manchester, UK. I'm the "controller" of any personal information collected here. You can contact me about anything on this page at <a class="js-privacy-email" href="#">my email address</a>.</p>
+    </div>
+    <div class="faq-item">
+      <h2 class="faq-question">Analytics cookies (only if you say yes)</h2>
+      <p class="faq-answer">If you click <strong>Accept</strong> on the cookie banner, the site loads <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Analytics</a>, which sets cookies (named <code>_ga</code> and <code>_ga_&lt;ID&gt;</code>, lasting up to 2 years) to count visits and show which pages are read, roughly where visitors are (country or city level), and what device or browser they use. I use this only to work out what readers enjoy. My lawful basis is your consent. If you click <strong>Reject</strong>, or ignore the banner, Google Analytics never loads. You can change your mind at any time using <a href="#" onclick="if (window.sdCookieSettings) sdCookieSettings(); return false;">Cookie Settings</a> (also in the footer of every page).</p>
+    </div>
+    <div class="faq-item">
+      <h2 class="faq-question">Things saved only on your own device</h2>
+      <p class="faq-answer">Some features remember your settings in your own browser's storage: dark mode, text size, focus mode, your saved articles, your reactions, and your cookie choice. This information stays on your device, is never sent to me, and is only there because you used the feature. You can clear it at any time by clearing your browser's site data.</p>
+    </div>
+    <div class="faq-item">
+      <h2 class="faq-question">Newsletter</h2>
+      <p class="faq-answer">If you sign up for the newsletter, your email address is stored by <a href="https://buttondown.com/legal/privacy" target="_blank" rel="noopener">Buttondown</a>, the service that sends it. I use it only to email you new pieces. My lawful basis is your consent, and every email has an unsubscribe link. I keep your address until you unsubscribe.</p>
+    </div>
+    <div class="faq-item">
+      <h2 class="faq-question">Emails, tips and memberships</h2>
+      <p class="faq-answer">If you email me, I use your name, email address and message to reply, and keep them only as long as needed. If you send a tip through <a href="https://www.paypal.com/uk/legalhub/privacy-full" target="_blank" rel="noopener">PayPal</a> or join on <a href="https://privacy.patreon.com/policies" target="_blank" rel="noopener">Patreon</a>, those companies handle your payment details under their own privacy policies. I never see your card details. I only see what they share with creators, such as your name, email address and the amount, and I use it to deliver what you signed up for and to keep tax records.</p>
+    </div>
+    <div class="faq-item">
+      <h2 class="faq-question">Other services this site relies on</h2>
+      <p class="faq-answer">The site is hosted on <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Pages</a>, which logs visitors' IP addresses for security. Fonts load from <a href="https://developers.google.com/fonts/faq/privacy" target="_blank" rel="noopener">Google Fonts</a>, which receives your IP address so it can deliver the font files (no cookies). Some of these companies are based in the US. Your information is protected there by the UK&ndash;US "data bridge" or by standard contract terms.</p>
+    </div>
+    <div class="faq-item">
+      <h2 class="faq-question">Your rights</h2>
+      <p class="faq-answer">Under UK data protection law you can ask for a copy of your information, ask me to correct or delete it, object to how I use it, or withdraw your consent at any time. Just email me. If you're unhappy with how I've handled your information, you can complain to the <a href="https://ico.org.uk/make-a-complaint/" target="_blank" rel="noopener">Information Commissioner's Office (ICO)</a>.</p>
+    </div>
+  </div>
+</div>
+
+<footer class="mega-footer" id="mega-footer"></footer>
+
+<script src="js/contact-info.js"></script>
+<script src="js/site.js"></script>
+<script src="js/theme.js"></script>
+<script>
+  document.querySelectorAll(".js-privacy-email").forEach(function (a) {
+    a.href = "mailto:" + siteConfig.email;
+    a.textContent = siteConfig.email;
+  });
+  renderMegaFooter("mega-footer", "privacy");
+  renderKicker();
+  initThemeToggle("theme-toggle");
+  initAutoTheme();
+</script>
+</body>
+</html>

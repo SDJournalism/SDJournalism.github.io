@@ -921,6 +921,8 @@ function renderMegaFooter(containerId, currentPage) {
         <nav class="footer-links">
           <a href="mailto:${siteConfig.email}">Help</a>
           <a href="${prefix}faq.html">FAQs</a>
+          <a href="${prefix}privacy.html">Privacy &amp; Cookies</a>
+          <a href="#" onclick="if (window.sdCookieSettings) sdCookieSettings(); return false;">Cookie Settings</a>
         </nav>
       </div>
     </div>
