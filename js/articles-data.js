@@ -66,6 +66,122 @@
 
 const articles = [
   {
+    "id": 60,
+    "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
+    "type": "Match Preview",
+    "competition": "Premier League",
+    "date": "2026-12-11",
+    "scoreline": "",
+    "kickoff": "2026-12-13T19:00:00+00:00",
+    "image": "images/pochutd.jpg",
+    "imageLink": "https://www.bbc.co.uk/sport/football/articles/cv5y18lkk87do",
+    "imageCredit": "Photo: BBC Sport",
+    "excerpt": "Bottom-of-the-table Crystal Palace host 19th-placed Manchester United at Selhurst Park on Sunday night, with Mauricio Pochettino's side looking to build on their first win under him.",
+    "content": [
+      "Crystal Palace host Manchester United at Selhurst Park on Sunday at 7pm in a game few would have called a relegation six-pointer in August (Sports Mole, 2026). Palace are bottom of the Premier League on eight points, and United are 19th on 11, one point behind Ipswich Town in 17th (Sports Mole, 2026).",
+      "Palace's defensive problems",
+      "Thomas Frank was appointed Palace manager on 16 November, on a deal until June 2029, after Pierre Sage was sacked (Crystal Palace FC, 2026). \"It's an honour to sit here and be in charge of this fantastic Football Club,\" he said at the time (Crystal Palace FC, 2026).",
+      "Results have not followed yet. Palace are winless in their last eight league games and have taken only three points from six home matches, the fewest of any team (Sports Mole, 2026). They have conceded 35 league goals, the most in the division (Sports Mole, 2026), and they have let in two or more in each of their last eight league games (Goal, 2026).",
+      "Their habit of letting leads slip has been costly. Palace were 3-0 up at half-time at Aston Villa and drew 3-3, then led in the Europa League at Jagiellonia on Thursday before drawing 2-2 (Goal, 2026).",
+      "Up front, Jean-Philippe Mateta has scored in four appearances in a row (Sports Mole, 2026). Ismaila Sarr is out (Goal, 2026), along with Chadi Riad and Tyrick Mitchell, while Jorgen Strand Larsen and Ben Chilwell are doubts (Sports Mole, 2026).",
+      "United finally win under Pochettino",
+      "Mauricio Pochettino failed to win any of his first four matches in charge, but last weekend's 3-1 win over Coventry City ended an 11-game winless run in the Premier League (beIN Sports, 2026). United followed that with a 1-1 draw against RB Leipzig in the Champions League (beIN Sports, 2026).",
+      "Pochettino believes the mood has changed. \"From day one, we can see the improvement in the way that we want to act like a group,\" he said. \"The players have the will to do, the commitment, and they really care\" (beIN Sports, 2026).",
+      ">> \"The players have the will to do, the commitment, and they really care.\"",
+      "The away form is the worry. United have lost their last three away league games in a row, and they have conceded in 17 straight matches, their longest run without a clean sheet since 1964 (Goal, 2026). Their 30 league goals conceded is the second-worst record in the division, behind only Palace (Sports Mole, 2026).",
+      "Benjamin Sesko and Lisandro Martinez are out (Goal, 2026), and Carlos Baleba, Manuel Ugarte and Leny Yoro are also ruled out, with Kobbie Mainoo a doubt (Sports Mole, 2026). Mason Mount started and scored in midweek and could keep his place (Sports Mole, 2026).",
+      "Head to head",
+      "United have won the last two meetings between the sides, including a 2-1 win on their last visit to Selhurst Park (Sports Mole, 2026). Even so, Palace have lost only one of their last five home league games against United (Goal, 2026).",
+      "What's at stake",
+      "A Palace win would pull them level on points with United (Sport News Africa, 2026). For Pochettino, back-to-back league wins would be the first real sign that United can climb away from the bottom three. For Frank, a first league win at Selhurst Park could not come at a better time."
+    ],
+    "sources": [
+      {
+        "label": "Sports Mole -- Preview: Crystal Palace vs. Manchester United - prediction, team news, lineups",
+        "url": "https://www.sportsmole.co.uk/football/crystal-palace/preview/crystal-palace-vs-man-utd-prediction-team-news-lineups_611012.html"
+      },
+      {
+        "label": "Crystal Palace FC -- Thomas Frank appointed Crystal Palace Manager",
+        "url": "https://www.cpfc.co.uk/news/announcement/thomas-frank-appointed-crystal-palace-manager/"
+      },
+      {
+        "label": "Goal -- Crystal Palace vs Manchester United: Relegation six-pointer, who would have thought?",
+        "url": "https://www.goal.com/en/news/crystal-palace-manchester-united-premier-league-preview/bltf84d96d5bd48fa4a"
+      },
+      {
+        "label": "beIN Sports -- Pochettino confident Man Utd are moving in right direction since his arrival",
+        "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/pochettino-confident-man-utd-are-moving-in-right-direction-since-his-arrival-2026-12-11"
+      },
+      {
+        "label": "Sport News Africa -- Premier League fixtures: weekend schedule and kick-off times (12-14 December 2026)",
+        "url": "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-12-14-december-2026/"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Crystal Palace",
+      "Manchester United"
+    ]
+  },
+  {
+    "id": 59,
+    "title": "Liverpool vs Leeds Preview: Iraola Wants a Quick Reaction as Farke's In-Form Side Eye Third Place",
+    "type": "Match Preview",
+    "competition": "Premier League",
+    "date": "2026-12-11",
+    "scoreline": "",
+    "kickoff": "2026-12-12T15:00:00+00:00",
+    "image": "images/araujoliverpool.JPG",
+    "imageLink": "https://www.fcbarcelona.com/en/news/4392119/ronald-araujo-a-game-away-from-making-top-10-list",
+    "imageCredit": "Photo: FC Barcelona",
+    "excerpt": "Third-placed Liverpool host fifth-placed Leeds at Anfield after back-to-back defeats, with Virgil van Dijk a doubt and Daniel Farke's side two points behind them after four wins in five.",
+    "content": [
+      "Andoni Iraola's Liverpool host Leeds United at Anfield on Saturday at 3pm, looking to stop a two-game losing run against one of the form sides in the Premier League (VAVEL, 2026). Liverpool are third on 25 points and Leeds are fifth on 23, so the gap between them is just two points (The Hard Tackle, 2026).",
+      "Liverpool need a response",
+      "Liverpool were beaten 3-0 at Chelsea last weekend and then lost at home to Porto in the Champions League on Wednesday, with Borja Sainz scoring Porto's winner in the 89th minute after Florian Wirtz had put Liverpool ahead (The Hard Tackle, 2026). It was Porto's first ever win on English soil (VAVEL, 2026).",
+      "Iraola still saw positives in that defeat. \"I know we lost the game and it's a bad result for us, but I liked the team for most of the game,\" he said (Last Word on Sports, 2026). He also wants his side to bounce back straight away: \"I think every time you lose a game you want a quick reaction\" (Yahoo Sports, 2026).",
+      "Van Dijk a doubt",
+      "The biggest worry is Virgil van Dijk. The captain missed the Porto game with a knee problem and sat out training on Thursday (VAVEL, 2026). \"We are going day to day, honestly,\" Iraola said (Last Word on Sports, 2026).",
+      "Alexis Mac Allister is suspended after his fifth booking of the season, and Bradley Barcola is out after his red card at Chelsea (VAVEL, 2026). Ryan Gravenberch is also unavailable (Last Word on Sports, 2026). Jeremy Jacquet, who has started all 14 of Liverpool's league games, is set to stay at centre-back (VAVEL, 2026).",
+      "Leeds arrive flying",
+      "Leeds have won four of their last five league games, and their only defeat in that run came against Manchester City (The Hard Tackle, 2026). Last time out, Dominic Calvert-Lewin scored twice, the second in the 91st minute, to beat Ipswich Town 2-1 (VAVEL, 2026). Yahoo Sports also has the final score as 2-1 (Yahoo Sports, 2026).",
+      "Farke was named Premier League manager of the month, with Liverpool's Florian Wirtz winning the player award (VAVEL, 2026). A win at Anfield would lift Leeds to third, their highest position after 15 games since 2001-02 (VAVEL, 2026).",
+      "Farke has made it clear his side will not sit back. \"We never decide to park the bus and just defend. We want to play on the front foot,\" he said (Yahoo Sports, 2026).",
+      ">> \"We never decide to park the bus and just defend. We want to play on the front foot.\"",
+      "Leeds will be without Noah Okafor, who is out for around three weeks with an adductor problem, and Brenden Aaronson, who needs surgery on a foot fracture (Last Word on Sports, 2026). \"He has suffered a mid-foot fracture during training this week, it needs surgery,\" Farke said of Aaronson (Last Word on Sports, 2026).",
+      "The key battle",
+      "The game could be decided in midfield. Wirtz has created 42 chances and provided five assists in 14 starts, and Leeds are likely to use captain Ethan Ampadu to cut off his space (The Hard Tackle, 2026). Leeds have been hard to break down lately, allowing an expected goals total of just 0.65 per game over their last five, compared with 1.63 for Liverpool (The Hard Tackle, 2026).",
+      "Match details",
+      "Stuart Attwell is the referee (Yahoo Sports, 2026). The game is not on UK television because of the 3pm blackout, but highlights will go up on the Sky Sports Premier League YouTube channel after full time (VAVEL, 2026).",
+      "A Liverpool win would move them up to second, at least until Manchester City play Chelsea later on Saturday (The Hard Tackle, 2026). For Leeds, three points at Anfield would be the clearest sign yet that this season's push for Europe is real."
+    ],
+    "sources": [
+      {
+        "label": "VAVEL -- Liverpool vs Leeds United Premier League preview, team news and line-ups at Anfield",
+        "url": "https://www.vavel.com/en/football/2026/12/11/liverpool-fc/1283242-liverpool-vs-leeds-preview-matchweek-15-2026-27.html"
+      },
+      {
+        "label": "The Hard Tackle -- Liverpool vs Leeds United Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "url": "https://thehardtackle.com/round-up/2026/12/11/liverpool-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats/"
+      },
+      {
+        "label": "Last Word on Sports -- Liverpool vs Leeds United: Team News and Predicted Lineups",
+        "url": "https://lastwordonsports.com/football/2026/12/11/liverpool-vs-leeds-united/"
+      },
+      {
+        "label": "Yahoo Sports -- Liverpool vs. Leeds: Premier League 2026-27 Preview & Team News",
+        "url": "https://sports.yahoo.com/soccer/articles/liverpool-vs-leeds-premier-league-161243619.html"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Liverpool",
+      "Leeds United"
+    ]
+  },
+  {
     id: 58,
     title: "Manchester City vs Chelsea Preview: Maresca Faces His Old Club as Alonso's Side Arrive With Momentum",
     type: "Match Preview",
