@@ -150,7 +150,7 @@ const articles = [
     ],
     teams: [
       "Arsenal",
-      "AFC Bournemouth"
+      "Bournemouth"
     ]
   },
   {
