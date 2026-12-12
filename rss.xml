@@ -6,7 +6,23 @@
   <atom:link href="https://sdjournalism.github.io/rss.xml" rel="self" type="application/rss+xml" />
   <description>Student Football Writer and Analyst -- match reports, tactical analysis and Tactical Lab breakdowns.</description>
   <language>en-gb</language>
-  <lastBuildDate>Fri, 11 Dec 2026 22:41:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 08:11:03 GMT</lastBuildDate>
+  <item>
+    <title>Arsenal vs Bournemouth Preview: Arteta&apos;s Leaders Look to End a Six-Game Winless Run</title>
+    <link>https://sdjournalism.github.io/articles/61.html</link>
+    <guid isPermaLink="true">https://sdjournalism.github.io/articles/61.html</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Match Preview</category>
+    <description>Arsenal are still top of the Premier League but have gone six games without a win after losing 4-2 to Real Madrid, while Bournemouth arrive at the Emirates after back-to-back defeats to Hull and Viktoria Plzen.</description>
+  </item>
+  <item>
+    <title>Coventry City vs Aston Villa Preview: Lampard and Emery Meet in the First League Clash for 25 Years</title>
+    <link>https://sdjournalism.github.io/articles/62.html</link>
+    <guid isPermaLink="true">https://sdjournalism.github.io/articles/62.html</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Match Preview</category>
+    <description>Coventry host Aston Villa in the clubs&apos; first league meeting in 25 years, with Villa four points better off after a late comeback against Crystal Palace and Lampard&apos;s side shaking off a chaotic afternoon at Old Trafford.</description>
+  </item>
   <item>
     <title>Manchester City vs Chelsea Preview: Maresca Faces His Old Club as Alonso&apos;s Side Arrive With Momentum</title>
     <link>https://sdjournalism.github.io/articles/58.html</link>
@@ -230,22 +246,6 @@
     <pubDate>Sun, 23 Aug 2026 00:00:00 GMT</pubDate>
     <category>Analysis</category>
     <description>With the summer window closing on 1 September, the past week has brought Savinho&apos;s Tottenham medical, real movement on Omar Marmoush, confirmation on Carlos Baleba&apos;s move to Manchester United, and fresh business at Villa Park, Old Trafford and Anfield.</description>
-  </item>
-  <item>
-    <title>Arsenal 3-0 Coventry City: Havertz, Saka and Odegaard Launch the Title Defence in Style</title>
-    <link>https://sdjournalism.github.io/articles/33.html</link>
-    <guid isPermaLink="true">https://sdjournalism.github.io/articles/33.html</guid>
-    <pubDate>Sat, 22 Aug 2026 00:00:00 GMT</pubDate>
-    <category>Match Report</category>
-    <description>Arsenal opened the defence of their Premier League title with a comfortable 3-0 win over newly promoted Coventry City at the Emirates, with Kai Havertz, Bukayo Saka and Martin Odegaard doing the damage inside the opening hour.</description>
-  </item>
-  <item>
-    <title>Premier League Weekend Preview: Iraola&apos;s Liverpool Era Begins at Newcastle as Matchweek One Continues</title>
-    <link>https://sdjournalism.github.io/articles/32.html</link>
-    <guid isPermaLink="true">https://sdjournalism.github.io/articles/32.html</guid>
-    <pubDate>Sat, 22 Aug 2026 00:00:00 GMT</pubDate>
-    <category>Analysis</category>
-    <description>Arsenal&apos;s win over Coventry got the season started on Friday night -- here&apos;s what to expect from the eight Premier League fixtures still to come across the rest of the opening weekend, headlined by Andoni Iraola&apos;s first game in charge of Liverpool at Newcastle.</description>
   </item>
 </channel>
 </rss>
