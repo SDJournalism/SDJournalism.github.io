@@ -74,8 +74,8 @@ const articles = [
     "scoreline": "",
     "kickoff": "2026-12-13T19:00:00+00:00",
     "image": "images/pochutd.jpg",
-    "imageLink": "https://www.bbc.co.uk/sport/football/articles/cv5y18lkk87do",
-    "imageCredit": "Photo: BBC Sport",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_Australia_v_USA_19_June_2026-266.jpg",
+    "imageCredit": "Photo: Bryan Berlin / CC BY-SA 4.0 via Wikimedia Commons",
     "excerpt": "Bottom-of-the-table Crystal Palace host 19th-placed Manchester United at Selhurst Park on Sunday night, with Mauricio Pochettino's side looking to build on their first win under him.",
     "content": [
       "Crystal Palace host Manchester United at Selhurst Park on Sunday at 7pm in a game few would have called a relegation six-pointer in August (Sports Mole, 2026). Palace are bottom of the Premier League on eight points, and United are 19th on 11, one point behind Ipswich Town in 17th (Sports Mole, 2026).",
@@ -133,8 +133,8 @@ const articles = [
     "scoreline": "",
     "kickoff": "2026-12-12T15:00:00+00:00",
     "image": "images/araujoliverpool.JPG",
-    "imageLink": "https://www.fcbarcelona.com/en/news/4392119/ronald-araujo-a-game-away-from-making-top-10-list",
-    "imageCredit": "Photo: FC Barcelona",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_CF_Barcelona_(Testspiel_4._August_2021)_67.jpg",
+    "imageCredit": "Photo: Werner100359 / CC0 via Wikimedia Commons",
     "excerpt": "Third-placed Liverpool host fifth-placed Leeds at Anfield after back-to-back defeats, with Virgil van Dijk a doubt and Daniel Farke's side two points behind them after four wins in five.",
     "content": [
       "Andoni Iraola's Liverpool host Leeds United at Anfield on Saturday at 3pm, looking to stop a two-game losing run against one of the form sides in the Premier League (VAVEL, 2026). Liverpool are third on 25 points and Leeds are fifth on 23, so the gap between them is just two points (The Hard Tackle, 2026).",
