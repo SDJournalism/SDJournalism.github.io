@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T12:41:14.062Z",
+  "generatedAt": "2026-12-13T07:11:23.252Z",
   "teams": {
     "Arsenal": [
       "D",
@@ -23,11 +23,11 @@
       "L"
     ],
     "Brentford": [
-      "L",
       "W",
       "W",
       "D",
-      "D"
+      "D",
+      "W"
     ],
     "Brighton & Hove Albion": [
       "W",
@@ -39,9 +39,9 @@
     "Chelsea": [
       "L",
       "L",
-      "L",
       "W",
-      "W"
+      "W",
+      "D"
     ],
     "Coventry City": [
       "L",
@@ -66,10 +66,10 @@
     ],
     "Fulham": [
       "D",
-      "D",
       "L",
       "D",
-      "D"
+      "D",
+      "L"
     ],
     "Hull City": [
       "L",
@@ -80,31 +80,31 @@
     ],
     "Ipswich Town": [
       "L",
-      "L",
       "D",
+      "L",
       "L",
       "L"
     ],
     "Leeds United": [
       "W",
       "W",
-      "W",
       "L",
-      "W"
+      "W",
+      "D"
     ],
     "Liverpool": [
-      "W",
       "D",
       "W",
       "L",
-      "L"
+      "L",
+      "D"
     ],
     "Manchester City": [
       "D",
-      "D",
       "W",
       "D",
-      "L"
+      "L",
+      "D"
     ],
     "Manchester United": [
       "D",
@@ -115,10 +115,10 @@
     ],
     "Newcastle United": [
       "D",
-      "D",
       "W",
       "W",
-      "L"
+      "L",
+      "W"
     ],
     "Nottingham Forest": [
       "W",
@@ -142,11 +142,11 @@
       "D"
     ],
     "PSG": [
-      "W",
       "D",
       "W",
       "W",
-      "D"
+      "D",
+      "W"
     ],
     "Real Madrid": [
       "W",
@@ -163,9 +163,9 @@
       "W"
     ],
     "Borussia Dortmund": [
-      "W",
       "D",
       "L",
+      "W",
       "W",
       "W"
     ],
