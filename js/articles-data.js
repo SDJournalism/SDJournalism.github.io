@@ -66,6 +66,145 @@
 
 const articles = [
   {
+    "id": 63,
+    "title": "Manchester City 3-3 Chelsea: Colwill Scores at Both Ends as VAR Takes Over Maresca's Reunion",
+    "type": "Match Report",
+    "competition": "Premier League",
+    "date": "2026-12-12",
+    "scoreline": "Manchester City 3-3 Chelsea",
+    "image": "images/citychelseareport.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Etihad_Stadium,_South_Stand_(22370028760).jpg",
+    "imageCredit": "Photo: Smabs Sputzer / Wikimedia Commons (CC BY 2.0)",
+    "excerpt": "Levi Colwill put Chelsea ahead and then saw the ball go in off him for an 84th-minute own goal as Manchester City and Chelsea shared six goals and two long VAR checks at the Etihad.",
+    "content": [
+      "Manchester City and Chelsea drew 3-3 at the Etihad on Saturday evening in a game that will be remembered as much for two long VAR reviews as for the six goals (Sky Sports, 2026). Levi Colwill opened the scoring for Chelsea and then, six minutes from time, saw the ball go in off him for City's equaliser (Chelsea FC, 2026).",
+      "Colwill puts Chelsea in front",
+      "Xabi Alonso's side took the lead in the 20th minute through Colwill (Chelsea FC, 2026), and they went in ahead at half-time after a lacklustre first half from City (Goal, 2026).",
+      "City turned it round after the break. Erling Haaland levelled and Iliman Ndiaye then put Enzo Maresca's side in front (Chelsea FC, 2026). For Maresca, facing the club he left just under a year ago, a win over his old side looked close (Sky Sports, 2026).",
+      "Rogers and Palmer hit back",
+      "Chelsea hit back. Morgan Rogers equalised, and Cole Palmer then put the visitors back in front against his former club (Chelsea FC, 2026).",
+      "Palmer's goal brought the first long delay. In the 78th minute, a ricochet off a falling Estevao fell to Palmer, who looked offside but slotted home calmly. After a lengthy check, he was ruled onside (Sky Sports, 2026).",
+      "The own goal that saved City",
+      "City had the final word in the 84th minute. Josko Gvardiol crossed, goalkeeper Emiliano Martinez came out to claim it, and he collided with Colwill (Sky Sports, 2026). In the scramble the ball ended up in the net, and it was given as a Colwill own goal (Chelsea FC, 2026).",
+      "VAR checked a possible offside against Gvardiol and a possible push before letting the goal stand (Sky Sports, 2026). Chelsea's own report says Colwill had been pushed by Marc Guehi before the ball went in (Chelsea FC, 2026).",
+      "There was still time for both sides to win it. Haaland missed a late chance for City (Goal, 2026), and Martinez made a stoppage-time save to deny Ndiaye (Chelsea FC, 2026).",
+      "Maresca: we did enough",
+      "Maresca felt his side deserved more. \"The amount of chances we created, usually when you score three goals you win the game,\" he said. \"All the small details are against us\" (Goal, 2026).",
+      ">> \"All the small details are against us.\"",
+      "He also pointed to his own side's defending. \"We conceded goals that we need to avoid,\" he said, but added: \"It's important we're there and we're close\" (Goal, 2026).",
+      "Alonso: a clear push",
+      "Alonso believed VAR should have ruled out City's third goal for a \"clear push\" by Guehi that he said was meant to \"unbalance Emi\". \"VAR has to make the protection,\" he said (Sky Sports, 2026). Even so, he refused to make a \"big thing\" of VAR (ESPN, 2026).",
+      "The Chelsea boss described his feelings as mixed. \"I think the point is fair enough,\" he said (Yahoo Sports, 2026).",
+      "What it means",
+      "The draw leaves City second in the Premier League, three points behind leaders Arsenal (ESPN UK, 2026), who play Bournemouth on Sunday. For Maresca, it was a big chance missed to close the gap. For Alonso, a point at the Etihad after leading twice will feel like two points dropped and one rescued at the same time."
+    ],
+    "sources": [
+      {
+        "label": "Sky Sports -- Man City 3-3 Chelsea: VAR takes centre stage in chaotic game at Etihad as Enzo Maresca denied victory against former side",
+        "url": "https://www.skysports.com/football/manchester-city-vs-chelsea/report/559592"
+      },
+      {
+        "label": "Chelsea FC -- Match report: Manchester City 3-3 Chelsea",
+        "url": "https://www.chelseafc.com/en/news/article/match-report-manchester-city-3-3-chelsea"
+      },
+      {
+        "label": "Goal -- 'All the small details are against us' - Frustrated Enzo Maresca insists Man City 'did enough to win' after chaotic 3-3 Chelsea thriller",
+        "url": "https://www.goal.com/en/news/enzo-maresca-man-city-chelsea-3-3-draw/blt84b21cfd5de20ddc"
+      },
+      {
+        "label": "ESPN -- Man City, Chelsea refuse to 'cry' about VAR after dramatic draw",
+        "url": "https://www.espn.com/soccer/story/_/id/50763442/man-city-chelsea-var-premier-league-maresca-alonso-anderson"
+      },
+      {
+        "label": "ESPN UK -- Man City 3-3 Chelsea (12 Dec, 2026) Final Score",
+        "url": "https://www.espn.co.uk/football/match/_/gameId/401878742"
+      },
+      {
+        "label": "Yahoo Sports -- 'Mixed emotions' for Xabi Alonso as Chelsea and City play out six-goal thriller",
+        "url": "https://sports.yahoo.com/soccer/articles/mixed-emotions-xabi-alonso-chelsea-214800670.html"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Manchester City",
+      "Chelsea"
+    ]
+  },
+  {
+    "id": 64,
+    "title": "Liverpool 0-0 Leeds United: James Trafford Frustrates Iraola's Reds as Anfield Boos at Full-Time",
+    "type": "Match Report",
+    "competition": "Premier League",
+    "date": "2026-12-12",
+    "scoreline": "Liverpool 0-0 Leeds United",
+    "image": "images/liverpoolleedsreport.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Andoni_Iraola_Liverpool_FC_20261103_(1).JPG",
+    "imageCredit": "Photo: Zafer Batık / Wikimedia Commons (CC BY-SA 4.0)",
+    "excerpt": "Leeds goalkeeper James Trafford made six saves as Daniel Farke's side held Liverpool to a goalless draw at Anfield. Andoni Iraola insisted it \"wasn't a 0-0 game\", but sections of the home crowd booed at the end.",
+    "content": [
+      "Liverpool were held to a goalless draw by Leeds United at Anfield on Saturday, and sections of the home crowd made their frustration clear at full-time (Sky Sports, 2026). Andoni Iraola's side have now won just three of their eight home Premier League games this season (Sky Sports, 2026).",
+      "The main reason Liverpool did not win was James Trafford. The Leeds goalkeeper made six saves and was named the best player on the pitch by Sofascore (Sofascore, 2026).",
+      "A slow start, then Trafford",
+      "Iraola admitted his side were slow to get going. \"I think we started probably the first 15 minutes slowly because the injury of Jeremy Jacquet slowed the game,\" he said (The Standard, 2026).",
+      "Liverpool improved as the half went on. Just before the break, Trafford made a double save to deny Victor Munoz and then Florian Wirtz (Sky Sports, 2026).",
+      "Iraola also pointed to the end of the first half. \"At the end of the first half we had a double chance cleared off the line and (James) Trafford makes a great save,\" he said (The Standard, 2026). It summed up an afternoon where Liverpool kept getting close without finding the net.",
+      "Chances go begging",
+      "Liverpool had the better of the second half but could not find a way through. Trafford made several important stops, including one at point-blank range to deny Dominik Szoboszlai (TNT Sports, 2026). Late on, he stretched full length to keep out a curling shot from Wirtz (RTE, 2026).",
+      "It was the second season in a row that this fixture has finished goalless at Anfield (Sky Sports, 2026).",
+      "Iraola: it wasn't a 0-0 game",
+      "Iraola insisted the scoreline did not tell the story. \"The game wasn't a 0-0 game. The game was more entertaining and more open,\" he said (The Standard, 2026).",
+      ">> \"The game wasn't a 0-0 game. The game was more entertaining and more open.\"",
+      "He blamed his side's finishing rather than their effort. \"In the second half, we had enough chances to score but we didn't make it count and it's a shame because I like the spirit of the team,\" he said (The Standard, 2026). He felt Liverpool had done \"more than enough\" to win (Goal, 2026).",
+      "He also gave credit to the visitors. \"Leeds are a very good team. They put you at a high level in terms of intensity and second balls and running,\" he said (The Standard, 2026).",
+      "Iraola said he was not worried by the lack of goals, or by the boos from the stands (ESPN, 2026).",
+      "Farke: a terrific result",
+      "Daniel Farke called a point and a clean sheet at Anfield a \"terrific\" result for Leeds (Dave, 2026). He made clear his side had come for more, saying: \"We wanted to win this game\" (Dave, 2026). He still felt a draw was a fair reflection of the match (Dave, 2026).",
+      "What it means",
+      "Liverpool stay third (TNT Sports, 2026), but the questions about their home form will not go away. They created the chances to win this game and could not take them. For Leeds, a hard-earned point at Anfield, built on their goalkeeper, is another sign that Farke's side can compete with the league's best."
+    ],
+    "sources": [
+      {
+        "label": "Sky Sports -- Liverpool 0-0 Leeds: Anfield crowd show frustration as Andoni Iraola's side held to goalless draw in Premier League",
+        "url": "https://www.skysports.com/football/liverpool-vs-leeds-united/report/559591"
+      },
+      {
+        "label": "Sofascore -- Liverpool 0-0 Leeds United: Trafford's six saves earn a point at Anfield",
+        "url": "https://www.sofascore.com/news/liverpool-0-0-leeds-united-traffords-six-saves-earn-a-point-at-anfield"
+      },
+      {
+        "label": "The Standard -- Iraola defends spluttering Liverpool after Leeds draw",
+        "url": "https://www.thestandard.com.hk/sports-updates/article/351252/Iraola-defends-spluttering-Liverpool-after-Leeds-draw"
+      },
+      {
+        "label": "TNT Sports -- Liverpool 0-0 Leeds United: wasteful Reds held by James Trafford masterclass in Anfield stalemate",
+        "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/liverpool-leeds-united_mtc21883336/live-commentary.shtml"
+      },
+      {
+        "label": "RTE -- Premier League recap: Liverpool 0-0 Leeds United",
+        "url": "https://www.rte.ie/sport/soccer/2026/1212/1602692-premier-league-liverpool-v-leeds-updates/"
+      },
+      {
+        "label": "Goal -- 'It wasn't a 0-0 game, definitely not' - Andoni Iraola insists Liverpool 'have done more than enough' to beat Leeds",
+        "url": "https://www.goal.com/en/news/andoni-iraola-reacts-to-liverpool-draw-with-leeds/bltd5b6115d2e382f3c"
+      },
+      {
+        "label": "ESPN -- Andoni Iraola unconcerned by Liverpool goal drought, boos after Leeds draw",
+        "url": "https://www.espn.com.au/football/story/_/id/50762260/andoni-iraola-liverpool-leeds-boos"
+      },
+      {
+        "label": "Dave -- Daniel Farke Hails 'Terrific' Leeds Point at Anfield",
+        "url": "https://dave.sport/news/daniel-farke-leeds-point-anfield/"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Liverpool",
+      "Leeds United"
+    ]
+  },
+  {
     "id": 60,
     "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
     "type": "Match Preview",
