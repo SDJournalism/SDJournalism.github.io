@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:48:47.028Z",
+  "generatedAt": "2026-12-14T23:44:04.388Z",
   "teams": {
     "Arsenal": [
       "D",
@@ -72,10 +72,10 @@
       "L"
     ],
     "Hull City": [
-      "L",
       "W",
       "W",
       "D",
+      "W",
       "W"
     ],
     "Ipswich Town": [
@@ -135,11 +135,11 @@
       "D"
     ],
     "Tottenham Hotspur": [
-      "L",
       "W",
       "W",
       "D",
-      "D"
+      "D",
+      "L"
     ],
     "PSG": [
       "D",
@@ -170,11 +170,11 @@
       "W"
     ],
     "Juventus": [
-      "W",
       "D",
       "W",
       "L",
-      "W"
+      "W",
+      "L"
     ],
     "AC Milan": [
       "W",
