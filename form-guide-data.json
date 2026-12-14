@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-13T07:11:23.252Z",
+  "generatedAt": "2026-12-14T02:48:47.028Z",
   "teams": {
     "Arsenal": [
       "D",
       "D",
       "D",
-      "D",
-      "L"
+      "L",
+      "W"
     ],
     "Aston Villa": [
-      "L",
       "D",
       "W",
       "D",
-      "D"
+      "D",
+      "W"
     ],
     "Bournemouth": [
       "W",
       "W",
-      "W",
       "D",
+      "L",
       "L"
     ],
     "Brentford": [
@@ -30,11 +30,11 @@
       "W"
     ],
     "Brighton & Hove Albion": [
-      "W",
       "L",
       "L",
       "D",
-      "D"
+      "D",
+      "W"
     ],
     "Chelsea": [
       "L",
@@ -44,25 +44,25 @@
       "D"
     ],
     "Coventry City": [
-      "L",
       "W",
       "L",
       "W",
+      "L",
       "L"
     ],
     "Crystal Palace": [
       "L",
       "L",
       "L",
-      "L",
-      "D"
+      "D",
+      "W"
     ],
     "Everton": [
-      "W",
       "L",
       "D",
       "L",
-      "D"
+      "D",
+      "L"
     ],
     "Fulham": [
       "D",
@@ -107,11 +107,11 @@
       "D"
     ],
     "Manchester United": [
-      "D",
       "L",
       "L",
       "W",
-      "D"
+      "D",
+      "L"
     ],
     "Newcastle United": [
       "D",
@@ -121,18 +121,18 @@
       "W"
     ],
     "Nottingham Forest": [
-      "W",
       "L",
       "W",
+      "D",
       "D",
       "D"
     ],
     "Sunderland": [
-      "W",
       "D",
       "L",
       "L",
-      "W"
+      "W",
+      "D"
     ],
     "Tottenham Hotspur": [
       "L",
@@ -149,10 +149,10 @@
       "W"
     ],
     "Real Madrid": [
-      "W",
       "L",
       "W",
       "D",
+      "W",
       "W"
     ],
     "Barcelona": [
@@ -181,27 +181,27 @@
       "W",
       "W",
       "W",
-      "W"
+      "D"
     ],
     "Napoli": [
-      "W",
       "D",
       "D",
       "L",
-      "W"
+      "W",
+      "D"
     ],
     "Ajax": [
-      "W",
       "D",
       "W",
       "D",
+      "W",
       "W"
     ],
     "Porto": [
       "W",
       "W",
-      "W",
       "D",
+      "W",
       "W"
     ]
   }
