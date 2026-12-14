@@ -66,6 +66,136 @@
 
 const articles = [
   {
+    "id": 66,
+    "title": "Crystal Palace 2-1 Manchester United: Mateta Double Gives Thomas Frank His First League Win and Deepens Pochettino's Gloom",
+    "type": "Match Report",
+    "competition": "Premier League",
+    "date": "2026-12-13",
+    "scoreline": "Crystal Palace 2-1 Manchester United",
+    "image": "images/palaceunitedreport.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Fredrikstad_Fotballklubb_v_Crystal_Palace_FC,_28_August_2025_B11_(JP_Mateta).jpg",
+    "imageCredit": "Photo: MichaelEmilio / Wikimedia Commons (CC BY 4.0)",
+    "excerpt": "Jean-Philippe Mateta scored in each half as bottom club Crystal Palace beat Manchester United 2-1 at Selhurst Park, handing Thomas Frank his first Premier League win as Palace manager. Bryan Mbeumo's late goal was not enough for Mauricio Pochettino's side.",
+    "content": [
+      "Jean-Philippe Mateta scored twice as Crystal Palace beat Manchester United 2-1 at Selhurst Park on Sunday night, giving Thomas Frank his first Premier League win as Palace manager (CaughtOffside, 2026).",
+      "It was a huge result at the bottom of the table. The win pulls Palace level on points with United, who stay 19th on 11 points, with only goal difference keeping Palace in 20th (LBC, 2026).",
+      "Mateta strikes in each half",
+      "Palace went ahead in the 35th minute through Mateta, and the striker doubled the lead in the 59th minute (Crystal Palace FC, 2026). Bryan Mbeumo pulled one back for United late on to set up a tense finish, but Palace held out for a precious three points (Crystal Palace FC, 2026).",
+      "Goalkeeper Dean Henderson played a big part. He made several important saves in the second half to protect the lead (Crystal Palace FC, 2026).",
+      "United's finishing lets them down",
+      "United had plenty of the ball and plenty of efforts at goal. They had 25 shots in the game, but were still beaten (CaughtOffside, 2026).",
+      "Mauricio Pochettino was clear about where it went wrong. \"We were not clinical enough in front of the goal, [for] all the chances that we create,\" he told TNT Sports. \"We were punished and that's why we didn't win the game\" (CaughtOffside, 2026).",
+      ">> \"We were punished and that's why we didn't win the game.\"",
+      "Pochettino felt his side had been better than Palace for much of the match, despite the scoreline (CaughtOffside, 2026). That will be little comfort. United's 3-1 win over Coventry a week earlier had ended an 11-game winless run in the league (beIN Sports, 2026), and this defeat stops any momentum from that result. Even so, Pochettino insisted afterwards that his players must keep believing they can turn things around (New Straits Times, 2026).",
+      "Frank: an incredible feeling",
+      "For Frank, appointed in November after Pierre Sage was sacked, this was the night Palace had been waiting for. He described the feeling in the dressing room afterwards as \"incredible\" and said he hoped the win could kick-start Palace's season (Crystal Palace FC News, 2026).",
+      "It was a performance built on Mateta's finishing and Henderson's handling, two of the most experienced players in the squad.",
+      "What it means",
+      "The bottom of the Premier League is now tighter than ever. Palace and United are level on 11 points, and both clubs have new managers trying to drag them out of trouble (LBC, 2026).",
+      "For Pochettino, the questions will keep coming. United are 19th in December, and their problem on Sunday was not creating chances but taking them. For Frank, a first league win at Selhurst Park gives Palace something to build on, and proof that his side can beat one of the division's biggest names."
+    ],
+    "sources": [
+      {
+        "label": "Crystal Palace FC -- Report: Palace earn precious win over Manchester United",
+        "url": "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/"
+      },
+      {
+        "label": "Crystal Palace FC News -- Frank hails 'incredible' feeling after United win",
+        "url": "https://www.cpfc.co.uk/news/homepage-hero-article/frank-hails-incredible-feeling-after-united-win/"
+      },
+      {
+        "label": "CaughtOffside -- \"We were punished\" - Pochettino pinpoints where Man United went wrong at Palace",
+        "url": "https://www.caughtoffside.com/2026/12/14/pochettino-pinpoints-where-man-united-went-wrong-palace/"
+      },
+      {
+        "label": "beIN Sports -- Pochettino confident Man Utd are moving in right direction since his arrival",
+        "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/pochettino-confident-man-utd-are-moving-in-right-direction-since-his-arrival-2026-12-11"
+      },
+      {
+        "label": "New Straits Times -- Man Utd must believe despite loss at Palace, says Pochettino",
+        "url": "https://www.nst.com.my/sports/football/2026/12/1598938/man-utd-must-believe-despite-loss-palace-says-pochettino"
+      },
+      {
+        "label": "LBC -- Manchester United lose relegation battle at Crystal Palace as Mateta double seals 2-1 win",
+        "url": "https://www.lbc.co.uk/article/manchester-united-relegation-battle-crystal-palace-premier-league-5HjdpMs_2/"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Crystal Palace",
+      "Manchester United"
+    ]
+  },
+  {
+    "id": 65,
+    "title": "Arsenal 4-1 Bournemouth: Odegaard Double Ends the Wait as Arteta's Leaders Go Six Points Clear",
+    "type": "Match Report",
+    "competition": "Premier League",
+    "date": "2026-12-13",
+    "scoreline": "Arsenal 4-1 Bournemouth",
+    "image": "images/arsenalbournemouthreport.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:1_arsenal_crystal_palace_epl_champions_2026.jpg",
+    "imageCredit": "Photo: Chensiyuan / Wikimedia Commons (CC BY-SA 4.0)",
+    "excerpt": "Martin Odegaard scored twice, Kai Havertz converted an early penalty and Bruno Guimaraes added a third as Arsenal beat Bournemouth 4-1 at the Emirates to end their winless run and move six points clear at the top.",
+    "content": [
+      "Arsenal finally have a win again. Martin Odegaard scored twice as Mikel Arteta's side beat Bournemouth 4-1 at the Emirates on Sunday, ending a frustrating run without a victory and moving six points clear at the top of the Premier League (Sky Sports, 2026).",
+      "It was not straightforward. Bournemouth were level at half-time and, by Arteta's own admission, Arsenal had to fight through a difficult first 45 minutes before pulling away after the break (Arsenal FC, 2026).",
+      "An early penalty, then a Bournemouth reply",
+      "Arsenal went ahead in the ninth minute. Tyler Adams fouled Christos Tzolis inside the box, and Kai Havertz scored the penalty, with his effort going in off the post (VAVEL, 2026).",
+      "Bournemouth hit back in the 32nd minute. James Hill headed in the equaliser after some unusually poor Arsenal defending (VAVEL, 2026), and Marco Rose's side went in at 1-1.",
+      "Three goals in 23 minutes",
+      "The game turned early in the second half, and again it started with Adams. He caught Riccardo Calafiori in the area, and Odegaard stepped up to score from the spot in the 52nd minute (VAVEL, 2026).",
+      "Four minutes later Bruno Guimaraes made it 3-1 (VAVEL, 2026). The Brazilian midfielder joined from Newcastle in a reported £75m deal in the summer (Irish News, 2026). Odegaard then put the result beyond doubt in the 75th minute, collecting the ball inside the area and finishing into the bottom corner (VAVEL, 2026).",
+      "Adams gave away both penalties, and the two decisions were the main talking point afterwards (Dave Sport, 2026).",
+      "Arteta: we needed that win",
+      "Arteta did not hide his relief. \"I'm very happy, we needed that win,\" he said (Arsenal FC, 2026). He also admitted the first half had been uncomfortable at times: \"We have done it today after a difficult first half, because we had some really good moments, some moments of doubt and you could sense that\" (Arsenal FC, 2026).",
+      ">> \"I'm very happy, we needed that win.\"",
+      "The Arsenal manager also said his side had been creating chances in recent weeks and felt a big scoreline was coming (Arsenal FC, 2026). He singled out Odegaard's leadership, praising the way his captain leads and inspires the players around him every day (Arsenal FC, 2026).",
+      "Rose: no complaints about the penalties",
+      "Bournemouth boss Marco Rose was honest about the result. \"The result is disappointing,\" he told Match of the Day (Yahoo Sports, 2026). He said he thought the penalty decisions were okay, called the first one unlucky, and felt his side lost too many duels and too much of the ball in the first 25 minutes of the second half (Yahoo Sports, 2026).",
+      "What it means",
+      "The win lifts Arsenal six points clear at the summit and leaves Bournemouth tenth (SportsJOE, 2026). After a run of draws that had started to raise questions about the champions, the margin at the top is now the biggest it has been for weeks.",
+      "There are still things for Arteta to fix. Bournemouth were the better side for long spells of the first half, and Arsenal needed two penalties to find their rhythm. But with Odegaard back among the goals and the lead stretched, the champions head into the next round of fixtures in a far happier mood."
+    ],
+    "sources": [
+      {
+        "label": "Sky Sports -- Arsenal 4-1 Bournemouth: Martin Odegaard scores twice as Gunners go six points clear at top of Premier League",
+        "url": "https://www.skysports.com/football/arsenal-vs-bournemouth/report/559584"
+      },
+      {
+        "label": "Arsenal FC -- Arteta: \"We needed that win\"",
+        "url": "https://www.arsenal.com/news/arteta-we-needed-that-win-aoH3q5h51Ez4"
+      },
+      {
+        "label": "VAVEL -- Highlights and goals of Arsenal 4-1 Bournemouth in the Premier League",
+        "url": "https://www.vavel.com/en-us/soccer/2026/12/13/1283603-arsenal-vs-bournemouth-live-score-premier-league.html"
+      },
+      {
+        "label": "Dave Sport -- Tyler Adams concedes two penalties in Arsenal defeat",
+        "url": "https://dave.sport/news/tyler-adams-two-penalties-arsenal-bournemouth/"
+      },
+      {
+        "label": "Yahoo Sports -- Arsenal 4-1 Bournemouth: What Rose said",
+        "url": "https://sports.yahoo.com/soccer/articles/arsenal-4-1-bournemouth-rose-165149145.html"
+      },
+      {
+        "label": "Irish News -- Arsenal complete £75m signing of Bruno Guimaraes from Newcastle",
+        "url": "https://www.irishnews.com/sport/soccer/arsenal-complete-75m-signing-of-bruno-guimaraes-from-newcastle-5LBGHXVNWNNG7MZF44TKB6T57M/"
+      },
+      {
+        "label": "SportsJOE -- Arsenal 4-1 Bournemouth: Odegaard double sends Gunners clear",
+        "url": "https://www.sportsjoe.ie/football/arsenal-4-1-bournemouth-odegaard-arteta-six-points-clear-367222"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Arsenal",
+      "Bournemouth"
+    ]
+  },
+  {
     "id": 60,
     "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
     "type": "Match Preview",
