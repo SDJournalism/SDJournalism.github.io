@@ -66,6 +66,146 @@
 
 const articles = [
   {
+    "id": 67,
+    "title": "Hull City 2-0 Tottenham: Kinsky Own Goal and McBurnie Penalty Lift the Tigers to Sixth",
+    "type": "Match Report",
+    "competition": "Premier League",
+    "date": "2026-12-14",
+    "scoreline": "Hull City 2-0 Tottenham Hotspur",
+    "image": "images/hullspursreport.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Oli_McBurnie_17102026_(4).jpg",
+    "imageCredit": "Photo: Timmy96 / Wikimedia Commons (CC0 1.0)",
+    "excerpt": "Hull City moved up to sixth in the Premier League after two early Tottenham errors handed them a 2-0 win at the MKM Stadium. Antonin Kinsky turned Matt Crooks' cross into his own net and Oli McBurnie scored a penalty, leaving Roberto De Zerbi to rue a 'big, big gift for Christmas'.",
+    "content": [
+      "Hull City climbed to sixth in the Premier League on Monday night after beating Tottenham Hotspur 2-0 at the MKM Stadium (NBC Sports, 2026). It was Hull's fourth win in five games, and both goals came from Spurs mistakes (NBC Sports, 2026).",
+      "Two goals in 11 minutes",
+      "Hull went ahead in the 10th minute. Tottenham were caught out playing out from the back, and when Matt Crooks sent in a cross-shot from the right, goalkeeper Antonin Kinsky turned it into his own net under no pressure (Goal, 2026).",
+      "The second goal came in the 21st minute. Mohammed Kudus handled the ball in the area, and Oli McBurnie stepped up to smash the penalty down the middle (Goal, 2026).",
+      "Spurs had the ball but not the goals",
+      "After that, it was almost all Tottenham. Roberto De Zerbi's side had around 80 per cent of possession (NBC Sports, 2026) and finished with 21 shots to Hull's 11, edging the expected goals (xG) count by 1.72 to 1.33 (Goal, 2026). But Hull held firm to keep a clean sheet.",
+      "The early goals were a big problem for Spurs. According to Goal, Tottenham have now gone 51 games in all competitions without winning after conceding the first goal, a run that dates back to November 2024 (Goal, 2026).",
+      "There was one worry for Hull. McBurnie went off injured in the second half and is set for scans on his quadriceps (theScore, 2026), with a trip to Manchester City coming up on Saturday (The False 9, 2026).",
+      "De Zerbi: a big Christmas gift",
+      "De Zerbi did not hide from the mistakes. \"We gave a big, big gift for Christmas to Hull City,\" he said (beIN SPORTS, 2026).",
+      "But he also felt his team deserved more. \"We played very well for 90 minutes but we conceded two goals, both completely gifts,\" he told Sky Sports (NBC Sports, 2026). \"At the end I can't say we played bad. We were unlucky but we made too many mistakes also in the last pass\" (NBC Sports, 2026).",
+      ">> \"We played very well for 90 minutes but we conceded two goals, both completely gifts.\"",
+      "De Zerbi also defended his goalkeeper, saying the first goal was a mistake, but not one that was down to Kinsky alone, and that the way Spurs lost the ball in their own half was a team problem (Goal, 2026).",
+      "Carragher not convinced",
+      "Not everyone agreed with the Spurs boss. Speaking on Sky Sports, Jamie Carragher said: \"If you get beat 2-0, I do not see it as a good performance\" (NBC Sports, 2026). He added that \"Tottenham are still not ready to push on with the best teams in this league\" (NBC Sports, 2026).",
+      "What it means",
+      "For Hull, this is another big night in a brilliant season. Sergej Jakirovic's high-flying side (New Straits Times, 2026) are now sixth on 24 points from 15 games (Dongqiudi, 2026).",
+      "For Tottenham, the defeat leaves them 12th (Dongqiudi, 2026). De Zerbi is right that his side created chances, but until they stop gifting goals to the opposition, games like this will keep slipping away."
+    ],
+    "sources": [
+      {
+        "label": "NBC Sports -- Hull City vs Tottenham Hotspur: Recap, analysis, Roberto De Zerbi reaction, goals, highlights",
+        "url": "https://www.nbcsports.com/soccer/live/hull-city-vs-tottenham-hotspur-live-updates-score-goals-highlights-stats-2026-december-14"
+      },
+      {
+        "label": "Goal -- De Zerbi's Tottenham stumble again as Hull City win 2-0 with mocking celebration",
+        "url": "https://www.goal.com/en/news/de-zerbi-s-tottenham-stumble-again-as-hull-city-win-2-0-with-mocking-celebration/bltfab036b8cadd902d"
+      },
+      {
+        "label": "beIN SPORTS -- Spurs boss De Zerbi rues 'big Christmas gift' for Hull",
+        "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/spurs-boss-de-zerbi-rues-big-christmas-gift-for-hull-2026-12-14"
+      },
+      {
+        "label": "theScore -- Hull City's Oliver McBurnie: Set for quadriceps scans",
+        "url": "https://www.thescore.com/news/3684637/hull-citys-oliver-mc-burnie-set-for-quadriceps-scans"
+      },
+      {
+        "label": "New Straits Times -- Kinsky howler condemns Spurs to defeat at high-flying Hull",
+        "url": "https://www.nst.com.my/sports/football/2026/12/1599461/kinsky-howler-condemns-spurs-defeat-high-flying-hull"
+      },
+      {
+        "label": "Dongqiudi -- Hull City beat Tottenham 2-0 to go sixth in Premier League",
+        "url": "https://m.dongqiudi.com/en/news/428998"
+      },
+      {
+        "label": "The False 9 -- Hull City News Today: Spurs Win, McBurnie Injury and Man City Trip (15 December)",
+        "url": "https://thefalse9.com/2026/12/hull-city-news-today-15-december-2026.html"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Hull City",
+      "Tottenham Hotspur"
+    ]
+  },
+  {
+    "id": 68,
+    "title": "Coventry 0-6 Aston Villa: Nicolas Jackson Hat-Trick Gives Emery's Side Their Statement Win",
+    "type": "Match Report",
+    "competition": "Premier League",
+    "date": "2026-12-13",
+    "scoreline": "Coventry City 0-6 Aston Villa",
+    "image": "images/coventryvillareport.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Coventry_Building_Society_Arena_november_2025.jpg",
+    "imageCredit": "Photo: Asj1977 / Wikimedia Commons (CC0 1.0)",
+    "excerpt": "Nicolas Jackson scored his first Aston Villa hat-trick as Unai Emery's side thrashed Coventry City 6-0 at the Coventry Building Society Arena. Johan Manzambi scored once and substitute Alysson twice as Frank Lampard's side were given a harsh lesson.",
+    "content": [
+      "Aston Villa produced their best performance of the season on Sunday, thrashing Coventry City 6-0 at the Coventry Building Society Arena (Aston Villa, 2026). Nicolas Jackson scored a hat-trick, Johan Manzambi added another, and substitute Alysson came off the bench to score twice (Aston Villa, 2026).",
+      "Jackson's afternoon",
+      "Jackson opened the scoring in the 13th minute, scored again early in the second half in the 49th minute, and completed his hat-trick in the 89th minute (ESPN, 2026). The third was a late tap-in at the back post, and it was his first hat-trick for the club (Aston Villa, 2026). His opener was set up by John McGinn (Aston Villa, 2026).",
+      "Jackson joined Villa from Chelsea in the summer in a deal that Sky Sports reported as a club record, with a fixed fee of £47.5m that could rise to £65m (Sky Sports, 2026). On this evidence, the money is starting to look well spent.",
+      "Afterwards, Jackson praised his manager, describing Emery as being \"like a father to everyone\" at the club (Goal, 2026).",
+      "Emery: a fantastic day",
+      "Emery was delighted. Speaking to VillaTV after the match, he said: \"Today, a fantastic day – for our supporters, for Aston Villa\" (Aston Villa News, 2026).",
+      ">> \"Today, a fantastic day – for our supporters, for Aston Villa.\"",
+      "He singled out his striker for special praise. \"Especially Jackson today, fantastic,\" Emery added (Express & Star, 2026).",
+      "McGinn: we were waiting for it to click",
+      "McGinn admitted Villa had not always looked like themselves this season, even though the result stretched their unbeaten run in the Premier League to 11 matches (DAZN, 2026). \"It has been an inconsistent season so far but there have been games where we have been waiting for it to click and today we were outstanding,\" he said (DAZN, 2026).",
+      "The win leaves Villa four points behind fourth-placed Liverpool (Express & Star, 2026), and with the Champions League places suddenly in sight.",
+      "A harsh lesson for Lampard",
+      "For Coventry, it was a painful afternoon in front of their own fans. Frank Lampard said the defeat was a reminder of how good the Premier League is, and that everything is harder at this level (beIN SPORTS, 2026).",
+      "He also pointed out that many of his players are playing in the Premier League for the first time (beIN SPORTS, 2026). Ahead of the trip to Bournemouth, Lampard's message to his squad was to stay humble and accept that, at this level, teams can take a game away from you in a short spell (beIN SPORTS, 2026).",
+      "What it means",
+      "This was the kind of performance Villa fans had been waiting for. Emery's side have been hard to beat all season, but too many draws had held them back. A six-goal win away from home, led by a striker who is finally scoring freely, suggests they could be ready to push for the top four.",
+      "For Coventry, the result is a setback rather than a disaster. Lampard's side are still finding their feet in the top flight, and the challenge now is to make sure one heavy defeat does not turn into a bad run."
+    ],
+    "sources": [
+      {
+        "label": "Aston Villa -- Report: Coventry City 0-6 Aston Villa",
+        "url": "https://www.avfc.co.uk/news/2026/december/13/report-coventry-city-0-6-aston-villa/"
+      },
+      {
+        "label": "Aston Villa News -- 'A fantastic day' - Emery",
+        "url": "https://www.avfc.co.uk/news/2026/december/13/-a-fantastic-day----emery/"
+      },
+      {
+        "label": "ESPN -- Coventry 0-6 Aston Villa (13 Dec, 2026) Game Analysis",
+        "url": "https://africa.espn.com/football/report/_/gameId/401879208"
+      },
+      {
+        "label": "Sky Sports -- Nicolas Jackson transfer news: Aston Villa confirm club-record signing",
+        "url": "https://skysports.com/football/news/12040/13578279/nicolas-jackson-transfer-news-aston-villa-confirm-club-record-65m-signing-as-deal-agreed-to-sign-ibrahim-mbaye-from-psg"
+      },
+      {
+        "label": "Goal -- 'Like a father to everyone' - Nicolas Jackson hails 'incredible' Unai Emery after hat-trick",
+        "url": "https://www.goal.com/en-ca/news/nicolas-jackson-hat-trick-aston-villa-coventry-unai-emery/blt7f5729002b9525ce"
+      },
+      {
+        "label": "Express & Star -- Unai Emery salutes Nicolas Jackson after hat-trick during Coventry rout",
+        "url": "https://www.expressandstar.com/uk-sports/unai-emery-salutes-nicolas-jackson-after-hat-trick-during-coventry-rout-9503260"
+      },
+      {
+        "label": "DAZN -- McGinn says Aston Villa have 'been waiting for that performance' after Coventry rout",
+        "url": "https://www.dazn.com/en-US/news/soccer/coventry-vs-aston-villa-reaction-premier-league-john-mcginn-rout/qn747izvqku61rgsf5icmghjk"
+      },
+      {
+        "label": "beIN SPORTS -- Lampard: Coventry's home humbling a reminder of Premier League levels",
+        "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/lampard-coventrys-home-humbling-a-reminder-of-premier-league-levels-2026-12-14"
+      }
+    ],
+    "featured": false,
+    "players": [],
+    "teams": [
+      "Coventry City",
+      "Aston Villa"
+    ]
+  },
+  {
     "id": 60,
     "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
     "type": "Match Preview",
