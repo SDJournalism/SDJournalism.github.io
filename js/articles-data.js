@@ -66,6 +66,134 @@
 
 const articles = [
   {
+    "id": 70,
+    "title": "Liverpool vs Bournemouth Preview: Iraola Faces His Old Club With a Carabao Cup Semi-Final at Stake",
+    "type": "Match Preview",
+    "competition": "Carabao Cup",
+    "date": "2026-12-16",
+    "scoreline": "",
+    "kickoff": "2026-12-16T20:00:00+00:00",
+    "image": "images/liverpoolleedspreview.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Crowd_at_Anfield_before_the_match_1.jpg",
+    "imageCredit": "Photo: Rodhullandemu / Wikimedia Commons (CC BY-SA 4.0)",
+    "excerpt": "Andoni Iraola takes on the club he managed for three seasons tonight, with Liverpool missing Virgil van Dijk and Ryan Gravenberch and both sides badly needing a win.",
+    "content": [
+      "Liverpool host Bournemouth at Anfield tonight at 8pm in the Carabao Cup quarter-finals, with a place in the last four on the line (Liverpool FC, 2026). The tie is live on Sky Sports, and it is one of two quarter-finals picked for free-to-air coverage on ITV (EFL, 2026).",
+      "The game he didn't want",
+      "For Andoni Iraola, this one is personal. He managed Bournemouth for three seasons before moving to Anfield, and he admitted after Liverpool's shootout win over Chelsea in the last round that the Cherries were the one team he had hoped to avoid (VAVEL, 2026).",
+      "\"We haven't been very lucky with the draws - we have played Spurs and Chelsea already and now Bournemouth,\" Iraola said. \"That is going to be obviously special for me, but we have to earn the right to be in the semi-finals and I hope we can do it here at home again\" (VAVEL, 2026).",
+      ">> \"We have to earn the right to be in the semi-finals and I hope we can do it here at home again.\"",
+      "Two teams out of form",
+      "Both sides arrive looking for a lift. Liverpool have won just one of their last five games in all competitions, and Bournemouth have lost three in a row (Football365, 2026). Sky Sports described both clubs as in urgent need of a win (Sky Sports, 2026).",
+      "Bournemouth's slump is a sharp turn. Marco Rose's side won 11 games in a row during October and November, but they have not won in four since, losing their last three to Hull City, Viktoria Plzen and Arsenal (Liverpool FC, 2026).",
+      "Team news",
+      "Liverpool will again be without Virgil van Dijk, Ryan Gravenberch and Wataru Endo (Liverpool FC News, 2026). Iraola said Gravenberch has a soleus injury and is expected back around the start of January, while there is no timescale yet for Van Dijk's return (Liverpool FC News, 2026). Conor Bradley, Hugo Ekitike and Giovanni Leoni are also still out (Liverpool FC News, 2026).",
+      "Rose said his squad has few injuries and feels ready for what he called a difficult challenge (AFC Bournemouth, 2026). He made eight changes for the 3-0 win over Aston Villa in the last round, so he may rotate again (AFC Bournemouth, 2026).",
+      "The numbers",
+      "History is on Liverpool's side. Bournemouth have never won at Anfield in 12 visits, losing 11, and they have never kept a clean sheet there (Liverpool FC, 2026). Cody Gakpo has 11 League Cup goals for Liverpool, the most of anyone in the current squad (Liverpool FC, 2026).",
+      "What's at stake",
+      "Victory would take Bournemouth into a major domestic cup semi-final for the first time in their history (AFC Bournemouth, 2026). This run already equals their best in the League Cup, after quarter-finals in 2015, 2018 and 2019 (Liverpool FC, 2026). For Liverpool, a semi-final place would be the quickest way to end a poor run, and beating his old club would make it even sweeter for Iraola."
+    ],
+    "sources": [
+      {
+        "label": "Liverpool FC -- Carabao Cup: 13 stats to know before Liverpool v Bournemouth",
+        "url": "https://www.liverpoolfc.com/news/carabao-cup-stats-to-know-before-liverpool-v-bournemouth"
+      },
+      {
+        "label": "Liverpool FC News -- LFC injury update: Virgil van Dijk, Ryan Gravenberch and Wataru Endo",
+        "url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo"
+      },
+      {
+        "label": "AFC Bournemouth -- Marco Rose relishing historic Carabao Cup opportunity against Liverpool",
+        "url": "https://www.afcb.co.uk/news/2026/december/15/marco-rose-relishing-historic-carabao-cup-opportunity-against-liverpool"
+      },
+      {
+        "label": "Sky Sports -- Liverpool and Bournemouth in urgent need of a win: Carabao Cup talking points",
+        "url": "https://www.skysports.com/football/news/13623728/man-city-must-avoid-cupset-against-bradford-and-an-opportunity-everton-cannot-miss-carabao-cup-talking-points"
+      },
+      {
+        "label": "VAVEL -- Iraola reacts to Carabao Cup win against Chelsea",
+        "url": "https://www.vavel.com/en/football/2026/10/29/liverpool-fc/1277212-iraola-reacts-to-carabao-cup-win-against-chelsea.html"
+      },
+      {
+        "label": "Football365 -- Liverpool vs Bournemouth prediction: Gakpo to fire Reds into the Carabao Cup semi-finals",
+        "url": "https://www.football365.com/match-preview/liverpool-vs-bournemouth-prediction-gakpo-to-fire-reds-into-the-carabao-cup-semi-finals"
+      },
+      {
+        "label": "EFL -- Carabao Cup Quarter-Final schedule confirmed",
+        "url": "https://www.efl.com/news/2026/november/04/carabao-cup-quarter-final-schedule-confirmed/"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Liverpool",
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": 69,
+    "title": "Manchester City 5-0 Bradford City: Cherki Answers Maresca as the Holders Cruise Into the Carabao Cup Semi-Finals",
+    "type": "Match Report",
+    "competition": "Carabao Cup",
+    "date": "2026-12-16",
+    "scoreline": "Manchester City 5-0 Bradford City",
+    "image": "images/citybradfordreport.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Etihad_Stadium_at_night_-_2015.jpg",
+    "imageCredit": "Photo: Higor Douglas / Wikimedia Commons (CC BY-SA 4.0)",
+    "excerpt": "Rayan Cherki scored one and set up three as Manchester City thrashed ten-man Bradford City at the Etihad, a strong reply after Enzo Maresca dropped him last month.",
+    "content": [
+      "Rayan Cherki scored once and set up three more as Manchester City beat ten-man Bradford City 5-0 at the Etihad on Tuesday night to reach the Carabao Cup semi-finals (ESPN, 2026). It is City's 15th semi-final in the competition, and the holders were rarely troubled by their third-tier visitors (Manchester City, 2026).",
+      "An early red card settles it",
+      "City were ahead inside three minutes through Nico O'Reilly (Manchester City, 2026). Bradford's night then got much harder in the seventh minute, when Matthew Pennington brought down Antoine Semenyo as the last man and was sent off (Flashscore, 2026). City's own report said referee Adam Herczeg had no option but to show the centre-back a red card (Manchester City, 2026).",
+      "Rico Lewis doubled the lead on 33 minutes (Manchester City, 2026). The game was settled within eight minutes of the restart. Substitute Rayan Ait-Nouri scored his first City goal in the 47th minute, Cherki made it four on 51 minutes, and a deflected Semenyo shot went in off Macaulay Gillesphey for an own goal two minutes later (Manchester City, 2026).",
+      "Cherki's reply",
+      "The night belonged to Cherki. Maresca dropped the 23-year-old for last month's trip to Arsenal because of his attitude in training, and he had featured only now and then since (ESPN, 2026). He was named Player of the Match (Manchester City, 2026) and now has a competition-leading five goals and five assists in eight Carabao Cup appearances, going back to last season (ESPN, 2026).",
+      "Cherki made it clear he did not see the game as a test. \"The game is not an opportunity for me, it's just my life,\" he told Sky Sports after the final whistle (Sky Sports, 2026).",
+      ">> \"The game is not an opportunity for me, it's just my life.\"",
+      "Maresca wants more",
+      "Maresca was pleased, but his message was about consistency. \"Rayan was good today but you have to be good every day,\" he said (ESPN, 2026). He explained that leaving out a player who does not train properly shows the rest of the squad that no one is treated differently (ESPN, 2026).",
+      "He was also happy with the way his team approached the tie. \"From the whistle, when we scored and before the red card, we had already shown we were professional, serious,\" Maresca said (ESPN, 2026).",
+      "Bradford's view",
+      "Bradford manager Michael Duff praised his players' resilience and the backing of the travelling supporters (Flashscore, 2026). He was frustrated, though, by his side's weakness at set pieces and their slow starts to both halves (Flashscore, 2026).",
+      "What comes next",
+      "The semi-final draw will take place after Fleetwood Town play Everton on Thursday (Manchester City, 2026). Before then, Crystal Palace host Sunderland and Liverpool host Bournemouth in tonight's other quarter-finals (EFL, 2026). City return to Premier League action at home to Hull City on Saturday (VAVEL, 2026), and on this evidence Maresca has a match-winner back in form."
+    ],
+    "sources": [
+      {
+        "label": "Manchester City -- City reach Carabao Cup semi-finals after five-star Bradford victory",
+        "url": "https://www.mancity.com/news/mens/match-report-manchester-city-bradford-city-202627-carabao-cup-63932953"
+      },
+      {
+        "label": "ESPN -- 'Work hard every day': Maresca sends message to Cherki after shining in City win",
+        "url": "https://www.espn.com/soccer/story/_/id/50793269/man-city-enzo-maresca-rayan-cherki-bradford-carabao-cup"
+      },
+      {
+        "label": "Sky Sports -- Man City vs Bradford: live Carabao Cup match updates and reaction",
+        "url": "https://www.skysports.com/football/live-blog/13624183/man-city-vs-bradford-live-carabao-cup-match-updates-news-score-and-how-to-stream-and-watch"
+      },
+      {
+        "label": "Flashscore -- Bradford boss Duff points to team's fighting spirit after defeat at Man City",
+        "url": "https://www.flashscoreusa.com/news/soccer-efl-cup-bradford-boss-duff-points-to-team-s-fighting-spirit-after-defeat-at-man-city/8pU182uh/"
+      },
+      {
+        "label": "EFL -- Carabao Cup Quarter-Final schedule confirmed",
+        "url": "https://www.efl.com/news/2026/november/04/carabao-cup-quarter-final-schedule-confirmed/"
+      },
+      {
+        "label": "VAVEL -- Premier League fixtures 2026/27: next matches and kick-off times",
+        "url": "https://www.vavel.com/en/data/premier-league/fixtures/"
+      }
+    ],
+    "featured": true,
+    "players": [
+      "Rayan Cherki"
+    ],
+    "teams": [
+      "Manchester City"
+    ]
+  },
+  {
     "id": 60,
     "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
     "type": "Match Preview",
