@@ -66,6 +66,125 @@
 
 const articles = [
   {
+    "id": 71,
+    "title": "Liverpool 4-2 Bournemouth: Victor Munoz Double and Academy Goals Send Iraola's Reds Into the Carabao Cup Semi-Finals",
+    "type": "Match Report",
+    "competition": "Carabao Cup",
+    "date": "2026-12-17",
+    "scoreline": "Liverpool 4-2 Bournemouth",
+    "image": "images/liverpoolbournemouthreport.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Andoni_Iraola_Liverpool_FC_20261103_(3).JPG",
+    "imageCredit": "Photo: Zafer / Wikimedia Commons (CC BY-SA 4.0)",
+    "excerpt": "Victor Munoz scored twice up front and academy graduates James McConnell and Trey Nyoni also struck as Liverpool beat Andoni Iraola's old club, despite a nervy late Bournemouth fightback.",
+    "content": [
+      "Liverpool are through to the Carabao Cup semi-finals after beating Bournemouth 4-2 at Anfield on Wednesday night (Sky Sports, 2026). Victor Munoz scored twice in an unfamiliar centre-forward role, and academy graduates James McConnell and Trey Nyoni also found the net (Sky Sports, 2026).",
+      "It was a good night for Andoni Iraola against the club he managed before moving to Anfield. His experimental team selection paid off (Irish News, 2026), even if late goals from Bafode Diakite and Amine Adli made the finish far more tense than it needed to be (Sky Sports, 2026).",
+      "Munoz the striker",
+      "Iraola handed Munoz a start up front, with Bradley Barcola pushed out to the right to track Bournemouth's Julio Soler (Sky Sports, 2026). It worked quickly. Munoz's cross sent McConnell through on goal for the opener (Irish News, 2026), and the Spaniard then scored twice himself, his second coming early in the second half (Sky Sports, 2026).",
+      "\"It is something we wanted to try, we had it in our minds that he can be an option in that position,\" Iraola said. He added that Bournemouth are an aggressive side who leave space in behind, and that Munoz is fast and was clinical on the night (Sky Sports, 2026).",
+      ">> \"We had it in our minds that he can be an option in that position.\"",
+      "The kids step up",
+      "McConnell, 22, joined Liverpool at under-15 level from Sunderland and was given the job of replacing Florian Wirtz in the No 10 role. After a shaky start, he grew into the game (Irish News, 2026). Iraola said McConnell \"is there whenever we need him and when he has this performance, he scores, he assists\" (Irish News, 2026).",
+      "Nyoni, 19, made it 4-0 in the 58th minute with a solo dribble and finish (Irish News, 2026). Iraola said the goal \"shows his level, his quality\" (Irish News, 2026).",
+      "A nervy finish",
+      "Bournemouth did not give up. Diakite pulled one back in the 62nd minute after a scramble in front of goal, and Adli added a second in the 73rd minute, tucking in the rebound after Giorgi Mamardashvili had saved Ben Gannon-Doak's shot (Yahoo Sports, 2026).",
+      "\"Until the 4-0, we were really good,\" Iraola admitted, warning that his side cannot switch off against a team as good as Bournemouth (Irish News, 2026).",
+      "Rose angry about the rules",
+      "Marco Rose felt the opening goal should not have stood. The ball struck Munoz's arm, which was by his side, in the build-up, and there was no VAR in operation (Irish News, 2026). \"It is not a problem of the referee, it is a problem of the rules, nobody understands it,\" Rose said (Irish News, 2026).",
+      "He was honest about the result, though. \"If you see the stats you wouldn't think we lost 4-2 but it is a deserved win for Liverpool,\" he said (Irish News, 2026). Rose also said his side had been far too easy to score against (Sky Sports, 2026). For Bournemouth, it is another exit at the quarter-final stage (Yahoo Sports, 2026).",
+      "Who's next",
+      "Liverpool join Manchester City and Crystal Palace in the last four. The final place goes to the winner of tonight's quarter-final between Fleetwood Town and Everton, with the semi-final draw straight afterwards (EFL, 2026). It is an open draw, so any club can face any other, and the first legs are due in the week starting 11 January (EFL, 2026). The final is at Wembley on Sunday 21 March 2027 (EFL, 2026)."
+    ],
+    "sources": [
+      {
+        "label": "Sky Sports -- Liverpool 4-2 Bournemouth: Victor Munoz scores two to send Reds through in Carabao Cup quarter-final",
+        "url": "https://www.skysports.com/football/news/13624413/liverpool-4-2-bournemouth-victor-munoz-scores-two-to-send-reds-through-in-carabao-cup-quarter-final"
+      },
+      {
+        "label": "Irish News -- Andoni Iraola delighted as experimental selection succeeds against Bournemouth",
+        "url": "https://www.irishnews.com/sport/soccer/andoni-iraola-delighted-as-experimental-selection-succeeds-against-bournemouth-PGYFT4YCRNK4ZFOSROEOETURB4/"
+      },
+      {
+        "label": "Yahoo Sports -- Liverpool 4-2 Bournemouth Match Report: Cherries' Late Fightback Falls Short at Anfield",
+        "url": "https://sports.yahoo.com/soccer/articles/liverpool-4-2-bournemouth-match-224920593.html"
+      },
+      {
+        "label": "EFL -- Carabao Cup Semi-Final draw details",
+        "url": "https://www.efl.com/news/2026/december/15/carabao-cup-semi-final-draw-details/"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Liverpool",
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": 72,
+    "title": "Manchester United's Free Week: Can Pochettino's Extra Training Ease a Relegation Crisis Before the Trip to Arsenal?",
+    "type": "Analysis",
+    "competition": "Premier League",
+    "date": "2026-12-17",
+    "scoreline": "",
+    "image": "images/unitedfreeweek.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Old_Trafford_2025-2026_Season_by_LOVE1TICKET.jpg",
+    "imageCredit": "Photo: Love1ticket / Wikimedia Commons (CC0 1.0)",
+    "excerpt": "Nineteenth in the table and heading to the leaders on Sunday, Manchester United finally have a full week on the training pitch. Mauricio Pochettino wants to use it, but carefully.",
+    "content": [
+      "Manchester United have something Mauricio Pochettino has not had since he took charge in November: a full week without a game (ESPN, 2026). The timing could hardly matter more. United are 19th in the Premier League after a 2-1 defeat at Crystal Palace, and their next match is away at the league leaders, Arsenal, on Sunday (ESPN, 2026).",
+      "Seven games in 22 days",
+      "Pochettino's first month has been a blur. United played seven games in 22 days after his arrival, which left almost no time to work with the squad on the training pitch (ESPN, 2026).",
+      "The results have not come either. Across all competitions his record reads one win, two draws and four defeats from seven matches, starting with a 4-0 loss at Anfield on 22 November (Squawka, 2026). United are on 11 points, level with bottom club Crystal Palace and above them only on goal difference (LiveScore, 2026).",
+      "Double sessions, but nothing crazy",
+      "Pochettino is considering double training sessions on certain days this week as he looks for a way out of trouble (ESPN, 2026). He has been careful not to overpromise. \"Sometimes we plan to have some double sessions and see if we can help, but not doing crazy things because in the end, the fragility now that we have with the circumstances that we have in the squad, it's about being careful,\" he said (ESPN, 2026).",
+      ">> \"Not doing crazy things because in the end, the fragility now that we have with the circumstances that we have in the squad, it's about being careful.\"",
+      "Some outlets have described the extra sessions as a firm plan (Yahoo Sports, 2026), but ESPN's reporting presents it as something he is still weighing up rather than a done deal (ESPN, 2026). Either way, the message is clear: Pochettino sees this week as his first real chance to coach this group, and he does not want to break it in the process.",
+      "Training under the spotlight",
+      "Even United's training ground has been in the news. A drone operator filmed Pochettino's first session at Carrington and posted around 12 minutes of footage on YouTube. The operator later apologised and the video was taken down (ESPN FC, 2026). Arsenal manager Mikel Arteta called it a \"serious issue\", and Liverpool's Andoni Iraola said it \"shouldn't be legal\" (ESPN FC, 2026).",
+      "The size of the task",
+      "Sunday's game at the Emirates kicks off at 4.30pm UK time and is live on Sky Sports (Rotowire, 2026). Arsenal go into it top of the table on 34 points, six clear of second-placed Manchester City (LiveScore, 2026).",
+      "There is a small crumb of comfort in recent history. United won 3-2 at the Emirates in this fixture in January 2026 (Wikipedia, 2026), and Rotowire notes that they have avoided defeat in three of their last four competitive meetings with Arsenal (Rotowire, 2026). The same preview still predicts a 2-1 Arsenal win (Rotowire, 2026).",
+      "What a week can change",
+      "One week on the training pitch will not undo a month of bad results. What it can give Pochettino is time to drill the basics, settle on a shape and get his ideas across without a match every three days. Whether that shows up at the Emirates against the league leaders is another question, but for a manager who has barely had a chance to coach, this week is the closest thing to a fresh start he is going to get."
+    ],
+    "sources": [
+      {
+        "label": "ESPN -- Pochettino considering double training sessions as Man United look to pull away from relegation",
+        "url": "https://www.espn.co.uk/football/story/_/id/50779420/mauricio-pochettino-double-training-sessions-manchester-united"
+      },
+      {
+        "label": "ESPN FC -- Andoni Iraola, Mikel Arteta warn of drone risk after Man United incident",
+        "url": "https://www.espn.com/soccer/story/_/id/50539774/arsenal-mikel-arteta-man-united-drone-pochettino"
+      },
+      {
+        "label": "Yahoo Sports -- Mauricio Pochettino Wants To Implement Double Sessions Ahead Of Arsenal Clash",
+        "url": "https://sports.yahoo.com/soccer/articles/mauricio-pochettino-wants-implement-double-190032318.html"
+      },
+      {
+        "label": "Squawka -- Next Man Utd manager odds after the Palace defeat",
+        "url": "https://www.squawka.com/en/outright-markets/next-man-utd-manager-odds-14-12-2026/"
+      },
+      {
+        "label": "Rotowire -- Arsenal vs Man United Prediction, Lineups & Team News",
+        "url": "https://www.rotowire.com/soccer/article/arsenal-vs-manchester-united-prediction-predicted-lineups-team-news-152006"
+      },
+      {
+        "label": "LiveScore -- Premier League standings",
+        "url": "https://www.livescore.com/en/football/england/premier-league/standings/"
+      },
+      {
+        "label": "Wikipedia -- Arsenal F.C.-Manchester United F.C. rivalry",
+        "url": "https://en.wikipedia.org/wiki/Arsenal_F.C.%E2%80%93Manchester_United_F.C._rivalry"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Manchester United"
+    ]
+  },
+  {
     "id": 60,
     "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
     "type": "Match Preview",
