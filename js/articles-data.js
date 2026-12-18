@@ -66,6 +66,138 @@
 
 const articles = [
   {
+    "id": 73,
+    "title": "Liverpool vs Tottenham Preview: Iraola Sweats on Van Dijk as De Zerbi's Spurs Try to Shake Off Hull",
+    "type": "Match Preview",
+    "competition": "Premier League",
+    "date": "2026-12-18",
+    "scoreline": "",
+    "kickoff": "2026-12-19T17:30:00+00:00",
+    "image": "images/liverpoolleedspreview.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Crowd_at_Anfield_before_the_match_1.jpg",
+    "imageCredit": "Photo: Rodhullandemu / Wikimedia Commons (CC BY-SA 4.0)",
+    "excerpt": "Liverpool host Tottenham at Anfield on Saturday evening still unsure if Virgil van Dijk's knee will let him play, while Spurs welcome back two key men after a costly defeat at Hull.",
+    "content": [
+      "Liverpool host Tottenham at Anfield on Saturday, with kick-off at 5.30pm and the game live on Sky Sports Premier League (Sky Sports, 2026). Both managers arrive with something to fix. Andoni Iraola is still waiting on his captain's knee, while Roberto De Zerbi needs a response after Spurs handed Hull City a 2-0 win on Monday (Sky Sports News, 2026).",
+      "These two sides have already met once this season. Liverpool knocked Spurs out of the Carabao Cup at Anfield in September, winning 3-1 (Liverpool FC, 2026).",
+      "Van Dijk the big doubt",
+      "The biggest question for Liverpool is Virgil van Dijk. The captain has a knee problem that is being managed day to day, and he was kept out of Wednesday's Carabao Cup quarter-final against Bournemouth because the club did not want to take any risks (This Is Anfield, 2026).",
+      "\"We don't know when we will have Virgil,\" Iraola said (This Is Anfield, 2026).",
+      ">> \"We don't know when we will have Virgil.\"",
+      "Liverpool's injury list is long. Ryan Gravenberch is still feeling pain in his heel when he wears his boots, and Wataru Endo, Giovanni Leoni, Conor Bradley, Hugo Ekitike and Vitezslav Jaros were all listed as unavailable for the Bournemouth game (This Is Anfield, 2026). The good news is that Alexis Mac Allister and Bradley Barcola are back from suspension (This Is Anfield, 2026).",
+      "Iraola's side do arrive in a better mood after beating Bournemouth 4-2 to reach the Carabao Cup semi-finals, with academy graduates James McConnell and Trey Nyoni both scoring (Irish News, 2026).",
+      "Spurs' Christmas gift",
+      "Tottenham's last outing was a painful one. They were 2-0 down at Hull inside the first half after an own goal from goalkeeper Antonin Kinsky and an Oli McBurnie penalty, given for a Mohammed Kudus handball (Sky Sports News, 2026). De Zerbi did not hide from it. \"We have made a big, big gift for Christmas to Hull City,\" he said (Yahoo Sports News, 2026).",
+      "There is better news on the team sheet. Sandro Tonali and Jan Paul van Hecke have both returned to full training (Yahoo Sports, 2026). Van Hecke missed the Hull game through illness, and Tonali was left out after feeling pain following the 1-1 draw with Arsenal on 6 December (Yahoo Sports, 2026).",
+      "Tosin Adarabioyo is a worry after he was forced off at Hull with a calf problem, and De Zerbi was due to give an update on him on Friday (Yahoo Sports, 2026).",
+      "The teenagers to watch",
+      "Saturday's game could also be a showcase for two of England's brightest young wingers, both aged 18 (Sky Sports, 2026). Rio Ngumoha has played in each of Liverpool's last 17 games and already has four England caps, while Luca Williams-Barnett scored on his first Premier League start for Spurs in a 2-0 win over Ipswich (Sky Sports, 2026). De Zerbi has called Williams-Barnett a \"special player\" and compared him to Lamine Yamal (Sky Sports, 2026).",
+      "What to expect",
+      "Spurs will feel they can hurt a Liverpool defence that may be without its leader. But they will need to cut out the mistakes that cost them at Hull, where they gave away two cheap goals in the first 21 minutes (Sky Sports News, 2026). For Liverpool, a win would build on Wednesday's cup night and give Iraola a lift heading into a busy Christmas schedule."
+    ],
+    "sources": [
+      {
+        "label": "Sky Sports -- Rio Ngumoha and Luca Williams-Barnett to showcase talent of England's next generation when Liverpool host Spurs",
+        "url": "https://www.skysports.com/football/news/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs"
+      },
+      {
+        "label": "Sky Sports News -- Hull City 2-0 Tottenham: Spurs errors gift Tigers win to move up to sixth in the Premier League",
+        "url": "https://www.skysports.com/football/news/13623680/hull-city-2-0-tottenham-spurs-errors-gift-tigers-win-to-move-up-to-sixth-in-the-premier-league"
+      },
+      {
+        "label": "This Is Anfield -- Andoni Iraola: 'We don't know' when Virgil van Dijk will be back",
+        "url": "https://www.thisisanfield.com/2026/12/andoni-iraola-virgil-van-dijk-injury-return/"
+      },
+      {
+        "label": "Liverpool FC -- Liverpool beat Spurs to secure Carabao Cup progress at Anfield",
+        "url": "https://www.liverpoolfc.com/news/liverpool-beat-spurs-secure-carabao-cup-progress-anfield"
+      },
+      {
+        "label": "Irish News -- Andoni Iraola delighted as experimental selection succeeds against Bournemouth",
+        "url": "https://www.irishnews.com/sport/soccer/andoni-iraola-delighted-as-experimental-selection-succeeds-against-bournemouth-PGYFT4YCRNK4ZFOSROEOETURB4/"
+      },
+      {
+        "label": "Yahoo Sports -- Tottenham receive major Sandro Tonali and Jan Paul van Hecke injury updates ahead of Liverpool",
+        "url": "https://sports.yahoo.com/soccer/articles/tottenham-receive-major-sandro-tonali-115239250.html"
+      },
+      {
+        "label": "Yahoo Sports News -- De Zerbi says Spurs gave Hull a 'Christmas gift' in 2-0 defeat",
+        "url": "https://sports.yahoo.com/soccer/articles/zerbi-says-spurs-gave-hull-235700293.html"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Liverpool",
+      "Tottenham Hotspur"
+    ]
+  },
+  {
+    "id": 74,
+    "title": "Manchester City vs Hull City Preview: Maresca Needs a League Win as Jakirovic's Tigers Arrive Without McBurnie",
+    "type": "Match Preview",
+    "competition": "Premier League",
+    "date": "2026-12-18",
+    "scoreline": "",
+    "kickoff": "2026-12-19T15:00:00+00:00",
+    "image": "images/cityhullpreview.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Sergej_Jakirovi%C4%87_and_Mohamed_Belloumi_17102026_(1).jpg",
+    "imageCredit": "Photo: Timmy96 / Wikimedia Commons (CC0)",
+    "excerpt": "Manchester City have won just one of their last eight league games, and now face a Hull side flying high after beating Spurs. But the Tigers will be without their top striker at the Etihad.",
+    "content": [
+      "Manchester City host newly promoted Hull City at the Etihad on Saturday at 3pm, a game that will not be shown live on UK TV (Man City, 2026). On paper it is second against sixth. City have 28 points from 15 games (Football Transfers, 2026), while Hull have 24 after their 2-0 win over Tottenham on Monday (Yahoo Sports, 2026).",
+      "City's league form is the worry for Enzo Maresca. The 3-3 draw with Chelsea last weekend means they have won just one of their last eight Premier League games (Yahoo Sports, 2026).",
+      "A cup boost for City",
+      "Midweek brought some relief. City thrashed Bradford City 5-0 to reach the Carabao Cup semi-finals (Manchester City, 2026).",
+      "Maresca has made it clear that a good night in the cup does not guarantee anyone a place. Explaining an earlier decision to leave Rayan Cherki out, he said: \"It's a way to respect all the squad when some of them are not working properly, to show that no one is different\" (365Scores, 2026).",
+      ">> \"It's a way to respect all the squad when some of them are not working properly, to show that no one is different.\"",
+      "Maresca also said that squad members who are not playing regularly are probably thinking about leaving in January (365Scores, 2026).",
+      "Hull's remarkable run",
+      "Sergej Jakirovic's side have been one of the stories of the season. On Monday they beat Spurs 2-0 at the MKM Stadium, with an own goal by Spurs goalkeeper Antonin Kinsky from a Matt Crooks cross and an Oli McBurnie penalty both coming in the first 21 minutes (Sky Sports, 2026). The win lifted Hull up to sixth (Sky Sports, 2026).",
+      "That victory came at a cost. McBurnie scored his penalty but was forced off early in the second half (Sky Sports, 2026), and he will miss the trip to Manchester (Yahoo Sports, 2026). Reports on how long he will be out differ, with one estimate of three to four weeks (Sports Mole, 2026) and others suggesting it could be longer (Yahoo Sports, 2026).",
+      "Ryan Giles is also out with a calf problem, although Jakirovic hopes he could return for the Boxing Day game against Liverpool. Joe Gelhardt is back in training and could give Hull another attacking option (Yahoo Sports, 2026).",
+      "What to expect",
+      "City should have most of the ball. The question is whether they can turn that into goals against a confident Hull side. Without McBurnie, Hull lose the striker who scored against Spurs (Sky Sports, 2026).",
+      "For Maresca, anything less than three points at home would put more pressure on a side already six points behind leaders Arsenal (Football Transfers, 2026). For Hull, even a point would be another big step in a season that keeps getting better."
+    ],
+    "sources": [
+      {
+        "label": "Sky Sports -- Hull City 2-0 Tottenham: Spurs errors gift Tigers win to move up to sixth in the Premier League",
+        "url": "https://www.skysports.com/football/news/13623680/hull-city-2-0-tottenham-spurs-errors-gift-tigers-win-to-move-up-to-sixth-in-the-premier-league"
+      },
+      {
+        "label": "Man City -- City v Hull: Kick-off time and TV information",
+        "url": "https://www.mancity.com/news/mens/city-v-hull-match-preview-pl-19-dec-63932956"
+      },
+      {
+        "label": "Manchester City -- City reach Carabao Cup semi-finals after five-star Bradford victory",
+        "url": "https://www.mancity.com/news/mens/match-report-manchester-city-bradford-city-202627-carabao-cup-63932953"
+      },
+      {
+        "label": "Yahoo Sports -- Hull City receive Oli McBurnie injury news ahead of Manchester City clash",
+        "url": "https://sports.yahoo.com/soccer/articles/hull-city-receive-oli-mcburnie-123023988.html"
+      },
+      {
+        "label": "365Scores -- Maresca sets the standard ahead of Hull City: \"No one is different\"",
+        "url": "https://www.365scores.com/news/maresca-sets-the-standard-ahead-of-hull-city-no-one-is-different-after-cherki-omission-and-january-exit-talk"
+      },
+      {
+        "label": "Sports Mole -- Oli McBurnie injury: Games Hull City star could miss after Spurs heroics",
+        "url": "https://www.sportsmole.co.uk/football/hull-city/injury-news/news/no-christmas-cheer-for-hull-as-mcburnie-injury-details-emerge-after-spurs-heroics_611256.html"
+      },
+      {
+        "label": "Football Transfers -- Premier League table 2026/27",
+        "url": "https://www.footballtransfers.com/en/leagues-cups/national/uk/premier-league"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Manchester City",
+      "Hull City"
+    ]
+  },
+  {
     "id": 60,
     "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
     "type": "Match Preview",
