@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:11:35.157Z",
+  "generatedAt": "2026-12-19T16:11:36.254Z",
   "teams": {
     "Arsenal": [
       "D",
@@ -24,10 +24,10 @@
     ],
     "Brentford": [
       "W",
+      "D",
+      "D",
       "W",
-      "D",
-      "D",
-      "W"
+      "L"
     ],
     "Brighton & Hove Albion": [
       "L",
@@ -114,10 +114,10 @@
       "L"
     ],
     "Newcastle United": [
-      "D",
       "W",
       "W",
       "L",
+      "W",
       "W"
     ],
     "Nottingham Forest": [
