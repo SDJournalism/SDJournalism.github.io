@@ -66,6 +66,152 @@
 
 const articles = [
   {
+    "id": 75,
+    "title": "Arsenal vs Manchester United Preview: Saka Misses Out as Arteta Warns the Leaders Not to Underestimate Pochettino's Strugglers",
+    "type": "Match Preview",
+    "competition": "Premier League",
+    "date": "2026-12-19",
+    "scoreline": "",
+    "kickoff": "2026-12-20T16:30:00+00:00",
+    "image": "images/arsenalunitedpreview.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:West_Ham_United_v_Arsenal_F.C.,_16_April_2023_(l).jpg",
+    "imageCredit": "Photo: Thomas Dahlstrøm Nielsen / Wikimedia Commons (CC BY-SA 4.0), cropped",
+    "excerpt": "Leaders Arsenal host 19th-placed Manchester United at the Emirates on Sunday without Bukayo Saka, while Mauricio Pochettino waits on the fitness of Matheus Cunha, Matthijs de Ligt and Lisandro Martinez.",
+    "content": [
+      "Arsenal host Manchester United at the Emirates Stadium on Sunday, with kick-off at 4.30pm UK time (DAZN, 2026). On paper it is top against nearly bottom. Mikel Arteta's champions lead the Premier League, while Mauricio Pochettino's United are 19th, above bottom club Crystal Palace only on goal difference (Yahoo Sports, 2026).",
+      "A 23-point gap",
+      "Arsenal are on 34 points from 15 games, six clear of second-placed Manchester City. United have 11 points from the same number of games (Read Man Utd, 2026). That leaves 23 points between the two sides before a ball is kicked.",
+      "Arsenal go into the game on the back of a 4-1 win over Bournemouth (Read Man Utd, 2026). United lost 2-1 at Crystal Palace last time out (Yahoo Sports, 2026). They have won only two league games all season, against Coventry City and Ipswich Town, and have not won away from home in the league yet (Yahoo Sports, 2026).",
+      "Saka out for Arsenal",
+      "Arsenal will be without Bukayo Saka, who is still recovering from a quadriceps injury (Yahoo Sports, 2026). Arteta said Saka will return to training \"pretty soon\" but did not give a date (Now Arsenal, 2026). Martin Zubimendi is also a doubt with a hamstring problem (Yahoo Sports, 2026).",
+      "There is one weakness for United to aim at. Arsenal have gone seven games in all competitions without a clean sheet (Yahoo Sports, 2026).",
+      "Arteta's warning",
+      "Asked whether United could be relegated this season, Arteta answered with one word: \"No\" (Sportskeeda, 2026). He has also warned his players not to underestimate the visitors, describing them as \"very dangerous\" (Chronicle, 2026).",
+      "\"We have discussed that with the players, and we are very much aware of that,\" Arteta said (Chronicle, 2026). United have reason to believe, too. They won 3-2 at the Emirates in this fixture in January 2026 under Michael Carrick (Wikipedia, 2026).",
+      ">> \"We have discussed that with the players, and we are very much aware of that.\"",
+      "United's fitness worries",
+      "Pochettino's biggest problem is the treatment room. Matheus Cunha, Matthijs de Ligt and Lisandro Martinez all missed the defeat at Palace, and final decisions on all three have not yet been made (Sports Mole, 2026). \"The rest, we need to evaluate day by day,\" Pochettino said (Sports Mole, 2026).",
+      "There was better news on Ayden Heaven. The young defender is available after a head clash with Harry Maguire at Selhurst Park, and Pochettino confirmed he did not suffer a concussion (Sports Mole, 2026).",
+      "United will also need to be careful at set pieces. They have conceded eight goals from set plays this season, the third most in the league (Yahoo Sports, 2026).",
+      "What to expect",
+      "Most previews expect a home win. DAZN predicts Arsenal 3-0 Manchester United (DAZN, 2026), while Yahoo Sports goes for a closer 2-1 (Yahoo Sports, 2026).",
+      "For Arsenal, three points would protect their lead at the top heading into Christmas. For United, there is a real chance they could be bottom of the table at Christmas (Yahoo Sports, 2026). Pochettino has had a full week to work with his players. Sunday will show whether that time has made a difference."
+    ],
+    "sources": [
+      {
+        "label": "Yahoo Sports -- Match Preview: Arsenal vs Manchester United",
+        "url": "https://sports.yahoo.com/soccer/articles/match-preview-arsenal-vs-manchester-234125830.html"
+      },
+      {
+        "label": "DAZN -- Arsenal vs. Manchester United: Prediction, date, venue, and how to watch Premier League match",
+        "url": "https://www.dazn.com/en-US/news/soccer/arsenal-vs-manchester-united-prediction-date-venue-and-how-to-watch-premier-league-match/1di9hx5l7r2kd18u4bqkwd356h"
+      },
+      {
+        "label": "Read Man Utd -- Arsenal v Manchester United prediction, odds and betting tips",
+        "url": "https://readmanutd.com/2026/12/18/arsenal-vs-manchester-united-prediction-odds-h2h-and-betting-tips/"
+      },
+      {
+        "label": "Sports Mole -- Arsenal vs. Man United: Final decisions on fitness of key Red Devils trio including Matheus Cunha yet to be made",
+        "url": "https://www.sportsmole.co.uk/football/man-utd/injury-news/news/final-decisions-on-fitness-of-key-man-united-trio-for-arsenal-showdown-yet-to-be-made_611450.html"
+      },
+      {
+        "label": "Now Arsenal -- Mikel Arteta provides update on Bukayo Saka ahead of Manchester United clash",
+        "url": "https://www.nowarsenal.com/latest-news/mikel-arteta-provides-update-on-bukayo-saka-ahead-of-manchester-united-clash/"
+      },
+      {
+        "label": "Sportskeeda -- Arsenal boss Mikel Arteta responds when asked if Manchester United could get relegated from the PL this season",
+        "url": "https://www.sportskeeda.com/football/news-arsenal-boss-mikel-arteta-responds-asked-manchester-united-get-relegated-pl-season"
+      },
+      {
+        "label": "Chronicle -- Arteta warns Arsenal against underestimating Man United",
+        "url": "https://chronicle.ng/arteta-warns-arsenal-aga-man-united"
+      },
+      {
+        "label": "Wikipedia -- 2025-26 Manchester United F.C. season",
+        "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Manchester_United_F.C._season"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ]
+  },
+  {
+    "id": 76,
+    "title": "Chelsea vs Aston Villa Preview: Nicolas Jackson Returns to Stamford Bridge as Emery's Unbeaten Side Chase a 12th",
+    "type": "Match Preview",
+    "competition": "Premier League",
+    "date": "2026-12-19",
+    "scoreline": "",
+    "kickoff": "2026-12-21T20:00:00+00:00",
+    "image": "images/chelseavillapreview.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Stamford_Bridge_2024-02-04.jpg",
+    "imageCredit": "Photo: Bex Walton / Wikimedia Commons (CC BY 2.0)",
+    "excerpt": "Eighth-placed Chelsea host ninth-placed Aston Villa on Monday night with one point between them. Villa are unbeaten in 11 league games, and their top scorer is the striker Chelsea sold in the summer.",
+    "content": [
+      "Chelsea and Aston Villa close the Premier League weekend at Stamford Bridge on Monday, with kick-off at 8pm UK time (ByteWire, 2026). Only one point separates them. Xabi Alonso's Chelsea are eighth on 23 points and Unai Emery's Villa are ninth on 22, both after 15 games (Squawka, 2026).",
+      "Villa's long unbeaten run",
+      "Villa arrive in excellent form. They are unbeaten in their last 11 Premier League games, a run that includes a 6-0 win at Coventry City last weekend (Football Whispers, 2026). Emery's side head to London looking to stretch that run to 12 (Sports Mole, 2026).",
+      "They have also travelled well. Villa have won three, drawn three and lost just one of their seven away league games (Squawka, 2026).",
+      "The main storyline is Nicolas Jackson. Chelsea sold the striker to Villa in the summer, and he goes back to Stamford Bridge in fine form, with 12 goals in 21 games in all competitions, including a hat-trick in that win at Coventry (Sky Sports, 2026).",
+      "The main storyline is Nicolas Jackson. Chelsea sold the striker to Villa in the summer, and he goes back to Stamford Bridge as Villa's leading scorer, with 12 goals in 21 games in all competitions, including a hat-trick in that win at Coventry (Sky Sports, 2026).",
+      "Alonso was asked whether he regrets letting Jackson go. His answer was short: \"No.\" He also said Chelsea do not need to sign a new striker in January (Sky Sports, 2026).",
+      "Chelsea team news",
+      "Alonso had better news on his own forwards. Joao Pedro, who has been out since a thigh injury in October, is back in training and will be assessed before the game (Chelsea FC, 2026). Moises Caicedo, who was forced off with a knock in the 3-3 draw at Manchester City, has been cleared. \"Moises is fine for the game,\" Alonso said (Chelsea FC, 2026).",
+      ">> \"Moises is fine for the game.\"",
+      "Chelsea have been strong at home, winning five, drawing one and losing two of their eight league games at Stamford Bridge (Squawka, 2026). They have also taken seven points from their last three league games, including a 3-0 win over Liverpool and a 2-1 win over Crystal Palace (EasyOdds, 2026).",
+      "Chelsea have been strong at home, winning five, drawing one and losing two of their eight league games at Stamford Bridge (Squawka, 2026). They are also unbeaten in December, with a 3-0 win over Liverpool and a 2-1 win over Crystal Palace before that draw at the Etihad (EasyOdds, 2026).",
+      "Villa without two experienced players",
+      "Emery will be without Victor Lindelof and Leon Goretzka. \"They have small injuries, both, for some weeks, so they are not going to be available for Monday,\" Emery said. \"More or less, Goretzka is three or four weeks and Lindelof two weeks, more or less\" (Sports Mole, 2026).",
+      "Amadou Onana remains a long-term absentee, but the rest of the squad, including Matteo Ruggeri, is fit (Sports Mole, 2026).",
+      "What to expect",
+      "Predictions are split. Squawka expects a 2-1 Chelsea win (Squawka, 2026), while Read Aston Villa predicts a 2-2 draw and points out that Villa have won five of their last eight visits to Stamford Bridge (Read Aston Villa, 2026).",
+      "The winner will finish the weekend ahead of the other going into Christmas. For Alonso, it is a chance to show Chelsea can turn a good December into a push for the top four. For Emery, a 12th league game without defeat would be another sign that Villa are ready to challenge again, and for Jackson there could be no better place to make that point."
+    ],
+    "sources": [
+      {
+        "label": "ByteWire -- Chelsea Host Aston Villa Monday: Preview, Injuries, Stats and How to Watch",
+        "url": "https://bytewire.news/chelsea-host-aston-villa-monday-preview-injuries-stats-and-how-to-watch/"
+      },
+      {
+        "label": "Squawka -- Chelsea vs Aston Villa Prediction: Stats & Lineups",
+        "url": "https://www.squawka.com/us/news/premier-league/match-preview-chelsea-vs-aston-villa-21-12-26-premier-league/"
+      },
+      {
+        "label": "Football Whispers -- Chelsea vs Aston Villa Combined XI",
+        "url": "https://footballwhispers.com/blog/chelsea-vs-aston-villa-combined-xi-2026-27"
+      },
+      {
+        "label": "Sports Mole -- Aston Villa team news: Unai Emery reveals double injury blow ahead of Chelsea showdown",
+        "url": "https://www.sportsmole.co.uk/football/aston-villa/injury-news/news/emery-reveals-double-aston-villa-injury-blow-ahead-of-chelsea-fixture_611475.html"
+      },
+      {
+        "label": "Sky Sports -- Xabi Alonso insists Chelsea do not need a new striker in January and does not regret letting Nicolas Jackson leave",
+        "url": "https://www.skysports.com/football/news/13624917/chelsea-transfer-news-xabi-alonso-insists-the-blues-do-not-need-a-new-striker-in-january-and-he-does-not-regret-letting-nicolas-jackson-leave"
+      },
+      {
+        "label": "Chelsea FC -- Xabi Alonso confirms Chelsea team news for Aston Villa",
+        "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa"
+      },
+      {
+        "label": "EasyOdds -- Chelsea vs Aston Villa preview, 21st December 2026",
+        "url": "https://easyodds.com/chelsea-vs-aston-villa-betting-odds-tips-predictions-preview-21st-december-2026"
+      },
+      {
+        "label": "Read Aston Villa -- Aston Villa can exploit Chelsea weakness in Stamford Bridge test",
+        "url": "https://readastonvilla.com/2026/12/18/aston-villa-chelsea-preview-december-2026/"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Chelsea",
+      "Aston Villa"
+    ]
+  },
+  {
     "id": 60,
     "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
     "type": "Match Preview",
