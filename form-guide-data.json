@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T16:28:46.457Z",
+  "generatedAt": "2026-12-20T20:54:15.749Z",
   "teams": {
     "Arsenal": [
       "D",
       "D",
-      "D",
       "L",
+      "W",
       "W"
     ],
     "Aston Villa": [
@@ -108,9 +108,9 @@
     ],
     "Manchester United": [
       "L",
-      "L",
       "W",
       "D",
+      "L",
       "L"
     ],
     "Newcastle United": [
@@ -191,11 +191,11 @@
       "D"
     ],
     "Ajax": [
-      "D",
       "W",
       "D",
       "W",
-      "W"
+      "W",
+      "D"
     ],
     "Porto": [
       "W",
