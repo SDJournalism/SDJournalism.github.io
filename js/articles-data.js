@@ -66,6 +66,151 @@
 
 const articles = [
   {
+    "id": 78,
+    "title": "Manchester City 2-1 Hull City: Haaland Double Takes City Within Three Points of Arsenal Despite Donnarumma Howler",
+    "type": "Match Report",
+    "competition": "Premier League",
+    "date": "2026-12-20",
+    "scoreline": "Manchester City 2-1 Hull City",
+    "image": "images/cityhullreport.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Erling_Haaland_2023.jpg",
+    "imageCredit": "Photo: Jacek Stanislawek / Wikimedia Commons (CC BY-SA 4.0), cropped",
+    "excerpt": "Erling Haaland scored twice as Manchester City beat Hull at the Etihad, but a late Gianluigi Donnarumma error gave Hull a goal and left Enzo Maresca defending his goalkeeper again.",
+    "content": [
+      "Manchester City moved to within three points of leaders Arsenal after a 2-1 win over Hull City at the Etihad Stadium on Saturday (ESPN, 2026). Erling Haaland scored both of City's goals, but the afternoon ended with more questions about goalkeeper Gianluigi Donnarumma, whose late mistake gifted Hull a goal and made for a nervy finish (Sky Sports, 2026).",
+      "The win takes Enzo Maresca's side to 31 points, three behind Arsenal, who host Manchester United on Sunday (ESPN, 2026).",
+      "Haaland breaks the deadlock",
+      "The opener came three minutes before half-time. Josko Gvardiol crossed and Haaland headed towards goal. Hull goalkeeper Konstantinos Tzolakis appeared to keep it out before the ball fell to Enzo Fernandez, and the goal was first given to Fernandez. Goal-line technology then showed that Haaland's header had already crossed the line (Sports Mole, 2026).",
+      "Fernandez, who joined City from Chelsea in September for a fee reported at £125 million (Al Jazeera, 2026), then set up the second. He drove into the box on the right and rolled a perfectly weighted cross to the back post for Haaland to slide home in the second half (Sports Mole, 2026).",
+      "The double meant Haaland equalled a Premier League record held by Alan Shearer (The Standard, 2026).",
+      "Donnarumma's latest error",
+      "City looked comfortable until late on. Then Donnarumma played the ball straight to Hull substitute Ilyas Ansah, who scored to make it 2-1 (Sports Mole, 2026). Sources give different times for the goal, but it left City holding on in the final minutes.",
+      "It was not the first costly mistake of the season from the Italian (France 24, 2026). Maresca admitted he was \"shaking\" after the error, but he stood by his goalkeeper (Sky Sports, 2026).",
+      "\"I feel shame for him because today he made some good saves,\" Maresca said (France 24, 2026). He described Donnarumma as one of the best goalkeepers in the world (Hayters, 2026).",
+      ">> \"I feel shame for him because today he made some good saves.\"",
+      "When he was asked whether Donnarumma should be dropped, Maresca replied: \"And? I just answered about Gigio.\" He stopped short of guaranteeing that the Italian will keep his place when City travel to Newcastle on Boxing Day (France 24, 2026).",
+      "Hull take heart",
+      "Hull manager Sergej Jakirovic admitted that City were the better side, and he praised Haaland as perhaps the best striker in the world over the last five years (AOL, 2026). He felt the late goal briefly gave his players a chance.",
+      "\"One mistake from keeper, we have hope but unfortunately we didn't have strength to go on,\" Jakirovic said (AOL, 2026).",
+      "Jakirovic also had bad news on his top scorer. He said Oli McBurnie will be out for at least three to four weeks (AOL, 2026).",
+      "What it means",
+      "For City, this was a win that keeps the pressure on Arsenal going into Christmas (ESPN, 2026). Haaland continues to carry the attack, and Maresca again praised him both for his goals and as a leader in the squad (Hayters, 2026).",
+      "But Donnarumma's form is now a real talking point. City conceded only once, and it came from their own goalkeeper. With a trip to Newcastle next, Maresca's decision in goal will be one of the big stories of the Christmas period."
+    ],
+    "sources": [
+      {
+        "label": "ESPN -- Erling Haaland scores twice to beat Hull, Man City put pressure on leaders Arsenal",
+        "url": "https://www.espn.com/soccer/story/_/id/50827833/erling-haaland-man-city-hull-arsenal"
+      },
+      {
+        "label": "Sky Sports -- Man City 2-1 Hull: Enzo Maresca says he was 'shaking' after Gianluigi Donnarumma error",
+        "url": "https://www.skysports.com/football/news/13625888/man-city-2-1-hull-enzo-maresca-says-he-was-shaking-after-gianluigi-donnarumma-error"
+      },
+      {
+        "label": "Sports Mole -- Man City 2-1 Hull City: Highlights, man of the match, stats",
+        "url": "https://www.sportsmole.co.uk/football/man-city/result/tigers-mauled-by-haaland-inspired-man-city-as-maresca-is-gifted-early-christmas-present_611519.html"
+      },
+      {
+        "label": "France 24 -- Maresca backs Donnarumma after Man City keeper's latest howler",
+        "url": "https://www.france24.com/en/live-news/20261219-maresca-backs-donnarumma-after-man-city-keeper-s-latest-howler"
+      },
+      {
+        "label": "Hayters -- 'He's one of the best in the world' - Maresca defends Donnarumma and hails Haaland after win over Hull",
+        "url": "https://hayters.com/hes-one-of-the-best-in-the-world-maresca-defends-donnarumma-and-hails-haaland-after-win-over-hull/"
+      },
+      {
+        "label": "AOL -- 'Crucial mistakes' cost Hull City - Jakirovic",
+        "url": "https://www.aol.com/articles/crucial-mistakes-cost-hull-city-185501829.html"
+      },
+      {
+        "label": "The Standard -- Haaland equals Shearer record with double as Man City survive Hull scare",
+        "url": "https://www.thestandard.com.hk/football/article/351853/Haaland-equals-Shearer-record-with-double-as-Man-City-survive-Hull-scare"
+      },
+      {
+        "label": "Al Jazeera -- Fernandez transfers to Man City from Chelsea in joint British record fee",
+        "url": "https://www.aljazeera.com/sports/2026/9/1/fernandez-transfers-to-man-city-from-chelsea-in-joint-british-record-fee"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Manchester City",
+      "Hull City"
+    ]
+  },
+  {
+    "id": 77,
+    "title": "Liverpool 2-1 Tottenham: Gakpo Double Sends Iraola's Reds Third as De Zerbi Fumes Over Penalty Call",
+    "type": "Match Report",
+    "competition": "Premier League",
+    "date": "2026-12-20",
+    "scoreline": "Liverpool 2-1 Tottenham Hotspur",
+    "image": "images/liverpoolspursreport.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Cody_Gakpo_Liverpool_FC_20261103_(1).JPG",
+    "imageCredit": "Photo: Zafer / Wikimedia Commons (CC BY-SA 4.0), cropped",
+    "excerpt": "Cody Gakpo scored in each half, heading a late winner from Bradley Barcola's cross, as Liverpool beat Spurs at Anfield. Roberto De Zerbi called it an unfair result after a penalty appeal was turned down.",
+    "content": [
+      "Cody Gakpo scored twice as Liverpool beat Tottenham Hotspur 2-1 at Anfield on Saturday evening (Al Jazeera, 2026). James Maddison had levelled for Spurs early in the second half, but Gakpo headed a late winner to send Andoni Iraola's side up to third in the Premier League (Sky Sports, 2026).",
+      "Liverpool now have 29 points, two behind Manchester City and five behind leaders Arsenal. Spurs stay 12th on 20 points after a second league defeat in a row (ESPN, 2026).",
+      "Gakpo strikes first",
+      "Gakpo opened the scoring in the 37th minute (Sky Sports, 2026). Spurs responded well after the break, and Maddison equalised in the 55th minute (Sky Sports, 2026).",
+      "Both teams had chances to win it. Alisson made a big save from a deflected Mathys Tel effort after the break (This Is Anfield, 2026), and Dominic Solanke wasted two golden chances for the visitors (TNT Sports, 2026).",
+      "Barcola and Gakpo combine",
+      "The winner came with seven minutes left. Bradley Barcola, who joined Liverpool from Paris Saint-Germain in the summer (Al Jazeera, 2026), stood up a cross to the back post. Gakpo rose to head it powerfully past Spurs goalkeeper Antonin Kinsky (Sky Sports, 2026).",
+      "Iraola called it a \"much-needed win\" (Goal, 2026). He said his team probably had the clearest chances, adding: \"Luckily for us, we could score the winner with Cody\" (Yahoo Sports, 2026).",
+      "He was also full of praise for his forward. \"I think he's normally playing well this season,\" Iraola said of Gakpo (Yahoo Sports, 2026). The Liverpool boss added that Virgil van Dijk is close to a return and that he is confident the captain will be available for the next game against Hull (Yahoo Sports, 2026).",
+      "De Zerbi angry over penalty",
+      "Spurs left Anfield furious about one moment. Barcola appeared to catch Destiny Udogie in the box, but referee Chris Kavanagh waved the appeal away, and VAR John Brooks did not step in (ESPN FC, 2026).",
+      "Roberto De Zerbi felt his side deserved more. \"An unfair result, we didn't deserve to lose,\" the Spurs head coach said. \"We created many chances and didn't suffer much\" (ESPN FC, 2026).",
+      ">> \"An unfair result, we didn't deserve to lose.\"",
+      "He was even stronger about the penalty. \"It was a clear penalty and tomorrow we will wait for the excuse like last season,\" De Zerbi said. \"I think it's impossible not to see a clear penalty in that situation\" (ESPN FC, 2026).",
+      "Maddison agreed with his manager. \"It's just a clear foul,\" he said, and he went to speak to the referee after the final whistle to ask for an explanation (ESPN FC, 2026).",
+      "What it means",
+      "For Liverpool, this was an important result. It lifts them back into the top three and keeps them in touch with City and Arsenal going into Christmas (Goal, 2026). Gakpo has been one of their most reliable players, and he showed it again in a tight game.",
+      "For Spurs, it is a frustrating run, with this their second league defeat in a row (ESPN, 2026). De Zerbi's side played well for long spells, but they are 12th and have now lost six league games this season (ESPN, 2026)."
+    ],
+    "sources": [
+      {
+        "label": "Al Jazeera -- Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
+        "url": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace"
+      },
+      {
+        "label": "Sky Sports -- Liverpool 2-1 Tottenham: Cody Gakpo scores twice to haunt Spurs as Reds go third in Premier League",
+        "url": "https://www.skysports.com/football/news/13623823/liverpool-2-1-tottenham-cody-gakpo-scores-twice-to-haunt-spurs-as-reds-go-third-in-premier-league"
+      },
+      {
+        "label": "ESPN -- Liverpool 2-1 Spurs (20 Dec, 2026) Game Analysis",
+        "url": "https://www.espn.com.au/football/report/_/gameId/401879200"
+      },
+      {
+        "label": "ESPN FC -- Tottenham's De Zerbi slams officials in defeat: 'We're waiting for another excuse'",
+        "url": "https://www.espn.com/soccer/story/_/id/50829920/tottenham-penalty-liverpool-roberto-de-zerbi"
+      },
+      {
+        "label": "Yahoo Sports -- Liverpool 2-1 Tottenham: What Iraola and Gakpo said",
+        "url": "https://sports.yahoo.com/soccer/articles/liverpool-2-1-tottenham-iraola-201514890.html"
+      },
+      {
+        "label": "Goal -- 'A much-needed win!' - Andoni Iraola hails Liverpool's victory over Tottenham",
+        "url": "https://www.goal.com/en-us/news/-andoni-iraola-liverpool-victory-tottenham-cody-gakpo-premier-league-/bltb5d215d08af6e144"
+      },
+      {
+        "label": "This Is Anfield -- Liverpool 2-1 Tottenham: Player Ratings",
+        "url": "https://www.thisisanfield.com/2026/12/liverpool-2-1-tottenham-player-ratings-2026/"
+      },
+      {
+        "label": "TNT Sports -- Liverpool 2-1 Tottenham Hotspur: Cody Gakpo double sinks Spurs with Dominic Solanke wasting two golden chances",
+        "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/liverpool-tottenham-hotspur_mtc21883031/live-commentary.shtml"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Liverpool",
+      "Tottenham Hotspur"
+    ]
+  },
+  {
     "id": 60,
     "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
     "type": "Match Preview",
