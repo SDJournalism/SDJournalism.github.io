@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:20:40.550Z",
+  "generatedAt": "2026-12-20T16:28:46.457Z",
   "teams": {
     "Arsenal": [
       "D",
@@ -31,9 +31,9 @@
     ],
     "Brighton & Hove Albion": [
       "L",
-      "L",
       "D",
       "D",
+      "W",
       "W"
     ],
     "Chelsea": [
@@ -53,15 +53,15 @@
     "Crystal Palace": [
       "L",
       "L",
-      "L",
       "D",
-      "W"
+      "W",
+      "D"
     ],
     "Everton": [
-      "L",
       "D",
       "L",
       "D",
+      "L",
       "L"
     ],
     "Fulham": [
@@ -79,8 +79,8 @@
       "L"
     ],
     "Ipswich Town": [
-      "L",
       "D",
+      "L",
       "L",
       "L",
       "L"
@@ -121,17 +121,17 @@
       "W"
     ],
     "Nottingham Forest": [
-      "L",
       "W",
       "D",
       "D",
-      "D"
+      "D",
+      "W"
     ],
     "Sunderland": [
-      "D",
       "L",
       "L",
       "W",
+      "D",
       "D"
     ],
     "Tottenham Hotspur": [
