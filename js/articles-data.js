@@ -65,6 +65,161 @@
    ============================================================ */
 
 const articles = [
+    {
+      "id": 80,
+      "title": "Ipswich Sack Gary O'Neil: Brighton Rout Ends Six-Month Reign as Vitor Pereira Emerges as Favourite",
+      "type": "Analysis",
+      "competition": "Premier League",
+      "date": "2026-12-21",
+      "scoreline": "",
+      "image": "images/ipswichoneilsacked.jpg",
+      "imageLink": "https://commons.wikimedia.org/wiki/File:Portman_Road_01.jpg",
+      "imageCredit": "Photo: James Cracknell / Wikimedia Commons (CC BY-SA 4.0)",
+      "excerpt": "Ipswich Town have sacked Gary O'Neil hours after a 4-0 defeat at Brighton left them 19th and without a win in ten league games. Vitor Pereira is the early favourite to replace him.",
+      "content": [
+        "Ipswich Town have sacked manager Gary O'Neil after Sunday's 4-0 defeat at Brighton, ending his time at Portman Road after just six months (TNT Sports, 2026). The club acted within hours of the final whistle, with Ipswich 19th in the Premier League and without a win in ten matches (Football365, 2026).",
+        "\"The club can confirm that it has parted company with manager Gary O'Neil with immediate effect,\" an Ipswich statement read. The club thanked O'Neil for his efforts and said it would \"communicate further with supporters in due course\" (TNT Sports, 2026).",
+        "The final straw at the Amex",
+        "Sunday's 4-0 defeat at the Amex proved to be O'Neil's last game in charge (Sky Sports, 2026). Diego Gomez scored twice, Pascal Gross added a long-range strike and substitute Yankuba Minteh headed in a late fourth from a Maxim De Cuyper corner. The win lifted Fabian Hurzeler's side to third (beIN Sports, 2026).",
+        "Hurzeler said his players were \"very disciplined\" and \"brilliant at the basics\" (beIN Sports, 2026). For Ipswich, it was a very different afternoon. The travelling fans chanted for O'Neil to be sacked as the winless run stretched to ten games (Goal News, 2026).",
+        "O'Neil's last words as manager",
+        "O'Neil was defiant after the match. He said he accepted the noise and the fans' frustration, and that he would rather supporters criticised him than his players (Goal News, 2026).",
+        "He also explained why he took the job. \"I could have stayed in a mid-table job in France,\" he said, pointing out that he had chosen the pressure of the Premier League instead (Goal News, 2026). He argued that Ipswich were only one win away from climbing a lot of places. A few hours later, he was out of a job (TNT Sports, 2026).",
+        ">> \"I could have stayed in a mid-table job in France.\"",
+        "A short reign",
+        "O'Neil was appointed on 23 June 2026 on a three-year deal, arriving from French side Strasbourg (Ipswich Town, 2026). He replaced Kieran McKenna, who stepped down after guiding Ipswich back to the top flight (ESPN, 2026). The club said at the time that he was the 20th manager in its 90-year professional history (Ipswich Town, 2026).",
+        "It was a big move for a coach who had already managed Bournemouth and Wolves in the Premier League (ESPN, 2026). Six months later, his Portman Road project is over.",
+        "The pressure had been building for weeks. Before Sunday, bookmakers already had O'Neil as the favourite to be the next Premier League manager to leave his post (Squawka, 2026).",
+        "Who comes next?",
+        "Vitor Pereira has emerged as the leading candidate to take over (Goal, 2026). Bookmaker BetVictor made Pereira the favourite to be the next Ipswich manager, with Sean Dyche among the other names in the betting (Freebets, 2026). Ipswich have not yet named a replacement.",
+        "What it means",
+        "Ipswich join Manchester United and Crystal Palace on the list of Premier League clubs to change manager this season, and the timing is brutal. The Christmas fixtures come thick and fast, so whoever takes over will have very little time on the training ground.",
+        "The positive for Ipswich is that the gap is not huge. O'Neil himself said on Sunday that one win could change their position (Goal News, 2026). The new manager's job is to find that win quickly, because a winless run of ten games has turned a promoted club's season into a relegation fight."
+      ],
+      "sources": [
+        {
+          "label": "TNT Sports -- Ipswich Town sack manager Gary O'Neil after latest Premier League defeat to Brighton & Hove Albion",
+          "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/gary-oneil-sacked-by-ipswich-town-poor-premier-league-results_sto23365168/story.shtml"
+        },
+        {
+          "label": "Football365 -- Gary O'Neil sacked with Ipswich 19th as favourite to take over revealed",
+          "url": "https://www.football365.com/news/gary-o-neil-sacked-ipswich-19th-vitor-pereira"
+        },
+        {
+          "label": "Goal -- Ipswich sack Gary O'Neil after just six months following 4-0 Brighton thrashing as Vitor Pereira emerges as leading candidate",
+          "url": "https://www.goal.com/en-us/news/ipswich-sack-gary-oneil-six-months-following-4-0-brighton-thrashing-vitor-pereira-emerges-leading-candidate/bltcb5f3f61008310a1"
+        },
+        {
+          "label": "Goal News -- 'I could have stayed in a mid-table job in France' - Defiant Gary O'Neil vows to fight on amid Ipswich sacking chants",
+          "url": "https://www.goal.com/en-us/news/could-stayed-mid-table-job-france-defiant-gary-oneil-vows-fight-amid-ipswich-sacking-chants/blt4deba72ab7e073cf"
+        },
+        {
+          "label": "beIN Sports -- Hurzeler hails 'brilliant' Brighton for getting basics right in Ipswich rout",
+          "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/hurzeler-hails-brilliant-brighton-for-getting-basics-right-in-ipswich-rout-2026-12-20"
+        },
+        {
+          "label": "Sky Sports -- Brighton 4-0 Ipswich: Seagulls run riot to end Gary O'Neil's tenure as Tractor Boys boss",
+          "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/7641190721675258232"
+        },
+        {
+          "label": "Ipswich Town -- Welcome, Gary O'Neil",
+          "url": "https://www.itfc.co.uk/news/2026/june/23/gary-oneil-appointed-ipswich-town-manager/"
+        },
+        {
+          "label": "ESPN -- Ipswich Town announce Gary O'Neil as new manager ahead of Premier League return",
+          "url": "https://www.espn.com/soccer/story/_/id/49119895/ipswich-town-announce-gary-o-neil-new-manager-ahead-premier-league-return"
+        },
+        {
+          "label": "Freebets -- Next Ipswich Manager Odds: Pereira Favourite to Replace O'Neil",
+          "url": "https://www.freebets.com/news/next-ipswich-manager-odds-vitor-pereira-favourite-to-replace-gary-oneil/"
+        },
+        {
+          "label": "Squawka -- Premier League sack race odds: Gary O'Neil favourite with Ipswich in the bottom three",
+          "url": "https://www.squawka.com/en/outright-markets/next-premier-league-manager-sacked-odds-13-12-2026/"
+        }
+      ],
+      "featured": true,
+      "players": [],
+      "teams": []
+    },
+    {
+      "id": 79,
+      "title": "Arsenal 3-2 Manchester United: Havertz Goal Proves Decisive as Pochettino's Side Sink to the Bottom at Christmas",
+      "type": "Match Report",
+      "competition": "Premier League",
+      "date": "2026-12-20",
+      "scoreline": "Arsenal 3-2 Manchester United",
+      "image": "images/arsenalunitedreport.jpg",
+      "imageLink": "https://commons.wikimedia.org/wiki/File:1_kai_havertz_2026.jpg",
+      "imageCredit": "Photo: Chensiyuan / Wikimedia Commons (CC BY-SA 4.0)",
+      "excerpt": "Christos Tzolis, Piero Hincapie and Kai Havertz scored as Arsenal held off a Bruno Fernandes double to go six points clear, leaving Manchester United bottom of the table at Christmas for the first time since 1936.",
+      "content": [
+        "Arsenal moved six points clear at the top of the Premier League with a 3-2 win over Manchester United at the Emirates on Sunday (Yahoo Sports, 2026). Kai Havertz scored the goal that proved decisive, and the defeat leaves United bottom of the table on Christmas Day (Sky Sports, 2026).",
+        "It is the first time United have been bottom at Christmas since 1936 (LBC, 2026). Crystal Palace's draw at Sunderland earlier in the day had already pushed Mauricio Pochettino's side to the foot of the table before kick-off (LBC, 2026).",
+        "A dream first half for Arsenal",
+        "Arsenal made a flying start. Christos Tzolis put them ahead after seven minutes with his first goal for the club, a strike from outside the box (Arseblog, 2026). Piero Hincapie doubled the lead in the 32nd minute with a diving header from Ben White's cross (Arseblog, 2026).",
+        "United were handed a way back in first-half stoppage time. Gabriel was penalised after a coming together with Harry Maguire (Arseblog, 2026), and Bruno Fernandes scored the penalty to make it 2-1 at the break (Sky Sports, 2026).",
+        "Havertz strikes, Fernandes replies",
+        "Havertz restored Arsenal's two-goal lead four minutes after half-time (Yahoo Sports, 2026). That should have been the end of the contest, but Fernandes struck again almost straight away to make it 3-2 in the 52nd minute (Sky Sports, 2026).",
+        "From there, United were the better side. Diogo Dalot hit the post as the visitors pushed for an equaliser, but Arsenal held on (ESPN, 2026).",
+        "Arteta angry at the penalty",
+        "Mikel Arteta was pleased with the three points but not with the way his side let the game get tight. He admitted that Arsenal created \"unnecessary nerves\" in the second half (beIN Sports, 2026).",
+        "The Arsenal manager was also furious about the penalty. He insisted that the contact between Gabriel and Maguire was \"never a penalty\" (Arseblog, 2026).",
+        "Pochettino: 'a disaster'",
+        "Pochettino did not hide from where his team are. He said that being in the bottom three is a disaster for a club of United's size (Sky Sports News, 2026).",
+        "\"It's a disaster for a club, for Manchester United,\" Pochettino said, while also warning people not to create a \"drama\" around the club being bottom rather than second-from-bottom (Goal, 2026).",
+        ">> \"It's a disaster for a club, for Manchester United.\"",
+        "He did find positives. He insisted his side have the quality to stay up (Goal, 2026), and he said United will win games if they play the way they did in the second half (Manchester United, 2026). He also called Fernandes \"unbelievable\" after his captain's double (The Niche, 2026).",
+        "What it means",
+        "For Arsenal, this was a win that mattered more than the performance. Arteta's side go into the Christmas fixtures with a six-point lead at the top (Yahoo Sports, 2026).",
+        "For United, the picture is bleak. Pochettino only took charge in November, and his side have now spent the build-up to Christmas at the very bottom. The second-half display at the Emirates gives him something to build on, but performances will not be enough on their own. United need wins, and they need them fast."
+      ],
+      "sources": [
+        {
+          "label": "Yahoo Sports -- Match Report: Arsenal survive Manchester United scare to move six points clear",
+          "url": "https://sports.yahoo.com/soccer/articles/match-report-arsenal-survive-manchester-184500113.html"
+        },
+        {
+          "label": "Sky Sports -- Arsenal 3-2 Man Utd: Kai Havertz goal decisive as Gunners leave Red Devils bottom of Premier League at Christmas",
+          "url": "https://www.skysports.com/football/news/13623827/arsenal-3-2-man-utd-kai-havertz-goal-decisive-as-gunners-leave-red-devils-bottom-of-premier-league-at-christmas"
+        },
+        {
+          "label": "Sky Sports News -- Arsenal 3-2 Man Utd: Mauricio Pochettino says being in bottom three at Christmas a 'disaster' as Mikel Arteta fumes at penalty",
+          "url": "https://www.skysports.com/football/news/13626285/arsenal-3-2-man-utd-mauricio-pochettino-says-being-in-bottom-three-at-christmas-a-disaster-as-mikel-arteta-fumes-at-penalty"
+        },
+        {
+          "label": "LBC -- Manchester United bottom at Christmas for first time in 90 years after 3-2 defeat to Arsenal",
+          "url": "https://www.lbc.co.uk/article/manchester-united-bottom-christmas-arsenal-loss-3-2-5Hjdpj7_2/"
+        },
+        {
+          "label": "Arseblog -- \"Unnecessary nerves\" and \"never a penalty\" - Arteta reacts to win over United",
+          "url": "https://arseblog.news/2026/12/arteta-reacts-united-dec-2026/"
+        },
+        {
+          "label": "beIN Sports -- Arteta admits Arsenal created 'unnecessary nerves' in Man Utd victory",
+          "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/arteta-admits-arsenal-created-unnecessary-nerves-in-man-utd-victory-2026-12-20"
+        },
+        {
+          "label": "ESPN -- Arsenal 3-2 Man Utd (Dec 20, 2026) Game Analysis",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401879204"
+        },
+        {
+          "label": "Goal -- 'It's a disaster for a club, for Manchester United' - Mauricio Pochettino warns against Christmas 'drama' after 3-2 Arsenal loss",
+          "url": "https://www.goal.com/en-qa/news/disaster-club-manchester-united-mauricio-pochettino-warns-against-christmas-drama-3-2-arsenal-loss/blt6941f8849db6766c"
+        },
+        {
+          "label": "The Niche -- Pochettino hails Bruno Fernandes after netting a brace in Man United's 3-2 defeat to Arsenal",
+          "url": "https://thenicheng.com/pochettino-hails-bruno-fernandes-after-netting-a-brace-in-man-uniteds-3-2-defeat-to-arsenal-says-he-was-unbelievable/"
+        },
+        {
+          "label": "Manchester United -- Pochettino: Man Utd will win games playing like that",
+          "url": "https://www.manutd.com/en/news/pochettino-reaction-to-defeat-at-arsenal-20-dec-2026"
+        }
+      ],
+      "featured": true,
+      "players": [],
+      "teams": []
+    },
   {
     "id": 60,
     "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
