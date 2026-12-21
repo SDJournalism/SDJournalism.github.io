@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:43:23.834Z",
+  "generatedAt": "2026-12-21T23:56:11.206Z",
   "teams": {
     "Arsenal": [
       "D",
@@ -9,10 +9,10 @@
       "W"
     ],
     "Aston Villa": [
-      "D",
       "W",
       "D",
       "D",
+      "W",
       "W"
     ],
     "Bournemouth": [
@@ -38,10 +38,10 @@
     ],
     "Chelsea": [
       "L",
-      "L",
       "W",
       "W",
-      "D"
+      "D",
+      "L"
     ],
     "Coventry City": [
       "L",
@@ -199,8 +199,8 @@
     ],
     "Porto": [
       "W",
-      "W",
       "D",
+      "W",
       "W",
       "W"
     ]
