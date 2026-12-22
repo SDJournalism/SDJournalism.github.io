@@ -66,6 +66,185 @@
 
 const articles = [
   {
+    "id": 82,
+    "title": "Bottom at Christmas: Why Manchester United Can Still Escape, and What the Four Survivors Did",
+    "type": "Analysis",
+    "competition": "Premier League",
+    "date": "2026-12-22",
+    "scoreline": "",
+    "image": "images/unitedbottomchristmas.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_v_PSG_preseason_2026.jpg",
+    "imageCredit": "Photo: Jahrenvisuals / Wikimedia Commons (CC BY 4.0)",
+    "excerpt": "Thirty of the 34 teams bottom of the Premier League at Christmas went down. Manchester United are only two points from safety, and two home games in four days could decide which list they join.",
+    "content": [
+      "Manchester United will spend Christmas Day at the bottom of the top flight for the first time in 90 years (The Analyst, 2026). Sunday's 3-2 defeat at Arsenal left them 20th, with 11 points from 16 games (Sky Sports, 2026).",
+      "History says that is usually a death sentence. Of the 34 teams to be bottom of the Premier League at Christmas, 30 have been relegated (The Analyst, 2026). But four got out, and United have one big thing in their favour.",
+      "The gap is tiny",
+      "United are only two points from safety. According to Opta, no team that was bottom at Christmas has ever had such a small gap to make up (TNT Sports, 2026).",
+      "The predictions reflect that. TNT Sports puts United's chance of relegation at 38.34% on Opta's supercomputer, which makes them only the fifth most likely team to go down (TNT Sports, 2026). The Analyst's own piece after the Arsenal game had the figure a little higher, at 41.3% (The Analyst, 2026). Either way, the computer thinks United are more likely to stay up than go down.",
+      "How the four survivors did it",
+      "West Brom were the first, in 2004-05. Bryan Robson's side were eight points from safety going into the Boxing Day games and still finished 17th (ESPN, 2026).",
+      "Sunderland followed in 2013-14. They were bottom and seven points adrift with six games left, but climbed all the way to 14th (ESPN, 2026).",
+      "Leicester did it a year later, winning seven of their last nine matches to finish 14th as well (ESPN, 2026).",
+      "Wolves are the most recent, in 2022-23. They announced the signing of Matheus Cunha on Christmas Day, and Julen Lopetegui led them to 13th (ESPN, 2026). Cunha is now a United player, so there is someone in the dressing room who has lived through this before.",
+      "The lesson is that none of these teams needed to be safe by New Year. Sunderland and Leicester both left it very late. What saves teams is winning games, and that is exactly what United have not been doing.",
+      "The worrying part",
+      "The new manager bounce has not arrived. United have lost five of their six league games since Mauricio Pochettino replaced Michael Carrick (Citizen Digital, 2026).",
+      "Pochettino still insists his side have what it takes to survive (Malay Mail, 2026). His captain is just as sure. \"It won't happen to Manchester United,\" Bruno Fernandes said when he was asked about the club's Christmas position (Sky Sports, 2026).",
+      ">> \"It won't happen to Manchester United.\"",
+      "Fernandes backed up his words with both United goals at the Emirates (NBC Sports, 2026). The attack gave them hope there, but NBC Sports described the defending as \"woeful\" (NBC Sports, 2026).",
+      "Two games that could change everything",
+      "United host Nottingham Forest on Sunday 27 December at 4.30pm, then Sunderland at Old Trafford on Wednesday 30 December at 7.30pm (Manchester United, 2026). Paul Merson has called them United's biggest games in 20 years (Sky Sports News, 2026).",
+      "Gary Neville described the pair as \"six-point bankers\", but also warned that United could be stuck in the relegation zone until April or May (World Soccer Talk, 2026).",
+      "Neither game is a gimme. Forest are unbeaten in five league games (Sports Illustrated, 2026), and Sunderland are in the relegation fight too. After that, United go to Brighton on 2 January and host Newcastle on 7 January (Manchester United, 2026).",
+      "The verdict",
+      "United's position is embarrassing, but it is not hopeless. West Brom came back from eight points behind, and United are two behind with 22 games to play. The four survivors show that the table at Christmas is not final. They also show that only wins get you out, and there may not be two better chances to start than these."
+    ],
+    "sources": [
+      {
+        "label": "The Analyst -- Man Utd to Spend Christmas Bottom of Top-Flight Table for First Time in 90 Years",
+        "url": "https://theanalyst.com/articles/manchester-united-bottom-premier-league-table-christmas-arsenal-defeat"
+      },
+      {
+        "label": "TNT Sports -- Only four Premier League teams were bottom at Christmas and survived - but this is why Manchester United have hope",
+        "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/manchester-united-four-teams-bottom-christmas-survived-why-hope_sto23366653/story.shtml"
+      },
+      {
+        "label": "ESPN -- Man United bottom at Christmas: Who has survived from here?",
+        "url": "https://africa.espn.com/football/story/_/id/50841051/man-united-premier-league-relegation-survival-mauricio-pochettino"
+      },
+      {
+        "label": "Sky Sports -- Bruno Fernandes insists relegation 'won't happen' to Man Utd despite club being bottom of table at Christmas",
+        "url": "https://www.skysports.com/football/news/13626270/bruno-fernandes-insists-relegation-wont-happen-to-man-utd-despite-club-being-bottom-of-table-at-christmas"
+      },
+      {
+        "label": "Sky Sports News -- Man Utd's next two games against Nottingham Forest and Sunderland are their biggest in 20 years, says Paul Merson",
+        "url": "https://www.skysports.com/football/news/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson"
+      },
+      {
+        "label": "Citizen Digital -- Man Utd slump to bottom of Premier League after defeat at Arsenal",
+        "url": "https://citizen.digital/article/man-utd-slump-to-bottom-of-premier-league-after-defeat-at-arsenal-n395930"
+      },
+      {
+        "label": "Sports Illustrated -- Man Utd's Next Five Fixtures After Humiliating Christmas Fate Sealed",
+        "url": "https://www.si.com/soccer/man-utd-next-five-fixtures-humiliating-christmas-fate-sealed"
+      },
+      {
+        "label": "Malay Mail -- Bottom at Christmas, but Pochettino insists Man Utd have what it takes to survive",
+        "url": "https://www.malaymail.com/news/sports/2026/12/21/bottom-at-christmas-but-pochettino-insists-man-utd-have-what-it-takes-to-survive/247971"
+      },
+      {
+        "label": "NBC Sports -- Bottom at Christmas, but did Manchester United show they are capable of a great escape against relegation?",
+        "url": "https://www.nbcsports.com/soccer/news/bottom-at-christmas-but-did-manchester-united-show-they-are-capable-of-a-great-escape-against-relegation"
+      },
+      {
+        "label": "Manchester United -- Christmas and New Year fixtures confirmed",
+        "url": "https://www.manutd.com/en/news/christmas-and-new-year-fixtures-confirmed-2026-27"
+      },
+      {
+        "label": "World Soccer Talk -- Manchester United news and rumors today, December 21, 2026",
+        "url": "https://worldsoccertalk.com/news/manchester-united-news-and-rumors-today-december-21-2026/"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Manchester United"
+    ]
+  },
+  {
+    "id": 81,
+    "title": "Chelsea 0-2 Aston Villa: Alysson Double Gives Emery an Early Christmas Present on a Night of VAR Drama",
+    "type": "Match Report",
+    "competition": "Premier League",
+    "date": "2026-12-21",
+    "scoreline": "Chelsea 0-2 Aston Villa",
+    "image": "images/chelseavillareport.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:St._Louis_City_vs_Aston_Villa_(Jul_2025)_04.jpg",
+    "imageCredit": "Photo: u/reepers_hellcat / Wikimedia Commons (CC BY 4.0)",
+    "excerpt": "Alysson scored twice in the first half as ten-man Aston Villa won at Stamford Bridge to go above Chelsea into seventh. Joao Gomes was sent off, Alysson's own red card was overturned and Chelsea had two goals ruled out.",
+    "content": [
+      "Aston Villa won 2-0 at Chelsea on Monday night despite playing much of the second half with ten men (Irish Examiner, 2026). Alysson scored both goals before the break, and the win took Unai Emery's side above Chelsea and up to seventh in the Premier League (Aston Villa, 2026).",
+      "It was a chaotic evening at Stamford Bridge. Joao Gomes was sent off, Alysson had a red card overturned, and Chelsea had two goals ruled out for offside (Sky Sports, 2026).",
+      "Alysson does the damage early",
+      "Villa needed only nine minutes to go in front. Johan Manzambi put in a cross and Alysson headed it home (NBC Sports, 2026).",
+      "The second came in the 37th minute (Irish Examiner, 2026). Manzambi was the creator again, beating Estevao before setting up Alysson (Chelsea FC, 2026). Manzambi now has the most assists in the Premier League this season (Aston Villa, 2026).",
+      "Alysson is in superb form. He has seven goals in his last seven league appearances (Aston Villa, 2026), and nobody in the Premier League has scored more since the start of November (101 Great Goals, 2026).",
+      "Two red cards, one overturned",
+      "The game changed in the second half when Gomes was shown a second yellow card for a foul on Moises Caicedo. Gary Neville called the decision \"extremely soft\", and Villa captain John McGinn felt referee John Brooks \"was very fast\" to show the card (Sky Sports, 2026).",
+      "Nine minutes later, Villa looked like they were down to nine. Alysson was shown a straight red for a late challenge on Chavarria, but Brooks was sent to the pitchside monitor and changed his mind (Newshub, 2026). The red was downgraded to a yellow (Irish Examiner, 2026).",
+      "Chelsea thought they had a way back too, but Danny Welbeck and substitute Joao Pedro both had goals ruled out by VAR for tight offsides (TimesLIVE, 2026). They finished with 19 shots to Villa's eight and still could not score (101 Great Goals, 2026).",
+      "Alonso questions VAR",
+      "Xabi Alonso was not happy that Alysson stayed on the pitch. \"For me, it was the decision of the referee,\" he said, adding: \"I didn't see that it was clear\" (Goal, 2026). His point was that VAR should only step in for a clear and obvious mistake.",
+      "The Chelsea manager tried to keep the result in perspective, calling it \"a bump in the road\" (Sky Sports News, 2026). It was still Chelsea's first defeat in four league games, and it leaves them 10th (TimesLIVE, 2026).",
+      "Emery gets his present",
+      "Emery was furious on the touchline when Gomes was sent off, but he later told the midfielder he was sorry in the dressing room after watching the incident back (Goal News, 2026). By full time, his mood was very different.",
+      "\"This is my Christmas. This is my present, and this is my day enjoying Christmas,\" the Villa manager said (TimesLIVE, 2026).",
+      ">> \"This is my Christmas. This is my present, and this is my day enjoying Christmas.\"",
+      "What it means",
+      "Villa are now unbeaten in 12 league games, their longest run since they went 13 without defeat in 2008-09 (Aston Villa, 2026). They have 25 points and are within four of Liverpool in fourth, so a Champions League place is a realistic target (TimesLIVE, 2026).",
+      "For Chelsea, the worry is that they had a man advantage for more than half an hour and could not make it count. They also helped Villa out for the second goal, which came after Caicedo lost the ball high up the pitch (Chelsea FC, 2026).",
+      "Neither team has long to think about it. Villa host Leeds on Boxing Day at 12.30pm (Aston Villa News, 2026), and Chelsea go to Coventry at 2pm on Sunday 27 December (Chelsea FC News, 2026)."
+    ],
+    "sources": [
+      {
+        "label": "Sky Sports -- Chelsea 0-2 Aston Villa: Alysson scores twice but escapes red card as Joao Gomes sent off for visitors",
+        "url": "https://www.skysports.com/football/news/13623828/chelsea-0-2-aston-villa-alysson-scores-twice-but-escapes-red-card-as-joao-gomes-sent-off-for-visitors"
+      },
+      {
+        "label": "Sky Sports News -- Chelsea vs Aston Villa: Premier League live blog and reaction",
+        "url": "https://www.skysports.com/football/live-blog/13610662/chelsea-vs-aston-villa-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream"
+      },
+      {
+        "label": "Aston Villa -- Report: Chelsea 0-2 Aston Villa",
+        "url": "https://www.avfc.co.uk/news/2026/december/21/report-chelsea-0-2-aston-villa/"
+      },
+      {
+        "label": "Aston Villa News -- 'This is my Christmas Day,' says Emery",
+        "url": "https://www.avfc.co.uk/news/2026/december/21/postmatch-interview-unai-emery-post-chelsea"
+      },
+      {
+        "label": "Irish Examiner -- Alysson brace sees 10-man Villa earn dramatic win at Chelsea",
+        "url": "https://www.irishexaminer.com/sport/soccer/arid-41953405.html"
+      },
+      {
+        "label": "TimesLIVE -- Alysson brace gives Emery's 10-man Villa early Christmas present at Chelsea",
+        "url": "https://www.timeslive.co.za/sport/soccer/2026-12-22-alysson-brace-gives-emerys-10-man-villa-early-christmas-present-at-chelsea/"
+      },
+      {
+        "label": "NBC Sports -- Chelsea 0-2 Aston Villa live updates: Recap, manager reaction, highlights, analysis as Alysson strikes twice",
+        "url": "https://www.nbcsports.com/soccer/live/chelsea-vs-aston%20villa-live-updates-score-goals-highlights-stats-2026-december-21"
+      },
+      {
+        "label": "Chelsea FC -- Match report: Chelsea 0-2 Aston Villa",
+        "url": "https://www.chelseafc.com/en/news/article/match-report-chelsea-0-2-aston-villa"
+      },
+      {
+        "label": "Chelsea FC News -- Chelsea's Christmas and New Year fixture schedule confirmed",
+        "url": "https://www.chelseafc.com/en/news/article/chelseas-christmas-and-new-year-fixture-schedule-confirmed"
+      },
+      {
+        "label": "Goal -- Not so clear! Alonso blasts VAR meddling as Chelsea blow 10-man gift against Villa",
+        "url": "https://www.goal.com/en-gb/news/xabi-alonso-chelsea-var-aston-villa-alysson/blt64b9fcf746b64c5a"
+      },
+      {
+        "label": "Goal News -- 'This is my Christmas Day!' - Unai Emery says sorry to Joao Gomes after furious touchline reaction in Chelsea win",
+        "url": "https://www.goal.com/en-gb/news/unai-emery-joao-gomes-red-card-aston-villa-chelsea/blt4510e4cd561e6a73"
+      },
+      {
+        "label": "Newshub -- Chelsea 0-2 Aston Villa: Alysson, Gomes and VAR",
+        "url": "https://www.newshub.co.uk/sport/2026/12/22/chelsea-0-2-aston-villa-alysson-double-and-red-card-reversal/"
+      },
+      {
+        "label": "101 Great Goals -- Chelsea 0-2 Aston Villa: Report, result, goals as Alysson scores twice",
+        "url": "https://www.101greatgoals.com/football/premier-league/chelsea-aston-villa-report-result-goals-alysson-red-card/"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": []
+  },
+  {
     "id": 60,
     "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
     "type": "Match Preview",
