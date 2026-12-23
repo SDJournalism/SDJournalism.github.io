@@ -66,6 +66,201 @@
 
 const articles = [
   {
+    "id": 84,
+    "title": "Arsenal Six Points Clear at Christmas: Is the Title Race Already Over?",
+    "type": "Analysis",
+    "competition": "Premier League",
+    "date": "2026-12-23",
+    "scoreline": "",
+    "image": "images/arsenaltitlechristmas.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:1_arsenal_crystal_palace_epl_champions_2026.jpg",
+    "imageCredit": "Photo: Chensiyuan / Wikimedia Commons (CC BY-SA 4.0)",
+    "excerpt": "Arsenal have their biggest Christmas lead since 1932-33 and Opta makes them huge favourites. But history says the Christmas leaders only win the title about half the time.",
+    "content": [
+      "Arsenal will spend Christmas Day six points clear at the top of the Premier League. According to Opta, it is the first time they have held a lead that big at Christmas since 1932-33 (Goal, 2026), a season in which they went on to win the title (Sports Mole, 2026).",
+      "So is the race already over? The numbers say Arsenal are big favourites. History says they should not relax just yet.",
+      "How the top four looks",
+      "Arsenal have 37 points from 16 games, with Manchester City second on 31 (Goal, 2026). Brighton are third on 30 and Liverpool are fourth on 29 (Sky Sports, 2026).",
+      "Mikel Arteta's side have gone 11 league games without losing (Goal, 2026). Before Sunday's 3-2 win over Manchester United, the Opta supercomputer gave them a 78.1% chance of winning the title. City were next on just 11.2% (The Analyst, 2026).",
+      "What history tells us",
+      "Being top at Christmas is helpful, but it is not a guarantee. The Christmas leaders have won the Premier League in 18 of 34 seasons, which is 53% (Full Time, 2026).",
+      "Arsenal know both sides of that. They were top at Christmas in 2022-23 and 2023-24, and Manchester City overtook them both times (Premier League, 2025). Last season they led at Christmas again, and this time they finished the job to become champions (TotalOdds, 2026).",
+      "That experience could matter now. Asked about the lead after beating United, Arteta did not get carried away. \"It's a boost, yes, but I believe we have set certain standards,\" he said (Arsenal, 2026).",
+      ">> \"It's a boost, yes, but I believe we have set certain standards.\"",
+      "The case against Arsenal",
+      "They have not looked perfect lately. Before the 4-1 win over Bournemouth, Sports Mole pointed out that Arsenal's last clean sheet had come on 7 November, in a 1-0 win over Hull (Sports Mole, 2026). They have since conceded once to Bournemouth and twice to United.",
+      "Arteta admitted that his team created \"unnecessary nerves\" against United (beIN Sports, 2026). Bukayo Saka has also been out with a thigh injury, although reports differ on exactly when he will be back.",
+      "Can anyone catch them?",
+      "City look like the closest challengers, but they have been up and down. Enzo Maresca's side won their first seven league games, then took one point from the next four (TimesLIVE, 2026). They got back to winning ways against Hull on Saturday, when Erling Haaland scored both goals in a 2-1 victory (Manchester City, 2026).",
+      "There is a bigger cloud over City too. An independent commission found the club guilty of breaching the Premier League's financial rules, and City are waiting for the result of their appeal after the hearing ended on Monday (ESPN, 2026). City deny any wrongdoing. If they lose the appeal, a separate hearing will decide the punishment, and a points deduction is one of the options (Sky Sports News, 2026).",
+      "Brighton are the surprise package. Fabian Hurzeler's side returned to third with a 4-0 win over Ipswich on Sunday (Yahoo Sports, 2026). They are seven points behind the leaders, so they need Arsenal to slip up more than once.",
+      "The next test",
+      "The gap could change quickly. Brighton visit Fulham at 3pm on Boxing Day, Liverpool go to Hull at 5.30pm and City play at Newcastle at 8pm (Heavy, 2026). Arsenal do not play until Sunday, when they visit Crystal Palace at 7pm (bet365 News, 2026).",
+      "That means City could be only three points behind by the time Arsenal kick off at Selhurst Park.",
+      "The verdict",
+      "The race is not over, because there are still 22 games left. But Arsenal are in a better position than anyone else, and they now know what it takes to win the league from here. If they get through the Christmas fixtures with their lead intact, it will become very hard to see who stops them."
+    ],
+    "sources": [
+      {
+        "label": "Goal -- Mikel Arteta hails Arsenal's consistency as Gunners seal Christmas Day top spot with thrilling Man Utd win",
+        "url": "https://www.goal.com/en-us/news/mikel-arteta-arsenal-gunners-christmas-man-utd/blt6c7ddc743c2a1199"
+      },
+      {
+        "label": "Sports Mole -- Arsenal 3-2 Man United: Mikel Arteta achieves 94-year first as Gunners top Premier League table at Christmas",
+        "url": "https://www.sportsmole.co.uk/football/arsenal/title-race/news/top-of-the-tree-arsenal-achieve-94-year-first-after-defeating-united_611578.html"
+      },
+      {
+        "label": "Sky Sports -- Premier League Table",
+        "url": "https://www.skysports.com/premier-league-table"
+      },
+      {
+        "label": "Sky Sports News -- Man City Premier League charges: What happens now appeal hearing has come to an end?",
+        "url": "https://www.skysports.com/football/news/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end"
+      },
+      {
+        "label": "The Analyst -- Arsenal vs Man Utd Prediction: Premier League Preview",
+        "url": "https://theanalyst.com/articles/arsenal-vs-man-utd-prediction-premier-league-preview-12-2026"
+      },
+      {
+        "label": "Full Time -- Christmas leaders have won 18 of 34 Premier League titles",
+        "url": "https://fulltime.media/records/does-team-top-at-christmas-win-premier-league-18-of-34-seasons"
+      },
+      {
+        "label": "Premier League -- Do the team top at Christmas usually win the Premier League?",
+        "url": "https://www.premierleague.com/en/news/4200102"
+      },
+      {
+        "label": "TotalOdds -- Top at Christmas Premier League record: 18 of 34 won",
+        "url": "https://totalodds.co.uk/news/premier-league-top-at-christmas-title-record"
+      },
+      {
+        "label": "Arsenal -- Every word from Arteta's post-Man United press conference",
+        "url": "https://www.arsenal.com/news/every-word-from-artetas-post-man-united-press-conference-aS5a63s3qY3H"
+      },
+      {
+        "label": "beIN Sports -- Arteta admits Arsenal created 'unnecessary nerves' in Man Utd victory",
+        "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/arteta-admits-arsenal-created-unnecessary-nerves-in-man-utd-victory-2026-12-20"
+      },
+      {
+        "label": "TimesLIVE -- Maresca urges patience as City seek Arsenal scalp",
+        "url": "https://www.sundaytimes.timeslive.co.za/sport/2026-11-28-maresca-urges-patience-as-city-seek-arsenal-scalp/"
+      },
+      {
+        "label": "Manchester City -- Haaland brace sees off stubborn Hull",
+        "url": "https://www.mancity.com/news/mens/manchester-city-v-hull-city-match-report-19-december-63933288"
+      },
+      {
+        "label": "ESPN -- Man City appeal hearing ends, club awaits Premier League rule breaches verdict",
+        "url": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league"
+      },
+      {
+        "label": "Yahoo Sports -- Brighton 4-0 Ipswich: Seagulls Back To Winning Ways",
+        "url": "https://sports.yahoo.com/soccer/articles/brighton-4-0-ipswich-seagulls-174252072.html"
+      },
+      {
+        "label": "Heavy -- Premier League Boxing Day Tradition Returns With Seven Matches Confirmed",
+        "url": "https://heavy.com/sports/soccer/premier-league-boxing-day-2026/"
+      },
+      {
+        "label": "bet365 News -- Which Premier League fixtures are taking place on Boxing Day and over the festive schedule?",
+        "url": "https://news.bet365.com/en-gb/article/which-premier-league-fixtures-are-taking-place-on-boxing-day-and-over-the-festive-schedule/2026091014414690312"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": []
+  },
+  {
+    "id": 83,
+    "title": "Anthony Barry Closes In on Ipswich Job: Who Is the England Coach Set for His First Manager's Role?",
+    "type": "Analysis",
+    "competition": "Premier League",
+    "date": "2026-12-23",
+    "scoreline": "",
+    "image": "images/ipswichbarry.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Town_v_Millwall,_Nov_2023.jpg",
+    "imageCredit": "Photo: James Cracknell / Wikimedia Commons (CC BY-SA 4.0)",
+    "excerpt": "Ipswich are in advanced talks with Thomas Tuchel's England assistant Anthony Barry to replace Gary O'Neil. He has worked at Chelsea and Bayern Munich, but he has never been a manager before.",
+    "content": [
+      "Ipswich Town are in advanced talks to make England assistant Anthony Barry their new manager (Irish Examiner, 2026). He would replace Gary O'Neil, who was sacked hours after Sunday's 4-0 defeat at Brighton (ESPN, 2026).",
+      "Nothing is signed yet. Terms still have to be finalised, but Ipswich have contacted the Football Association and Barry is now the only candidate they are talking to (Goal, 2026).",
+      "Why Ipswich need to move fast",
+      "Ipswich are 19th with 12 points from 16 matches (Premier League, 2026). They have not won any of their last 10 league games (ESPN, 2026).",
+      "The club hope to have Barry in place for the Boxing Day visit of Brentford (Goal, 2026). That game kicks off at 3pm on Saturday (Heavy, 2026), so he could have only a couple of days to prepare his team.",
+      "Early reports had made Vitor Pereira the leading candidate (Goal News, 2026). Pereira and Carlos Corberan were both on a three-man shortlist with Barry (The 42, 2026), but the England coach has since moved clear of them.",
+      "From Accrington to England",
+      "Barry's playing career was spent mostly in the lower leagues. He came through Everton's academy and later played for clubs including Yeovil Town and Fleetwood Town (England Football, 2024). His first taste of coaching was with Accrington Stanley's Under-16s (Sky Sports, 2024).",
+      "His breakthrough came at Wigan Athletic, where he spent three years as assistant manager. Frank Lampard then took him to Chelsea in 2020 (England Football, 2024).",
+      "When Thomas Tuchel replaced Lampard at Chelsea, he kept Barry on his staff. Barry then followed him to Bayern Munich in April 2023 (England Football, 2024). He has also coached with the Republic of Ireland, Belgium and Portugal (ESPN, 2026).",
+      "Tuchel's trusted right-hand man",
+      "Barry is best known for his work on set pieces. He even wrote about throw-ins for his Pro Licence course, and he was in charge of all dead-ball situations at Bayern (England Football, 2024).",
+      "Tuchel clearly rates him. During the World Cup in June, the England manager said of Barry: \"He is an inspiration, and he pushes me, and helps me and supports me\" (Yahoo Sports, 2026).",
+      ">> \"He is an inspiration, and he pushes me, and helps me and supports me.\"",
+      "Those comments came after Barry gave a very honest half-time interview during England's opening game against Croatia. He criticised the \"fearful patterns\" in the team's play at the break, and England went on to win 4-2 (Sky Sports News, 2026).",
+      "It suggests Ipswich would be getting someone who is not afraid to say what he thinks.",
+      "The big risk",
+      "The obvious question is experience. Barry is 40, and this would be his first job as a manager (ESPN, 2026). Working on set pieces for a top manager is very different from picking the team, handling the media and leading a relegation fight.",
+      "The timing is hard too. After Brentford, Ipswich's fixtures include a trip to league leaders Arsenal on 2 January (Daily AFC, 2026).",
+      "It would also be a blow for England, who finished third at the World Cup this summer (ESPN, 2026). Tuchel would need a new assistant as he builds towards Euro 2028.",
+      "The verdict",
+      "This would be a gamble, but it is easy to see why Ipswich are tempted. Barry has learned from Lampard, Tuchel and Roberto Martinez, and he has worked with some of the best players in the world.",
+      "The question is whether a brilliant assistant can become a manager in the middle of a relegation battle. If the deal gets done, he will have to learn quickly."
+    ],
+    "sources": [
+      {
+        "label": "Irish Examiner -- Former Ireland assistant coach Anthony Barry in advanced talks over Ipswich vacancy",
+        "url": "https://www.irishexaminer.com/sport/soccer/arid-41953957.html"
+      },
+      {
+        "label": "ESPN -- England assistant coach Anthony Barry in talks over Ipswich vacancy",
+        "url": "https://www.espn.com/soccer/story/_/id/50860700/england-assistant-coach-anthony-barry-talks-ipswich"
+      },
+      {
+        "label": "Goal -- Ipswich contact FA over Thomas Tuchel's England assistant Anthony Barry as club close in on Gary O'Neil replacement",
+        "url": "https://www.goal.com/en/news/ipswich-contact-fa-thomas-tuchel-england-assistant-anthony-barry-close-gary-oneil-replacement/blt6b5217d7a756320c"
+      },
+      {
+        "label": "Goal News -- Ipswich sack Gary O'Neil after just six months following 4-0 Brighton thrashing as Vitor Pereira emerges as leading candidate",
+        "url": "https://www.goal.com/en-us/news/ipswich-sack-gary-oneil-six-months-following-4-0-brighton-thrashing-vitor-pereira-emerges-leading-candidate/bltcb5f3f61008310a1"
+      },
+      {
+        "label": "The 42 -- Former Ireland coach Anthony Barry on three-man shortlist for Ipswich job",
+        "url": "https://www.the42.ie/anthony-barry-ipswich-manager-7265653-Dec2026/"
+      },
+      {
+        "label": "Premier League -- Ipswich Town Fixtures, Results & Standings 2026/27",
+        "url": "https://www.premierleague.com/en/clubs/40/ipswich-town/overview"
+      },
+      {
+        "label": "Heavy -- Premier League Boxing Day Tradition Returns With Seven Matches Confirmed",
+        "url": "https://heavy.com/sports/soccer/premier-league-boxing-day-2026/"
+      },
+      {
+        "label": "England Football -- Anthony Barry fact file and key information",
+        "url": "https://www.englandfootball.com/articles/2024/oct/16/anthony-barry-profile-england-assistant-head-coach-20241510"
+      },
+      {
+        "label": "Sky Sports -- Who is Anthony Barry? From Accrington Stanley to England's 'set-piece specialist' assistant coach under Thomas Tuchel",
+        "url": "https://www.skysports.com/football/news/12016/13234676/who-is-anthony-barry-from-accrington-stanley-to-englands-set-piece-specialist-assistant-coach-under-thomas-tuchel"
+      },
+      {
+        "label": "Sky Sports News -- England 4-2 Croatia: Thomas Tuchel's team-talk reveals the template for World Cup glory must be the 'full-gas' approach",
+        "url": "https://www.skysports.com/football/news/11095/13555102/england-4-2-croatia-thomas-tuchels-team-talk-reveals-the-template-for-world-cup-glory-must-be-the-full-gas-approach"
+      },
+      {
+        "label": "Yahoo Sports -- Thomas Tuchel responds to England assistant's explosive ITV interview during World Cup opener",
+        "url": "https://sports.yahoo.com/articles/thomas-tuchel-responds-england-assistant-233000534.html"
+      },
+      {
+        "label": "Daily AFC -- Arsenal Fixtures & Schedule 2026/27",
+        "url": "https://dailyafc.com/fixtures/"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": []
+  },
+  {
     "id": 60,
     "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
     "type": "Match Preview",

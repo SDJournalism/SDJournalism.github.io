@@ -6,7 +6,23 @@
   <atom:link href="https://sdjournalism.github.io/rss.xml" rel="self" type="application/rss+xml" />
   <description>Student Football Writer and Analyst -- match reports, tactical analysis and Tactical Lab breakdowns.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sat, 12 Dec 2026 11:31:43 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 07:47:17 GMT</lastBuildDate>
+  <item>
+    <title>Arsenal Six Points Clear at Christmas: Is the Title Race Already Over?</title>
+    <link>https://sdjournalism.github.io/articles/84.html</link>
+    <guid isPermaLink="true">https://sdjournalism.github.io/articles/84.html</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Analysis</category>
+    <description>Arsenal have their biggest Christmas lead since 1932-33 and Opta makes them huge favourites. But history says the Christmas leaders only win the title about half the time.</description>
+  </item>
+  <item>
+    <title>Anthony Barry Closes In on Ipswich Job: Who Is the England Coach Set for His First Manager&apos;s Role?</title>
+    <link>https://sdjournalism.github.io/articles/83.html</link>
+    <guid isPermaLink="true">https://sdjournalism.github.io/articles/83.html</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Analysis</category>
+    <description>Ipswich are in advanced talks with Thomas Tuchel&apos;s England assistant Anthony Barry to replace Gary O&apos;Neil. He has worked at Chelsea and Bayern Munich, but he has never been a manager before.</description>
+  </item>
   <item>
     <title>Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer</title>
     <link>https://sdjournalism.github.io/articles/60.html</link>
@@ -230,22 +246,6 @@
     <pubDate>Mon, 24 Aug 2026 00:00:00 GMT</pubDate>
     <category>Match Report</category>
     <description>Dominik Szoboszlai&apos;s stoppage-time penalty rescued a 2-2 draw for Liverpool at St James&apos; Park, as Andoni Iraola&apos;s first game in charge and Matthias Jaissle&apos;s competitive Newcastle debut both ended in chaotic, contentious fashion.</description>
-  </item>
-  <item>
-    <title>Brentford 3-0 Tottenham Hotspur: Bees Stun De Zerbi on Opening Day</title>
-    <link>https://sdjournalism.github.io/articles/35.html</link>
-    <guid isPermaLink="true">https://sdjournalism.github.io/articles/35.html</guid>
-    <pubDate>Sun, 23 Aug 2026 00:00:00 GMT</pubDate>
-    <category>Match Report</category>
-    <description>Roberto De Zerbi&apos;s first game in charge of Tottenham ended in a chastening 3-0 defeat at Brentford, with Keane Lewis-Potter, Vitaly Janelt and Michael Kayode all scoring as Keith Andrews began life after Thomas Frank in perfect fashion.</description>
-  </item>
-  <item>
-    <title>Premier League Transfer Round-Up: Tottenham&apos;s Double Swoop Nears Completion as Baleba&apos;s Manchester United Move Gets There</title>
-    <link>https://sdjournalism.github.io/articles/34.html</link>
-    <guid isPermaLink="true">https://sdjournalism.github.io/articles/34.html</guid>
-    <pubDate>Sun, 23 Aug 2026 00:00:00 GMT</pubDate>
-    <category>Analysis</category>
-    <description>With the summer window closing on 1 September, the past week has brought Savinho&apos;s Tottenham medical, real movement on Omar Marmoush, confirmation on Carlos Baleba&apos;s move to Manchester United, and fresh business at Villa Park, Old Trafford and Anfield.</description>
   </item>
 </channel>
 </rss>
