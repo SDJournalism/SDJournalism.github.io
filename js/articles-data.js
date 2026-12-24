@@ -66,6 +66,198 @@
 
 const articles = [
   {
+    "id": 86,
+    "title": "Newcastle vs Man City Preview: Will Maresca Rest Haaland on Boxing Day Night?",
+    "type": "Match Preview",
+    "competition": "Premier League",
+    "date": "2026-12-24",
+    "scoreline": "",
+    "kickoff": "2026-12-26T20:00:00+00:00",
+    "image": "images/newcastlecitypreview.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Matthias_Jaissle_07112026_(2).jpg",
+    "imageCredit": "Photo: Timmy96 / Wikimedia Commons (CC0)",
+    "excerpt": "Newcastle have won four of their last five league games and welcome second-placed Manchester City to St James' Park, with Enzo Maresca admitting Erling Haaland cannot play every match.",
+    "content": [
+      "Boxing Day finishes with a big one. Matthias Jaissle's Newcastle host Enzo Maresca's Manchester City at St James' Park at 8pm on Saturday, live on Sky Sports (Manchester City News, 2026).",
+      "City start the weekend second on 31 points, six behind Arsenal, while Newcastle are eighth on 25 (Sky Sports, 2026). A home win would move Newcastle to within three points of City (The Mag, 2026). An away win would cut Arsenal's lead to three, at least until the leaders visit Crystal Palace on Sunday (bet365 News, 2026).",
+      "Newcastle are flying",
+      "Newcastle have taken 12 points from their last five league games, more than any other team in the division over that spell (The Analyst, 2026).",
+      "The latest win was a 4-1 comeback at Brentford. Harvey Barnes scored twice after Brentford goalkeeper Caoimhin Kelleher had been sent off (Sky Sports News, 2026). Joelinton and Matias Fernandez-Pardo got the other goals (ESPN, 2026).",
+      "Jaissle wants his team to start fast again. \"If you're playing against a world-class team, the only chance to build momentum is within the game,\" he said. \"From the start, straight away, you need to be there and set the tone\" (The Mag, 2026).",
+      ">> \"From the start, straight away, you need to be there and set the tone.\"",
+      "The big Haaland question",
+      "Erling Haaland has started all 16 of City's league games this season and has 21 goals in 22 games in all competitions (Manchester City, 2026). He has also scored in each of his last five Premier League matches (The Analyst, 2026).",
+      "But Maresca knows his striker needs a break at some point. \"It's impossible for him to play all the games,\" he said, although he did not say which match Haaland might miss (Manchester City, 2026).",
+      "Antoine Semenyo is back from a knee injury, and Maresca called him \"another option\" (Manchester City, 2026). City also have a trip to Everton three days after this game, so the manager has a real decision to make.",
+      "Team news",
+      "Newcastle striker Yoane Wissa is suspended. He picked up his fifth league booking of the season at Brentford for taking his shirt off to celebrate a goal that was then ruled out for offside (Sports Mole, 2026).",
+      "Captain Dan Burn is the main injury worry, with Jaissle describing his chances of playing as a \"big question mark\" (Newcastle United, 2026). Tino Livramento is out until the new year, but Sven Botman should be fine after a knock (The Mag, 2026).",
+      "For City, midfielder Mateo Kovacic will miss the whole festive period (Manchester City, 2026).",
+      "Why City should be worried",
+      "City won their first seven league games of the season (TimesLIVE, 2026), but they have won only two of the nine since then (Sporting Life, 2026). They edged past Hull 2-1 last time out.",
+      "They also lost this fixture last season. Barnes scored twice in a 2-1 Newcastle win, with Ruben Dias getting City's goal (The Analyst, 2026).",
+      "Why Newcastle should be worried",
+      "Newcastle have not kept a clean sheet at home all season, conceding 13 goals in nine matches there in all competitions (Sporting Life, 2026). That is a problem against City, who have scored in each of their last 35 Premier League games against them (The Analyst, 2026).",
+      "History is not kind to them on this date either. Newcastle have lost 17 Premier League games on Boxing Day, more than any other club (The Analyst, 2026).",
+      "The verdict",
+      "Opta's supercomputer sees a close game. It gives City a 40.9% chance of winning, Newcastle 33.5% and the draw 25.6% (The Analyst, 2026).",
+      "Goals look likely, because Newcastle are scoring freely but struggle to keep teams out at home. If Haaland starts, City have the edge. If he is on the bench, this is a great chance for Newcastle to pull the teams above them back into reach."
+    ],
+    "sources": [
+      {
+        "label": "The Analyst -- Newcastle vs Man City Prediction: Premier League Preview",
+        "url": "https://theanalyst.com/articles/newcastle-vs-man-city-prediction-premier-league-preview-12-2026"
+      },
+      {
+        "label": "Manchester City -- Maresca: Haaland will be rested",
+        "url": "https://www.mancity.com/news/mens/newcastle-v-man-city-enzo-maresca-on-erling-haaland-and-elliot-anderson-63933622"
+      },
+      {
+        "label": "Manchester City News -- Newcastle v City: Kick-off time and TV information",
+        "url": "https://www.mancity.com/news/mens/newcastle-v-city-match-preview-pl-26-dec-63933283"
+      },
+      {
+        "label": "The Mag -- Matthias Jaissle Manchester City press conference key points here ahead of Boxing Day",
+        "url": "https://www.themag.co.uk/2026/12/matthias-jaissle-manchester-city-press-conference-key-points/"
+      },
+      {
+        "label": "Newcastle United -- Matthias Jaissle's team news update: 'Big question mark' over Burn ahead of Boxing Day City visit",
+        "url": "https://www.newcastleunited.com/en/news/matthias-jaissles-team-news-update-big-question-mark-over-burn-ahead-of-boxing-day-city-visit"
+      },
+      {
+        "label": "Sky Sports -- Premier League Table",
+        "url": "https://www.skysports.com/premier-league-table"
+      },
+      {
+        "label": "Sky Sports News -- Brentford 1-4 Newcastle: Harvey Barnes scores twice in comeback win after Caoimhin Kelleher sent off for Bees",
+        "url": "https://www.skysports.com/football/news/13623812/brentford-1-4-newcastle-harvey-barnes-scores-twice-in-comeback-win-after-caoimhin-kelleher-sent-off-for-bees"
+      },
+      {
+        "label": "ESPN -- Brentford 1-4 Newcastle (Dec 19, 2026) Game Analysis",
+        "url": "https://www.espn.com/soccer/report/_/gameId/401879203"
+      },
+      {
+        "label": "Sporting Life -- Boxing Day tips: Newcastle vs Man City predictions, best bets and Premier League preview",
+        "url": "https://www.sportinglife.com/football/news/boxing-day-tips-newcastle-vs-man-city-predictions-best-bets-and-premier-league-preview/236201"
+      },
+      {
+        "label": "Sports Mole -- Man City handed early suspension boost for Newcastle clash after comical Yoane Wissa incident",
+        "url": "https://www.sportsmole.co.uk/football/man-city/news/comical-wissa-incident-hands-man-city-early-boxing-day-boost_611528.html"
+      },
+      {
+        "label": "TimesLIVE -- Maresca urges patience as City seek Arsenal scalp",
+        "url": "https://www.sundaytimes.timeslive.co.za/sport/2026-11-28-maresca-urges-patience-as-city-seek-arsenal-scalp/"
+      },
+      {
+        "label": "bet365 News -- Which Premier League fixtures are taking place on Boxing Day and over the festive schedule?",
+        "url": "https://news.bet365.com/en-gb/article/which-premier-league-fixtures-are-taking-place-on-boxing-day-and-over-the-festive-schedule/2026091014414690312"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Newcastle United",
+      "Manchester City"
+    ]
+  },
+  {
+    "id": 85,
+    "title": "Hull vs Liverpool Preview: Can Iraola's Injury-Hit Reds End Hull's Unbeaten Home Run?",
+    "type": "Match Preview",
+    "competition": "Premier League",
+    "date": "2026-12-24",
+    "scoreline": "",
+    "kickoff": "2026-12-26T17:30:00+00:00",
+    "image": "images/hullliverpoolpreview.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_04012026_(1).jpg",
+    "imageCredit": "Photo: Timmy96 / Wikimedia Commons (CC0)",
+    "excerpt": "Hull are ninth and unbeaten at home in the league this season. Liverpool visit on Boxing Day without the suspended Ronald Araujo and with Virgil van Dijk a doubt.",
+    "content": [
+      "Liverpool have one of the trickiest trips of Boxing Day. Andoni Iraola's side visit Sergej Jakirovic's Hull City at the MKM Stadium at 5.30pm on Saturday, and the game is sold out (Hull City, 2026).",
+      "Liverpool are fourth in the table on 29 points. Hull are ninth on 24 (Sky Sports, 2026), which is impressive for a side that only won promotion through the play-offs in May (Arab News, 2026).",
+      "Hull are hard to beat at home",
+      "Hull have not lost a home league game all season, winning three and drawing five (The Analyst, 2026). They have let in just six goals in those eight matches (Squawka, 2026). Brighton, Brentford, Aston Villa and Tottenham have all been there and failed to win (Football365, 2026).",
+      "Liverpool do not have happy memories of the place either. They have lost on each of their last three Premier League visits to Hull (The Analyst, 2026).",
+      "Iraola is not expecting an easy evening. He warned that Hull have scored a lot of goals on transitions, which means attacking quickly after winning the ball back, and that they only need one mistake to punish you (Liverpool FC, 2026).",
+      "Liverpool's defensive problem",
+      "Ronald Araujo is suspended after picking up his fifth league booking of the season in the 2-1 win over Tottenham (Liverpool FC News, 2026).",
+      "That makes Virgil van Dijk's fitness even more important. The captain has missed the last four matches with a knee problem (Empire of the Kop, 2026). He had not trained this week when Iraola spoke on Wednesday, but he has not been ruled out (Liverpool FC, 2026).",
+      "Ryan Gravenberch is unlikely to play (Liverpool FC, 2026). If Van Dijk misses out too, Iraola will need to find a new partner for Jeremy Jacquet in the middle of the defence.",
+      "Hull have injuries too",
+      "Hull will be without top scorer Oli McBurnie, who has seven goals this season. He hurt his thigh in the 2-0 win over Tottenham (Football365, 2026).",
+      "Captain Lewie Coyle is also out because of concussion rules after last weekend's defeat at Manchester City (Yahoo Sports, 2026). Ryan Giles is a doubt with a calf problem. That could leave Brooke Norton-Cuffy as the only recognised full-back, and Jakirovic has admitted he needs a \"Plan B\" (Yahoo Sports, 2026).",
+      "The man to watch",
+      "Florian Wirtz could be the key player. He has three goals and six assists in 16 league games this season (Tribuna, 2026), and he set up Cody Gakpo's first goal against Tottenham last weekend (This Is Anfield, 2026).",
+      "Jakirovic has noticed. \"I think that Wirtz has already adapted to English football,\" he said. He also called Liverpool's attackers \"very dangerous, very quick\" (DaveOCKOP, 2026).",
+      ">> \"I think that Wirtz has already adapted to English football.\"",
+      "Why Liverpool can be confident",
+      "Liverpool love this date. They have won their last eight Premier League games on Boxing Day, and they are unbeaten in their last 21 league games against promoted teams (The Analyst, 2026). They have also won four of their seven away league games this season (Squawka, 2026).",
+      "The verdict",
+      "Opta's supercomputer makes Liverpool favourites, but not by much. It gives them a 43% chance of winning, with Hull on 31.7% and the draw on 25.3% (The Analyst, 2026).",
+      "Without McBurnie, Hull may find it harder to score. But they do not give much away at home, and Liverpool's defence could look very different from the one Iraola would like to pick. If Van Dijk is missing, a sixth home draw of the season for Hull would not be a surprise."
+    ],
+    "sources": [
+      {
+        "label": "The Analyst -- Hull City vs Liverpool Prediction: Premier League Preview",
+        "url": "https://theanalyst.com/articles/hull-city-liverpool-prediction-premier-league-preview-12-2026"
+      },
+      {
+        "label": "Liverpool FC -- Andoni Iraola press conference: Hull City, Premier League",
+        "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-hull-city-premier-league"
+      },
+      {
+        "label": "Liverpool FC News -- Ronald Araujo suspended for Hull City v Liverpool",
+        "url": "https://www.liverpoolfc.com/news/ronald-araujo-suspended-for-hull-city-v-liverpool"
+      },
+      {
+        "label": "Hull City -- Sold Out: Liverpool (H)",
+        "url": "https://www.wearehullcity.co.uk/news/2026/november/17/sold-out-liverpool-h/"
+      },
+      {
+        "label": "Sky Sports -- Premier League Table",
+        "url": "https://www.skysports.com/premier-league-table"
+      },
+      {
+        "label": "Squawka -- Hull City vs Liverpool predictions and betting tips: Liverpool to end Hull City's unbeaten home record",
+        "url": "https://www.squawka.com/en/news/previews/hull-vs-liverpool-predictions-betting-tips-26-12-26/"
+      },
+      {
+        "label": "Football365 -- Hull vs Liverpool prediction: McBurnie absence throws up big-value scorer bet",
+        "url": "https://www.football365.com/match-preview/hull-vs-liverpool-prediction-mcburnie-absence-throws-up-big-value-scorer-bet"
+      },
+      {
+        "label": "Empire of the Kop -- Liverpool squad latest for Hull clash as Van Dijk misses training",
+        "url": "https://www.empireofthekop.com/2026/12/23/liverpool-squad-latest-v-hull-injuries-illness-training/"
+      },
+      {
+        "label": "DaveOCKOP -- Sergej Jakirovic labels Liverpool stars \"dangerous\" ahead of Boxing Day clash",
+        "url": "https://www.daveockop.com/latest-news/sergej-jakirovic-labels-liverpool-stars-dangerous-ahead-of-boxing-day-clash/"
+      },
+      {
+        "label": "Yahoo Sports -- Hull City boss admits he needs 'Plan B' against Liverpool as full-backs and Oli McBurnie out",
+        "url": "https://uk.sports.yahoo.com/news/hull-city-boss-admits-needs-114822384.html"
+      },
+      {
+        "label": "Tribuna -- Florian Wirtz surpasses last season's Premier League G/A involvement",
+        "url": "https://tribuna.com/en/news/2026-12-20-florian-wirtz-surpasses-last-seasons-premier-league-ga-involvement/"
+      },
+      {
+        "label": "This Is Anfield -- LIVERPOOL 2-1 TOTTENHAM: Gakpo double gives Reds 3 points",
+        "url": "https://www.thisisanfield.com/2026/12/liverpool-2-1-tottenham-gakpo-double-gives-reds-3-points/"
+      },
+      {
+        "label": "Arab News -- McBurnie's last-gasp winner sends Hull City back to Premier League",
+        "url": "https://arabnews.com/node/2644707/sport"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Hull City",
+      "Liverpool"
+    ]
+  },
+  {
     "id": 60,
     "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
     "type": "Match Preview",
