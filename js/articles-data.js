@@ -66,6 +66,201 @@
 
 const articles = [
   {
+    "id": 88,
+    "title": "Crystal Palace vs Arsenal Preview: Leaders Return to the Ground Where They Lifted the Trophy",
+    "type": "Match Preview",
+    "competition": "Premier League",
+    "date": "2026-12-25",
+    "scoreline": "",
+    "kickoff": "2026-12-27T19:00:00+00:00",
+    "image": "images/palacearsenalpreview.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:1_arsenal_crystal_palace_epl_champions_2026.jpg",
+    "imageCredit": "Photo: Chensiyuan / Wikimedia Commons (CC BY-SA 4.0)",
+    "excerpt": "Arsenal go back to Selhurst Park as league leaders, seven months after lifting the title there. Crystal Palace are in the bottom three and have lost Jean-Philippe Mateta to injury.",
+    "content": [
+      "The last time Arsenal played at Selhurst Park, they left with the Premier League trophy. On Sunday at 7pm they go back as league leaders, live on Sky Sports (Sky Sports, 2026).",
+      "Mikel Arteta's side beat Crystal Palace 2-1 there on the final day of last season, 24 May. Gabriel Jesus and Noni Madueke scored before Jean-Philippe Mateta pulled one back late on (Sky Sports News, 2026). It was the first time Arsenal had lifted the trophy in 22 years (Crystal Palace Preview, 2026).",
+      "This time there is plenty at stake for both clubs. Arsenal started the festive weekend six points clear of Manchester City (Japan Today, 2026). Palace started it 18th, one point behind Fulham in 17th (ESPN, 2026).",
+      "Mateta is a huge loss",
+      "Mateta will miss the game with a hamstring injury picked up late in the 2-2 draw at Sunderland. Manager Thomas Frank said he hopes the striker will only be out for some weeks (Crystal Palace, 2026).",
+      "The timing is awful. Mateta had scored five goals in his last four league games (ESPN, 2026).",
+      "There is better news on Jorgen Strand Larsen. The striker has an ankle knock, but Frank was positive about him being available. Tyrick Mitchell could also return, while Ben Chilwell is out with a minor calf injury (Crystal Palace, 2026).",
+      "Palace keep throwing away leads",
+      "Palace are unbeaten in five games in all competitions (Japan Today, 2026). It could have been even better. They led 2-0 at half-time at Sunderland through two Dario Osorio goals, then conceded a 95th-minute equaliser (Yahoo Sports, 2026).",
+      "That was not a one-off. Palace have dropped seven points from winning positions in December, the most in the league, and goals after the 90th minute cost them all seven (Yahoo Sports, 2026).",
+      "Frank still believes. He pointed to the home crowd and the progress his team have made. \"I'm confident that we can get something out of the game,\" he said (Crystal Palace News, 2026).",
+      ">> \"I'm confident that we can get something out of the game.\"",
+      "Arsenal cannot keep a clean sheet",
+      "Arsenal are top, but they are not solid. They have gone eight matches without a clean sheet in all competitions, conceding 14 goals in that time (Sky Sports, 2026). Their last shutout was a 1-0 win over Hull on 7 November (beIN Sports, 2026).",
+      "Kai Havertz, who scored the winner in last Sunday's 3-2 victory over Manchester United, knows it has to improve. \"Our aim is always to keep a clean sheet and at the moment we are not doing that,\" he said (beIN Sports, 2026).",
+      "Is Saka ready?",
+      "Probably not. Bukayo Saka has been out with a thigh injury since the 2-2 draw at Bayern Munich on 21 October, and Arsenal say this game is likely to come too soon (Arsenal, 2026).",
+      "Arteta said the winger is ahead of schedule, but he will not take chances. \"We want to be really certain when he's back, he's in prime condition and minimise every risk,\" he said (Arsenal, 2026).",
+      "History is on Arsenal's side",
+      "Palace have lost seven of their last eight top-flight games against Arsenal. Arsenal are also unbeaten in their last 16 away London derbies in the Premier League (Yahoo Sports, 2026).",
+      "There is a record up for grabs too. A win would take Arsenal past their club record of 18 away victories in a single calendar year (Yahoo Sports, 2026).",
+      "The verdict",
+      "Opta's supercomputer is more confident about Arsenal than any other team this round. It gives them a 60.6% chance of winning, with Palace on 18.9% and the draw on 20.5% (The Analyst, 2026).",
+      "Without Mateta, it is hard to see Palace scoring enough to win. But Arsenal keep giving teams a chance, so an early Palace goal under the lights would make this very interesting. The leaders should have just enough, as long as they defend better than they have in recent weeks."
+    ],
+    "sources": [
+      {
+        "label": "Sky Sports -- Premier League predictions & Jones Knows' best bets: Manchester United vs Nottingham Forest, Crystal Palace vs Arsenal and more!",
+        "url": "https://www.skysports.com/football/news/13626869/premier-league-predictions-and-jones-knows-best-bets-manchester-united-vs-nottingham-forest-crystal-palace-vs-arsenal-and-more"
+      },
+      {
+        "label": "Sky Sports News -- Crystal Palace 1-2 Arsenal: Champions finish historic season on a high thanks to Gabriel Jesus and Noni Madueke goals",
+        "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/531501"
+      },
+      {
+        "label": "Japan Today -- No gifts: First-place Arsenal visits scrappy Palace, last-place Man United hosts rising Forest",
+        "url": "https://japantoday.com/category/sports/no-gifts-first-place-arsenal-visits-scrappy-palace-last-place-man-united-hosts-rising-forest"
+      },
+      {
+        "label": "ESPN -- Crystal Palace's Jean-Philippe Mateta out for 'some weeks' with injury - Frank",
+        "url": "https://www.espn.co.uk/football/story/_/id/50871890/crystal-palace-jean-philippe-mateta-thomas-frank"
+      },
+      {
+        "label": "Crystal Palace -- Team news: Frank on Mateta and Mitchell ahead of Arsenal",
+        "url": "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/"
+      },
+      {
+        "label": "Crystal Palace News -- Frank on Christmas, Arsenal and responding to setbacks",
+        "url": "https://www.cpfc.co.uk/news/first-team/frank-on-christmas-arsenal-and-responding-to-setbacks/"
+      },
+      {
+        "label": "Crystal Palace Preview -- The opposite view: Arteta on differences in Palace",
+        "url": "https://www.cpfc.co.uk/news/match-previews/the-opposite-view-arteta-on-differences-in-palace/"
+      },
+      {
+        "label": "Yahoo Sports -- Crystal Palace v Arsenal: Key stats and talking points",
+        "url": "https://sports.yahoo.com/soccer/articles/crystal-palace-v-arsenal-key-181129969.html"
+      },
+      {
+        "label": "beIN Sports -- Arsenal's clean-sheet drought a concern for Havertz",
+        "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/arsenals-clean-sheet-drought-a-concern-for-havertz-2026-12-21"
+      },
+      {
+        "label": "Arsenal -- Arteta offers Saka injury update before Christmas fixtures",
+        "url": "https://www.arsenal.com/news/arteta-offers-saka-injury-update-before-christmas-fixtures-ayfxA5V48pYD"
+      },
+      {
+        "label": "The Analyst -- Premier League Match Predictions: The Opta Supercomputer's Picks for This Week",
+        "url": "https://theanalyst.com/articles/premier-league-match-predictions"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ]
+  },
+  {
+    "id": 87,
+    "title": "Man Utd vs Nottingham Forest Preview: Bottom at Christmas, Pochettino Needs a Win",
+    "type": "Match Preview",
+    "competition": "Premier League",
+    "date": "2026-12-25",
+    "scoreline": "",
+    "kickoff": "2026-12-27T16:30:00+00:00",
+    "image": "images/unitedforestpreview.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_v_PSG_preseason_2026.jpg",
+    "imageCredit": "Photo: Jahrenvisuals / Wikimedia Commons (CC BY 4.0)",
+    "excerpt": "Manchester United are bottom of the Premier League at Christmas for the first time since 1936. Next up is a Nottingham Forest side unbeaten in five, led by a player who loves facing them.",
+    "content": [
+      "Manchester United spent Christmas Day bottom of the Premier League. On Sunday at 4.30pm they get their first chance to climb off it, when Nottingham Forest visit Old Trafford (Nottingham Forest, 2026).",
+      "It is the first time United have been bottom at Christmas since 1936. They have 11 points from 16 games, two behind Fulham in 17th (ESPN, 2026).",
+      "Forest arrive in a much better mood. Oliver Glasner's team are 13th with 18 points (The Analyst, 2026) and are unbeaten in their last five league games (Nottingham Forest, 2026).",
+      "Pochettino says United will survive",
+      "Mauricio Pochettino called being in the bottom three a \"disaster\" after the 3-2 defeat at Arsenal, but insisted United will not be there at the end of the season (Sky Sports, 2026).",
+      "There were some good signs in that game. United switched to a back three at half-time, when Patrick Dorgu replaced Mason Mount, and looked much more dangerous (Sky Sports News, 2026). Bruno Fernandes scored both goals (Sky Sports Report, 2026).",
+      "Fernandes is still the man United look to. He has been involved in 29 Premier League goals in 2026, two more than any other player (The Analyst, 2026).",
+      "A defence that always concedes",
+      "The big problem is at the other end. United have conceded in all 16 of their league games this season. Their only clean sheet in 23 matches in all competitions came against Sabah in September (Yahoo Sports, 2026).",
+      "They have let in 49 goals in those 23 games (The Analyst, 2026). Glasner has noticed. \"We can also see that they concede some goals, and that's how we prepare,\" he said (Sky Sports Live, 2026).",
+      ">> \"We can also see that they concede some goals, and that's how we prepare.\"",
+      "The Forest boss still did not expect to find United in this position. \"I think everybody in England is\" surprised, he said (France 24, 2026).",
+      "Watch out for Gibbs-White",
+      "Morgan Gibbs-White enjoys this fixture. He has four goals and two assists in his last six league games against United (The Analyst, 2026).",
+      "Forest are also far better at scoring on the road. They have 31 away league goals in 2026, compared with only 16 at home (The Analyst, 2026).",
+      "Their weakness is accuracy. Just 24.2% of their shots this season have been on target, the lowest rate by any team in a Premier League season since records began in 2003-04 (The Analyst, 2026).",
+      "Team news",
+      "United will be without Benjamin Sesko, Leny Yoro, Carlos Baleba and Manuel Ugarte (Manchester United, 2026). Defenders Lisandro Martinez and Matthijs de Ligt were also on the injury list before the Arsenal game (Manchester United Preview, 2026). Pochettino is due to give another update at his Boxing Day press conference (Manchester United News, 2026).",
+      "Forest could have James McAtee and Nicolas Dominguez back in the squad, but Chris Wood and Nicolo Savona are out (Nottingham Forest News, 2026). Murillo should also return after serving a one-match ban against Everton (Sports Mole, 2026).",
+      "What the past tells us",
+      "Old Trafford has usually been a tough trip for Forest. They have lost seven of their nine Premier League visits (The Analyst, 2026), including a 3-2 defeat in May (Nottingham Forest, 2026).",
+      "But a Forest win would be United's 10th defeat in 17 league games. That has not happened since 1936-37, when they went down (The Analyst, 2026).",
+      "The verdict",
+      "Opta's supercomputer still makes United favourites. It gives them a 42.7% chance of winning, Forest 30.6% and the draw 26.7% (The Analyst, 2026).",
+      "That feels generous on current form. If United start the way they finished at Arsenal, they can win this. But a team that always concedes, against a player who keeps hurting them, points to another nervous afternoon at Old Trafford."
+    ],
+    "sources": [
+      {
+        "label": "The Analyst -- Man Utd vs Nottingham Forest Prediction: Premier League Preview",
+        "url": "https://theanalyst.com/articles/man-utd-vs-nottingham-forest-prediction-premier-league-preview-12-2026"
+      },
+      {
+        "label": "Nottingham Forest -- Forest Preview: Man Utd await after Christmas",
+        "url": "https://www.nottinghamforest.co.uk/news/2026/december/24/forest-preview---man-utd-await-after-christmas/"
+      },
+      {
+        "label": "Nottingham Forest News -- Duo in-line for return against Manchester United",
+        "url": "https://www.nottinghamforest.co.uk/news/2026/december/23/duo-in-line-for-return-against-manchester-united/"
+      },
+      {
+        "label": "ESPN -- Man United bottom of Premier League at Christmas, relegation fear intensifies",
+        "url": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas"
+      },
+      {
+        "label": "Sky Sports -- Arsenal 3-2 Man Utd: Mauricio Pochettino says being in bottom three at Christmas a 'disaster' as Mikel Arteta fumes at penalty",
+        "url": "https://www.skysports.com/football/news/13626285/arsenal-3-2-man-utd-mauricio-pochettino-says-being-in-bottom-three-at-christmas-a-disaster-as-mikel-arteta-fumes-at-penalty"
+      },
+      {
+        "label": "Sky Sports News -- Mauricio Pochettino's switch to a back three: Could tactical tweak keep Man Utd in Premier League?",
+        "url": "https://www.skysports.com/football/news/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league"
+      },
+      {
+        "label": "Sky Sports Report -- Arsenal 3-2 Man Utd: Kai Havertz goal decisive as Gunners leave Red Devils bottom of Premier League at Christmas",
+        "url": "https://www.skysports.com/football/arsenal-vs-manchester-united/report/559594"
+      },
+      {
+        "label": "Sky Sports Live -- Man Utd live blog: Glasner on facing United",
+        "url": "https://www.skysports.com/football/live-blog/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+      },
+      {
+        "label": "Yahoo Sports -- Man Utd v Nottingham Forest: Key stats and talking points",
+        "url": "https://sports.yahoo.com/soccer/articles/man-utd-v-nottingham-forest-181229263.html"
+      },
+      {
+        "label": "France 24 -- Forest boss Glasner stunned by Man Utd's decline",
+        "url": "https://www.france24.com/en/live-news/20261224-forest-boss-glasner-stunned-by-man-utd-s-decline"
+      },
+      {
+        "label": "Manchester United -- How to watch and follow: United v Forest",
+        "url": "https://www.manutd.com/en/news/how-to-watch-and-follow-manchester-united-v-nottingham-forest"
+      },
+      {
+        "label": "Manchester United Preview -- How to watch and follow Arsenal v United",
+        "url": "https://www.manutd.com/en/news/how-to-watch-and-follow-arsenal-v-manchester-united-20-dec-2026"
+      },
+      {
+        "label": "Manchester United News -- Confirmed: Our Boxing Day press conference",
+        "url": "https://www.manutd.com/en/news/confirmed-our-boxing-day-press-conference-26-december-2026"
+      },
+      {
+        "label": "Sports Mole -- Man United miss out on early boost for Nottingham Forest clash as suspension confirmed",
+        "url": "https://www.sportsmole.co.uk/football/man-utd/news/how-man-utd-have-missed-out-on-early-suspension-boost-for-forest-clash_611143.html"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ]
+  },
+  {
     "id": 60,
     "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
     "type": "Match Preview",
