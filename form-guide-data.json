@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:26:14.522Z",
+  "generatedAt": "2026-12-26T21:12:35.660Z",
   "teams": {
     "Arsenal": [
       "D",
@@ -72,11 +72,11 @@
       "L"
     ],
     "Hull City": [
-      "W",
       "D",
       "W",
       "W",
-      "L"
+      "L",
+      "D"
     ],
     "Ipswich Town": [
       "L",
@@ -93,11 +93,11 @@
       "L"
     ],
     "Liverpool": [
-      "W",
       "L",
       "L",
       "D",
-      "W"
+      "W",
+      "D"
     ],
     "Manchester City": [
       "W",
