@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:12:35.660Z",
+  "generatedAt": "2026-12-27T03:04:21.167Z",
   "teams": {
     "Arsenal": [
       "D",
@@ -100,10 +100,10 @@
       "D"
     ],
     "Manchester City": [
-      "W",
       "D",
       "L",
       "D",
+      "W",
       "W"
     ],
     "Manchester United": [
@@ -115,10 +115,10 @@
     ],
     "Newcastle United": [
       "W",
-      "W",
       "L",
       "W",
-      "W"
+      "W",
+      "L"
     ],
     "Nottingham Forest": [
       "W",
