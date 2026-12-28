@@ -66,6 +66,169 @@
 
 const articles = [
   {
+    "id": 92,
+    "title": "Newcastle 1-2 Manchester City: Doku Winner Spares Donnarumma, but Maresca Hints at a Rest for His Goalkeeper",
+    "type": "Match Report",
+    "competition": "Premier League",
+    "date": "2026-12-27",
+    "scoreline": "Newcastle United 1-2 Manchester City",
+    "image": "images/newcastlecityreport.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2767_(J%C3%A9r%C3%A9my_Doku).jpg",
+    "imageCredit": "Photo: Steffen Prößdorf / Wikimedia Commons (CC BY-SA 4.0), cropped",
+    "excerpt": "Erling Haaland and Jeremy Doku earned Manchester City a Boxing Day win at St James' Park, but another Gianluigi Donnarumma mistake has left Enzo Maresca thinking about a change in goal.",
+    "content": [
+      "Manchester City are three points behind Arsenal after a 2-1 win at Newcastle United on Boxing Day night (ESPN, 2026). Erling Haaland and Jeremy Doku scored the goals at St James' Park, but the biggest talking point was City goalkeeper Gianluigi Donnarumma, who handed Newcastle their equaliser (Sky Sports, 2026).",
+      "City are second on 34 points, and Arsenal have played one game fewer (Manchester City, 2026). The leaders visit Crystal Palace on Sunday.",
+      "Haaland strikes first",
+      "City went ahead in the 17th minute. Josko Gvardiol played Haaland in behind the Newcastle defence, and the striker finished past goalkeeper Lukas Hornicek (Manchester City, 2026).",
+      "It was Haaland's eighth goal in his last seven matches in all competitions (Manchester City, 2026).",
+      "Donnarumma gets it wrong again",
+      "City were four minutes from half-time when it went wrong. Donnarumma tried to release Doku with a quick throw, but the ball went straight to Jacob Murphy (France 24, 2026). From about 25 yards, the Newcastle winger chipped it over him to make it 1-1 (ESPN, 2026).",
+      "Donnarumma has now made four errors leading to goals in the Premier League this season, more than any other player (Sky Sports, 2026). The last one came only a week earlier, in the 2-1 win over Hull (France 24, 2026).",
+      "Doku answers straight away",
+      "Luckily for Donnarumma, his team-mates replied almost at once. Just 39 seconds after the game restarted, Doku cut inside and bent a shot into the far corner (Sky Sports, 2026). It was the 44th minute, and it turned out to be the winner.",
+      "City had the better chances overall. They finished with 2.07 expected goals, a measure of the quality of chances created, compared with 0.98 for Newcastle (ESPN Stats, 2026).",
+      "Donnarumma did help to protect the lead. He denied Matias Fernandez-Pardo with 15 minutes to go (Sky Sports, 2026).",
+      "Is Maresca about to change his goalkeeper?",
+      "Enzo Maresca has defended Donnarumma all season, but this time he sounded different. \"Probably we need to think to give him some rest because we cannot continue to concede silly goals,\" the City manager said (France 24, 2026).",
+      ">> \"We cannot continue to concede silly goals.\"",
+      "He stopped short of saying that Donnarumma will miss the next game (Sky Sports News, 2026).",
+      "If Maresca does make a change, Geronimo Rulli is the understudy. He has only played for City in the League Cup so far (France 24, 2026). City's next league game is away at Everton (Sky Sports News, 2026), which would be a tough place to make a Premier League debut.",
+      "Jaissle sees positives",
+      "Newcastle boss Matthias Jaissle felt his side could have taken something from the game. \"A point was possible,\" he said, and he called it a good performance against a top team. He also felt the equaliser came from Newcastle's intensity and pressing (Flashscore, 2026).",
+      "There was one injury worry. Defender Malick Thiaw suffered a cut to his head, although Jaissle hopes he will be available to face Nottingham Forest (Hayters, 2026). Newcastle are ninth in the table (ESPN, 2026).",
+      "What it means",
+      "City have won back-to-back league games for the first time since October (ESPN, 2026), and Maresca was pleased with what he called \"a very good team win\" (Manchester City News, 2026).",
+      "Haaland is scoring, Doku has produced a big moment, and City are putting pressure on Arsenal. The question now is whether Maresca trusts Donnarumma to stay in goal. City have won their last two games in spite of his mistakes, but against better finishers, or on a day when Haaland is quiet, those errors could cost them points."
+    ],
+    "sources": [
+      {
+        "label": "Sky Sports -- Newcastle 1-2 Man City: Gianluigi Donnarumma makes another error but Erling Haaland and Jeremy Doku fire Enzo Maresca's side to victory",
+        "url": "https://www.skysports.com/football/news/13626806/newcastle-1-2-man-city-gianluigi-donnarumma-makes-another-error-but-erling-haaland-and-jeremy-doku-fire-enzo-marescas-side-to-victory"
+      },
+      {
+        "label": "ESPN -- Newcastle 1-2 Man City: Maresca's side go second courtesy of Doku stunner",
+        "url": "https://www.espn.com/soccer/story/_/id/50885478/newcastle-vs-man-city-live-premier-league-updates-score"
+      },
+      {
+        "label": "ESPN Stats -- Newcastle 1-2 Man City (26 Dec, 2026) Final Score",
+        "url": "https://global.espn.com/football/match/_/gameId/401878732/manchester-city-newcastle-united"
+      },
+      {
+        "label": "Sky Sports News -- Gianluigi Donnarumma: Man City goalkeeper could be taken out of team for a break after Newcastle error, says Enzo Maresca",
+        "url": "https://www.skysports.com/football/news/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca"
+      },
+      {
+        "label": "France 24 -- Donnarumma to be 'rested' after latest howler in Man City win",
+        "url": "https://www.france24.com/en/live-news/20261226-man-city-beat-newcastle-despite-donnarumma-howler"
+      },
+      {
+        "label": "Manchester City -- Haaland and Doku on target in Boxing Day victory at Newcastle",
+        "url": "https://www.mancity.com/news/mens/newcastle-v-city-boxing-day-2026-match-report-63933909"
+      },
+      {
+        "label": "Manchester City News -- Maresca delighted with back-to-back wins",
+        "url": "https://www.mancity.com/news/mens/newcastle-1-2-man-city-enzo-maresca-reaction-63933922"
+      },
+      {
+        "label": "Flashscore -- 'A point was possible': Jaissle believes Newcastle deserved more from Man City defeat",
+        "url": "https://www.flashscore.co.uk/news/football-premier-league-a-point-was-possible-jaissle-believes-newcastle-deserved-more-from-man-city-defeat/hfowldD5/"
+      },
+      {
+        "label": "Hayters -- Jaissle gives update on Thiaw's injury - and insists Newcastle are on the right track despite Man City defeat",
+        "url": "https://hayters.com/jaissle-gives-update-on-thiaws-injury-and-insists-newcastle-are-on-the-right-track-despite-man-city-defeat/"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Newcastle United",
+      "Manchester City"
+    ]
+  },
+  {
+    "id": 91,
+    "title": "Hull City 1-1 Liverpool: Egan Scores With Gomez Off the Pitch as Iraola Hits Out at the Referee",
+    "type": "Match Report",
+    "competition": "Premier League",
+    "date": "2026-12-27",
+    "scoreline": "Hull City 1-1 Liverpool",
+    "image": "images/hullliverpoolreport.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Alexis_Mac_Allister_04012026_(3).jpg",
+    "imageCredit": "Photo: Timmy96 / Wikimedia Commons (CC0), cropped",
+    "excerpt": "Alexis Mac Allister put Liverpool ahead, but John Egan equalised while Joe Gomez was being kept off the field. Hull are still unbeaten at home in the league, and Andoni Iraola was not happy.",
+    "content": [
+      "Liverpool dropped two points in a controversial 1-1 draw at Hull City on Boxing Day. Alexis Mac Allister headed them in front just before half-time, but John Egan equalised on the hour while Liverpool were down to 10 men (Sky Sports, 2026).",
+      "The missing man was defender Joe Gomez. He had been told to leave the pitch after an injury stoppage, and Liverpool were furious that Hull scored before he was allowed back on (ESPN, 2026).",
+      "Liverpool finally score from a corner",
+      "Andoni Iraola's team had Virgil van Dijk, Cody Gakpo and Bradley Barcola missing, while Florian Wirtz started on the bench (Liverpool FC, 2026). Even so, they were much the better side before the break.",
+      "Alexander Isak had the best of the early chances. Hull goalkeeper Konstantinos Tzolakis stopped him from point-blank range (Liverpool FC, 2026), and he also sent a header from Rio Ngumoha's cross onto the top of the crossbar (The Analyst, 2026).",
+      "The goal came in first-half stoppage time. Dominik Szoboszlai swung in a corner and Mac Allister got away from his marker to head it down and in. It was the first time Liverpool had scored from a corner in the Premier League this season, at the 112th attempt (The Analyst, 2026).",
+      "The moment that changed the game",
+      "The big talking point came on the hour. Gomez went down after a challenge in his own box. Referee Darren England did not give a foul, but he then stopped the game and sent Gomez off the pitch for 60 seconds (Sky Sports, 2026).",
+      "Under Premier League rules, a player in that situation has to stay on the touchline for at least one minute after play restarts (ESPN, 2026).",
+      "Hull needed only 47 seconds to score (Sky Sports, 2026). Sorba Thomas delivered the ball into the box, and Egan met it on the half-volley to make it 1-1 with Gomez still watching from the side (ESPN, 2026).",
+      "Gomez and Iraola are not happy",
+      "Gomez insisted he had been fouled and was not looking for treatment. \"It's cost us because we're a man down and they've scored in the moments that I'm out,\" he said (Sky Sports News, 2026).",
+      ">> \"It's cost us because we're a man down and they've scored in the moments that I'm out.\"",
+      "Iraola agreed with his player and called the decision a \"mistake\". But he also accepted some blame, saying of the goal: \"It's clearly a situation that we could have defended better\" (ESPN, 2026).",
+      "The Liverpool head coach also felt his side should have been two or three goals ahead by then (Liverpool FC News, 2026).",
+      "Hull keep their proud record",
+      "Hull deserve credit for the way they fought back. They managed only four shots and 0.23 expected goals in the first half, but had seven shots and 1.09 expected goals after it (The Analyst, 2026). Expected goals measures how good a team's chances were.",
+      "\"They're a top team. The manager gave us a good talking to at half-time and we came out a lot stronger,\" Egan said. \"It's a top point for us\" (Yahoo Sports, 2026).",
+      "That manager, Sergej Jakirovic, had a difficult evening. He left the touchline during the first half because of illness. He later returned, but assistant head coach Dean Holden spoke to the media in his place (ESPN, 2026).",
+      "Hull are now unbeaten in all nine of their home league games this season (The Analyst, 2026).",
+      "What it means",
+      "Liverpool stay fourth on 30 points, and Hull move up to eighth on 25 (Sky Sports Table, 2026). A win would have taken Liverpool up to third (Sky Sports, 2026).",
+      "Next up for Liverpool is a trip to Villa, and they will be without Milos Kerkez. The left-back is suspended after his fifth yellow card of the season (Liverpool FC Team News, 2026).",
+      "The Gomez decision will get the headlines, and it is easy to see why Liverpool feel hard done by. But they created enough in the first half to win the match. If Isak had taken one of his chances, that one minute with 10 men might not have mattered."
+    ],
+    "sources": [
+      {
+        "label": "Sky Sports -- Hull City 1-1 Liverpool: Tigers extend unbeaten home run following controversial equaliser",
+        "url": "https://www.skysports.com/football/news/13626791/hull-city-x-x-liverpool"
+      },
+      {
+        "label": "Sky Sports News -- Hull 1-1 Liverpool: Joe Gomez and Andoni Iraola criticise referee 'mistakes' after controversial injury incident proves costly",
+        "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win"
+      },
+      {
+        "label": "Sky Sports Table -- Premier League Table",
+        "url": "https://www.skysports.com/premier-league-table"
+      },
+      {
+        "label": "ESPN -- Liverpool boss Andoni Iraola blasts referee 'mistake' leading to Hull equaliser",
+        "url": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city"
+      },
+      {
+        "label": "The Analyst -- Hull City 1-1 Liverpool Stats: Egan Equaliser Keeps Tigers Unbeaten at Home",
+        "url": "https://theanalyst.com/articles/hull-city-vs-liverpool-stats-premier-league-boxing-day-2026"
+      },
+      {
+        "label": "Liverpool FC -- Match report: Liverpool held to draw at Hull City on Boxing Day",
+        "url": "https://www.liverpoolfc.com/news/match-report-liverpool-held-to-draw-at-hull-city-on-boxing-day"
+      },
+      {
+        "label": "Liverpool FC News -- Andoni Iraola press conference: Every word after Hull City 1-1 Liverpool",
+        "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-every-word-hull-city-1-1-liverpool"
+      },
+      {
+        "label": "Liverpool FC Team News -- Milos Kerkez suspended for Aston Villa v Liverpool",
+        "url": "https://www.liverpoolfc.com/news/milos-kerkez-suspended-for-aston-villa-v-liverpool"
+      },
+      {
+        "label": "Yahoo Sports -- Hull City 1-1 Liverpool: What Holden and Egan said",
+        "url": "https://sports.yahoo.com/soccer/articles/hull-city-1-1-liverpool-201808376.html"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Hull City",
+      "Liverpool"
+    ]
+  },
+  {
     "id": 60,
     "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
     "type": "Match Preview",
