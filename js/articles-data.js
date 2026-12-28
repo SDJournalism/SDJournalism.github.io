@@ -66,6 +66,194 @@
 
 const articles = [
   {
+    "id": 90,
+    "title": "Richarlison Leaves Spurs for Trabzonspor: How a £60m Signing Ended Up Out of the Squad",
+    "type": "Analysis",
+    "competition": "Premier League",
+    "date": "2026-12-26",
+    "scoreline": "",
+    "image": "images/richarlisontrabzonspor.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Tottenham_Hotspur_Stadium_March_2025.jpg",
+    "imageCredit": "Photo: Ecco4k / Wikimedia Commons (CC BY 4.0)",
+    "excerpt": "Tottenham have agreed to sell Richarlison to Trabzonspor, months after he was left out of their Premier League squad. Here is how it went wrong, and what it means for Spurs.",
+    "content": [
+      "Richarlison's time at Tottenham is over. Spurs confirmed on Christmas Eve that they have agreed a deal with Trabzonspor, and the Brazilian forward will join the Turkish club on 1 January 2027 (Tottenham Hotspur, 2026).",
+      "He leaves with 32 goals in 134 appearances since signing from Everton in July 2022 (Tottenham Hotspur, 2026). He also leaves with a Europa League winner's medal, having started the 2025 final in Bilbao (Tottenham Hotspur, 2026).",
+      "What the deal looks like",
+      "Spurs did not publish a fee. ESPN reports that it is worth up to €12m, or about £10m: €10m to begin with, €2m in add-ons, and a 20% sell-on fee (ESPN, 2026). Other outlets break the numbers down differently, so treat the exact split with some caution.",
+      "Either way, it is a big drop. His move from Everton was reported as a £60m transfer in 2022 (The Telegraph, 2022).",
+      "Top scorer to outsider",
+      "What makes this strange is how recently he mattered. Richarlison played 43 times last season and scored 12 goals, 11 of them in the Premier League (Tottenham Hotspur Player Profile, 2026). That made him the club's top league scorer (FotMob, 2026).",
+      "Then came the summer. A return to Everton was discussed on deadline day, and Richarlison posted publicly that he wanted Spurs to respect his wishes over a move (ESPN Soccer, 2026). It fell through (beIN Sports Australia, 2026).",
+      "Days later, Spurs left him out of their Premier League squad. Roberto De Zerbi said the omission was not his decision, and that he had proposed a new contract earlier in the summer (beIN Sports, 2026).",
+      "A move to Vasco da Gama in Brazil also failed in September. Richarlison said Tottenham had \"set a limit on the loan\" (beIN Sports Australia, 2026). De Zerbi did not bring him back for the Carabao Cup either (ESPN News, 2026).",
+      "De Zerbi's side of it",
+      "The Spurs manager has said that Richarlison was part of his thinking in pre-season. \"He knows very well he was in my plan,\" De Zerbi said. \"And then he decided a different way\" (ESPN UK, 2026).",
+      ">> \"He knows very well he was in my plan. And then he decided a different way.\"",
+      "Richarlison's own goodbye was mostly warm, but it had an edge. He thanked the people who had looked after him and also \"those who let me down\" (SPORTbible, 2026). His message to the supporters was simpler: \"It was always all for you\" (Goal, 2026).",
+      "Reunited with old rivals",
+      "At Trabzonspor he will play alongside Mohamed Salah and Fabinho, two former Liverpool players he used to face in Merseyside derbies (Goal, 2026). Salah is reported to have phoned him to help persuade him to join (SPORTbible, 2026).",
+      "What it means for Spurs",
+      "On the pitch, not much changes straight away, because he was not in the league squad anyway. But it does make Tottenham's problem up front harder to ignore.",
+      "Going into the Boxing Day game against Bournemouth, James Maddison was their top league scorer with four goals (Sports Mole, 2026). Dominic Solanke had only two in the league and three in all competitions (ESPN FC, 2026).",
+      "Asked whether he needs a new striker in January, De Zerbi said no. \"We need Dominic Solanke with confidence,\" he said (beIN Sports USA, 2026). Omar Marmoush is another option, and he has been pushing Solanke for the centre-forward role (Sports Mole, 2026).",
+      "The verdict",
+      "Nobody comes out of this looking great. Spurs lost last season's top league scorer without getting much for him, and Richarlison spent months of his career on the sidelines. A clean break in January is probably the best ending left for both of them.",
+      "If Solanke starts scoring, this will soon be forgotten. If he does not, supporters will keep asking why Spurs let 11 league goals leave without a replacement."
+    ],
+    "sources": [
+      {
+        "label": "Tottenham Hotspur -- Richarlison departs",
+        "url": "https://www.tottenhamhotspur.com/news/1272184/richarlison-departs"
+      },
+      {
+        "label": "Tottenham Hotspur Player Profile -- Richarlison biography",
+        "url": "https://www.tottenhamhotspur.com/player/212319/richarlison/biography"
+      },
+      {
+        "label": "ESPN -- Richarlison set for Trabzonspor transfer after Tottenham agree deal",
+        "url": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor"
+      },
+      {
+        "label": "ESPN Soccer -- Everton-linked Richarlison asks Tottenham to show 'respect' over transfer away",
+        "url": "https://www.espn.com/soccer/story/_/id/49785040/everton-linked-richarlison-asks-tottenham-show-respect-transfer-away"
+      },
+      {
+        "label": "ESPN News -- Roberto De Zerbi leaves Richarlison out of Spurs' Carabao Cup squad for Liverpool clash",
+        "url": "https://www.espn.com/soccer/story/_/id/49940193/roberto-de-zerbi-leaves-richarlison-spurs-carabao-cup-squad-liverpool-clash"
+      },
+      {
+        "label": "ESPN UK -- Sources: Richarlison verbally agrees to leave Tottenham for Trabzonspor",
+        "url": "https://www.espn.co.uk/football/story/_/id/50857086/richarlison-trabzonspor-tottenhaam"
+      },
+      {
+        "label": "ESPN FC -- Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
+        "url": "https://www.espn.com/soccer/story/_/id/50880233/tottenham-roberto-de-zerbi-dominic-solanke"
+      },
+      {
+        "label": "The Telegraph -- Richarlison completes £60m move to Tottenham",
+        "url": "https://www.pressreader.com/uk/the-daily-telegraph-sport/20220702/281599539194693"
+      },
+      {
+        "label": "FotMob -- Top scorer: Tottenham Hotspur, Premier League 2025/2026",
+        "url": "https://www.fotmob.com/leagues/47/stats/season/27110/players/goals/team/8586/tottenham-hotspur"
+      },
+      {
+        "label": "beIN Sports -- Richarlison omission 'not my decision', reveals De Zerbi",
+        "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/richarlison-omission-not-my-decision-reveals-de-zerbi-2026-09-04"
+      },
+      {
+        "label": "beIN Sports Australia -- Richarlison's saga continues with failed move",
+        "url": "https://www.beinsports.com/en-au/football/premier-league/articles/richarlison-s-saga-continues-with-failed-move-2026-09-12"
+      },
+      {
+        "label": "beIN Sports USA -- De Zerbi insists Spurs do not need new striker despite Solanke's struggles",
+        "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/de-zerbi-insists-spurs-do-not-need-new-striker-despite-solankes-struggles-2026-12-22"
+      },
+      {
+        "label": "SPORTbible -- Richarlison aims thinly veiled dig in Tottenham parting statement",
+        "url": "https://www.sportbible.com/football/football-news/richarlison-aims-dig-tottenham-parting-statement-trabzonspor-660818-20261224"
+      },
+      {
+        "label": "Goal -- 'It was always all for you': Richarlison bids emotional farewell to Tottenham",
+        "url": "https://www.goal.com/en/news/richarlison-emotional-farewell-tottenham-mohamed-salah-trabzonspor/bltec56ddcf3701d603"
+      },
+      {
+        "label": "Sports Mole -- Preview: Tottenham Hotspur vs. Bournemouth",
+        "url": "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-bournemouth-prediction-team-news-lineups_611718.html"
+      }
+    ],
+    "featured": true,
+    "players": [
+      "Richarlison"
+    ],
+    "teams": [
+      "Tottenham Hotspur"
+    ]
+  },
+  {
+    "id": 89,
+    "title": "Coventry vs Chelsea Preview: Lampard Faces His Old Club as Alonso Looks for an Away-Day Fix",
+    "type": "Match Preview",
+    "competition": "Premier League",
+    "date": "2026-12-26",
+    "scoreline": "",
+    "kickoff": "2026-12-27T14:00:00+00:00",
+    "image": "images/coventrychelseapreview.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:CBS_Arena_Jan26.jpg",
+    "imageCredit": "Photo: Futbol1987 / Wikimedia Commons (CC0)",
+    "excerpt": "Frank Lampard welcomes Chelsea to Coventry on Sunday. The visitors have won just two of their last 13 away games, and Levi Colwill is suspended.",
+    "content": [
+      "Frank Lampard takes on the club where he made his name on Sunday, when Coventry City host Chelsea at the Coventry Building Society Arena. Kick-off is at 2pm (Chelsea FC, 2026).",
+      "It is the first time the clubs have met since March 2009, when Chelsea won 2-0 at the same ground in the FA Cup quarter-finals. Didier Drogba and Alex scored, and Lampard played in that Chelsea side (Chelsea FC, 2026).",
+      "\"Not a nice emotion\"",
+      "Lampard spent 13 years at Chelsea as a player and later had two spells as head coach (Goal, 2026). He has not pretended that this is just another game. \"I don't think it's a nice emotion,\" he said of facing his former club, although he is looking forward to seeing the fans again (Goal, 2026).",
+      "He has also warned his players about the quality coming their way. \"You always expect the best version of an opponent that you're getting, and we have to be very wary of their individual talents,\" he said (Goal, 2026).",
+      ">> \"We have to be very wary of their individual talents.\"",
+      "There is a bit of history up for grabs too. Lampard beat Chelsea with Everton in May 2022, and he could become the first former Chelsea manager to beat them with two different clubs in the Premier League (The Analyst, 2026).",
+      "Coventry need a lift",
+      "Coventry have 16 points from 16 games, with five wins, one draw and 10 defeats (Chelsea FC, 2026). They are without a win in three, a run that includes a 6-0 home defeat to Aston Villa (Yahoo Sports, 2026).",
+      "They did at least stop the losing. Tatsuhiro Sakamoto came off the bench to head an 89th-minute equaliser in a 1-1 draw at Bournemouth last weekend, which left Coventry four points above the relegation zone (Brit Brief, 2026).",
+      "Goals are a worry. Coventry have scored 17 in the league, and only Fulham and Sunderland had managed fewer before this round of games (Chelsea FC, 2026). But their home form offers hope, because they have won four of their last six matches there (Yahoo Sports, 2026).",
+      "Chelsea's away problem",
+      "Chelsea went into the Christmas games in 10th with 23 points, six behind fourth-placed Liverpool (Chelsea FC, 2026). Their last match was a 2-0 home defeat to Villa (Yahoo Sports, 2026).",
+      "The bigger issue is what happens on the road. Chelsea have won only two of their last 13 away games in all competitions (The Analyst, 2026), and they have let in three goals in each of their last two away league matches (Yahoo Sports, 2026).",
+      "Xabi Alonso wants the festive period to turn things around. \"We have four games in a couple of weeks, so we want to be ready for that, and that when we start in 2027, we are in a better position,\" he said (beIN Sports, 2026).",
+      "Team news",
+      "Chelsea are without Levi Colwill, who is suspended after his fifth yellow card of the season (Chelsea FC, 2026). Reece James and Jorrel Hato are not expected back until 2027 (beIN Sports, 2026).",
+      "Joao Pedro came on against Villa after injury, and Alonso said he would decide on Saturday whether the forward is ready to start (Chelsea FC News, 2026). If he does, it would be his first start since mid-October (Sports Mole, 2026).",
+      "Coventry are missing Taiwo Awoniyi, Haji Wright and Josh Eccles (Coventry Telegraph, 2026). Jack Rudoni, their top league scorer with four goals (Chelsea FC, 2026), is being monitored because of calf and shoulder problems (Coventry Telegraph, 2026).",
+      "What to expect",
+      "Opta's supercomputer makes Chelsea favourites, but not by a lot. It gives them a 43.0% chance of winning, with Coventry on 31.7% and the draw on 25.3% (The Analyst, 2026).",
+      "The first goal could decide a lot here. If Coventry get it, the home crowd and Chelsea's away nerves could make for a long afternoon for Alonso. If Chelsea score early, a team that struggles for goals will have to chase the game, and that should suit Cole Palmer and Morgan Rogers.",
+      "Prediction: Coventry 1-2 Chelsea."
+    ],
+    "sources": [
+      {
+        "label": "Chelsea FC -- Chelsea vs Coventry: Key statistics and facts",
+        "url": "https://www.chelseafc.com/en/news/article/chelsea-vs-coventry-key-statistics-and-facts"
+      },
+      {
+        "label": "Chelsea FC News -- Xabi Alonso confirms Chelsea team news for Coventry",
+        "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-coventry"
+      },
+      {
+        "label": "Goal -- 'Not a nice emotion': Frank Lampard admits facing Chelsea still stings",
+        "url": "https://www.goal.com/en/news/frank-lampard-chelsea-coventry-city-reunion/blt892de6c0cd3c706f"
+      },
+      {
+        "label": "Yahoo Sports -- Coventry v Chelsea: Key stats and talking points",
+        "url": "https://sports.yahoo.com/soccer/articles/coventry-v-chelsea-key-stats-181109295.html"
+      },
+      {
+        "label": "The Analyst -- Premier League Match Predictions: The Opta Supercomputer's Picks for This Week",
+        "url": "https://theanalyst.com/articles/premier-league-match-predictions"
+      },
+      {
+        "label": "Brit Brief -- Sakamoto earns Coventry late draw to extend Bournemouth's winless run",
+        "url": "https://britbrief.co.uk/sports/football/sakamoto-earns-coventry-late-draw-extends-bournemouths-winless-run.html"
+      },
+      {
+        "label": "beIN Sports -- Alonso sets sights on 2027 as Chelsea brace for busy festive period",
+        "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/alonso-sets-sights-on-2027-as-chelsea-brace-for-busy-festive-period-2026-12-25"
+      },
+      {
+        "label": "Sports Mole -- Preview: Coventry City vs. Chelsea",
+        "url": "https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-chelsea-prediction-team-news-lineups_611808.html"
+      },
+      {
+        "label": "Coventry Telegraph -- Frank Lampard details Jack Rudoni blow as Haji Wright injury update issued",
+        "url": "https://www.coventrytelegraph.net/sport/football/football-news/coventry-city-frank-lampard-chelsea-35096567"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Coventry City",
+      "Chelsea"
+    ]
+  },
+  {
     "id": 60,
     "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
     "type": "Match Preview",
