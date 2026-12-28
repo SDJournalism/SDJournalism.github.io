@@ -66,6 +66,171 @@
 
 const articles = [
   {
+    "id": 94,
+    "title": "Crystal Palace 1-1 Arsenal: Disasi Header Cuts the Gap to Four Points as Arteta Tells His Team to Look in the Mirror",
+    "type": "Match Report",
+    "competition": "Premier League",
+    "date": "2026-12-28",
+    "scoreline": "Crystal Palace 1-1 Arsenal",
+    "image": "images/palacearsenalreport.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:West_Ham_United_v_Arsenal_F.C.,_16_April_2023_(l).jpg",
+    "imageCredit": "Photo: Thomas Dahlstrøm Nielsen / Wikimedia Commons (CC BY-SA 4.0), cropped",
+    "excerpt": "Kai Havertz's 50th Premier League goal looked like it would be enough for Arsenal at Selhurst Park. Then Axel Disasi headed Palace level, and the leaders' set-piece defending was under the spotlight again.",
+    "content": [
+      "Arsenal's lead at the top of the Premier League is down to four points after a 1-1 draw at Crystal Palace on Sunday (Arsenal, 2026). Kai Havertz put the champions ahead in the 71st minute, but Axel Disasi headed Palace level in the 80th (ESPN, 2026).",
+      "A win would have put Arsenal six points clear of Manchester City again (ESPN, 2026). Instead, Mikel Arteta was left to explain why his team keep conceding.",
+      "Henderson keeps Arsenal out",
+      "Arsenal had the better chances before half-time, but Palace goalkeeper Dean Henderson was in the way. He denied Max Dowman, who went closest to scoring, and also made important stops from Christos Tzolis and Ben White (Sky Sports, 2026).",
+      "The game changed after the break. Arteta admitted that his side started the second half poorly, giving away needless fouls and set pieces (Arsenal News, 2026).",
+      "Havertz strikes, and Palace are furious",
+      "When the goal came, Palace felt it was against the run of play (Crystal Palace, 2026). Havertz finished from Martin Odegaard's chipped pass (NBC Sports, 2026). It was his 50th Premier League goal, and he is the first German to reach that number (The Analyst, 2026).",
+      "It was not that simple, though. The goal was checked for a possible handball by Havertz, and VAR decided there was nothing conclusive enough to rule it out (ESPN News, 2026).",
+      "Palace manager Thomas Frank did not agree. He called it \"a clear handball\" and said he could not understand why VAR did not step in (beIN Sports, 2026).",
+      "Disasi makes Arsenal pay",
+      "Arsenal had chances to finish the game. Havertz and substitute Noni Madueke both missed opportunities to make it 2-0 (ESPN, 2026), with Henderson making a big save from Havertz minutes before the equaliser (Crystal Palace, 2026).",
+      "Then came the set piece. Daichi Kamada lofted a free-kick into the box, and Disasi got away from some sloppy marking to head past David Raya (France 24, 2026). It was the defender's first goal for Palace (Crystal Palace, 2026).",
+      "It was also Palace's only shot on target all game. Arsenal finished with 1.49 expected goals, a measure of the quality of chances created, compared with 0.44 for the home side (The Analyst, 2026).",
+      "Arteta wants a reaction",
+      "Arteta summed up his mood quickly. \"The word is frustration,\" he said, before turning the attention on his own dressing room: \"We need to look at ourselves in the mirror\" (ESPN, 2026).",
+      ">> \"We need to look at ourselves in the mirror.\"",
+      "The numbers back him up. Arsenal have gone seven league games in a row without a clean sheet, their longest run since November 2024. They have already conceded as many headed goals from set pieces as they did in the whole of last season, with three (The Analyst, 2026).",
+      "Roy Keane was less gentle. The former Manchester United captain accused Arsenal of \"slacking off\" and \"giving teams hope\" (Sky Sports News, 2026).",
+      "What it means",
+      "For Palace, this is a very good point. They are now six games unbeaten in all competitions under Frank (Crystal Palace, 2026). They are still in trouble, but they are off the bottom of the table, with 13 points and a better goal difference than Ipswich (NBC Sports, 2026).",
+      "Arsenal are still in a strong position, and most teams would happily swap places with them. But a side that used to shut games down is now letting opponents back in. They face Fulham on Wednesday (Arsenal News, 2026), and a clean sheet might matter almost as much as the three points."
+    ],
+    "sources": [
+      {
+        "label": "Arsenal -- Report: Crystal Palace 1-1 Arsenal",
+        "url": "https://www.arsenal.com/news/report-crystal-palace-1-1-arsenal-a3D7r6S8TwFL"
+      },
+      {
+        "label": "Arsenal News -- Every word from Mikel Arteta's post-Crystal Palace presser",
+        "url": "https://www.arsenal.com/news/every-word-from-mikel-artetas-post-crystal-palace-presser-adzmF4b9KoZU"
+      },
+      {
+        "label": "Crystal Palace -- Report: Palace pick up point against league leaders Arsenal",
+        "url": "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-arsenal-december-2026/"
+      },
+      {
+        "label": "ESPN -- Arsenal must 'look in the mirror' after Crystal Palace draw - Mikel Arteta",
+        "url": "https://www.espn.com/soccer/story/_/id/50895294/arsenal-frustrated-crystal-palace-draw-arteta"
+      },
+      {
+        "label": "ESPN News -- Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
+        "url": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage"
+      },
+      {
+        "label": "Sky Sports -- Crystal Palace 1-1 Arsenal: Leaders frustrated as Axel Disasi cancels out Kai Havertz goal in draw",
+        "url": "https://www.skysports.com/football/news/13626812/crystal-palace-1-1-arsenal-leaders-frustrated-as-axel-disasi-cancels-out-kai-havertz-goal-in-draw"
+      },
+      {
+        "label": "Sky Sports News -- Arsenal accused of complacency after Crystal Palace draw as Premier League lead cut to four points",
+        "url": "https://www.skysports.com/football/news/13627908/arsenal-accused-of-complacency-after-crystal-palace-draw-as-premier-league-lead-cut-to-four-points"
+      },
+      {
+        "label": "The Analyst -- Crystal Palace 1-1 Arsenal Stats: Disasi Strikes Late to Frustrate Arteta's Title Chasers",
+        "url": "https://theanalyst.com/articles/crystal-palace-vs-arsenal-stats-premier-league-12-2026"
+      },
+      {
+        "label": "NBC Sports -- Crystal Palace 1-1 Arsenal: Final score, goals, highlights, reaction",
+        "url": "https://www.nbcsports.com/soccer/live/crystal-palace-vs-arsenal-live-updates-score-goals-highlights-stats-2026-december-27"
+      },
+      {
+        "label": "France 24 -- Arsenal frustrated by Disasi's late leveller in Palace draw",
+        "url": "https://www.france24.com/en/live-news/20261227-arsenal-frustrated-by-disasi-s-late-leveller-in-palace-draw"
+      },
+      {
+        "label": "beIN Sports -- 'It's a clear handball': Frank questions VAR after Havertz goal in Arsenal draw",
+        "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/its-a-clear-handball--frank-questions-var-after-havertz-goal-in-arsenal-draw-2026-12-27"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ]
+  },
+  {
+    "id": 93,
+    "title": "Manchester United 2-0 Nottingham Forest: Rashford Ends Two-Year Wait to Lift Pochettino's Side Out of the Bottom Three",
+    "type": "Match Report",
+    "competition": "Premier League",
+    "date": "2026-12-28",
+    "scoreline": "Manchester United 2-0 Nottingham Forest",
+    "image": "images/unitedforestreport.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Manchester_United_v_West_Ham_United,_22_January_2022_(33).jpg",
+    "imageCredit": "Photo: Ardfern / Wikimedia Commons (CC BY-SA 4.0), cropped",
+    "excerpt": "Two corners in four minutes changed the mood at Old Trafford. Youri Tielemans and Marcus Rashford scored, and Mauricio Pochettino insists Rashford is not for sale.",
+    "content": [
+      "Manchester United are out of the relegation zone. Goals from Youri Tielemans and Marcus Rashford, just four minutes apart, gave them a 2-0 win over Nottingham Forest at Old Trafford on Sunday (France 24, 2026).",
+      "United were bottom of the table on Christmas Day for the first time since 1936. This was only their third win in 17 league games, but it lifts them to 17th (France 24, 2026). They have 14 points and sit one point above the drop (Sky Sports, 2026).",
+      "A first half to forget",
+      "It did not look like a day for goals early on. Senne Lammens had to save a low shot from Dan Ndoye inside four minutes (Sky Sports, 2026), and Mason Mount had a goal ruled out in the 36th minute because Patrick Dorgu was offside in the build-up (ESPN, 2026). Apart from that, very little happened. Based on expected goals, which measures the quality of chances, it was one of the least threatening halves of the whole season (Sky Sports, 2026).",
+      "Two corners change everything",
+      "Forest fell behind within two minutes of the restart. Bruno Fernandes played a corner out to Mount on the edge of the box, and the ball broke off Forest bodies to Tielemans, who slammed it past Matz Sels from a tight angle (ESPN, 2026).",
+      "Four minutes later, another corner did the damage. Fernandes found Rashford (Manchester United, 2026), and he fired in off the inside of the post from the edge of the box (ESPN, 2026).",
+      "Forest nearly got one back just after the hour. Lammens pushed away a Liam Delap header, and Noussair Mazraoui headed Morgan Gibbs-White's follow-up off the line (Sky Sports, 2026).",
+      "Rashford's long wait is over",
+      "It was Rashford's first goal for United since 1 December 2024, when he scored twice against Everton. He has spent time on loan at Aston Villa and Barcelona since then, and this goal came 756 days later (ESPN News, 2026).",
+      "It was a record breaker too. Fernandes has now set up Rashford 15 times in the Premier League, the most by any pair in United's history. They had been level with Ryan Giggs and Andy Cole on 14 (Manchester United, 2026).",
+      "Pochettino: he is important for us",
+      "The timing is interesting, because Bayern Munich have been linked with a January move for Rashford. Sky Sports News understands there has been no contact between the two clubs (Sky Sports News, 2026).",
+      "Mauricio Pochettino does not sound like a manager who wants to sell. He said the question of a move is \"not on the table because Marcus is an important player for us\" (Sky Sports News, 2026).",
+      ">> \"Marcus is an important player for us.\"",
+      "Glasner blames himself",
+      "Forest manager Oliver Glasner was very hard on himself. He took the blame for both goals, saying he had noticed the danger from Mount at the first corner but had not done enough to warn his players (Goal, 2026). The defeat ended a five-match unbeaten run for his team (ESPN, 2026).",
+      "What it means",
+      "There was good news at the other end as well. United had gone 19 games in all competitions without a clean sheet before this (The Analyst, 2026).",
+      "One win does not make them safe, and a one-point cushion can disappear in a single afternoon. But they defended well, scored from set pieces and finally got a goal from a player who could make a big difference in this fight. Sunderland visit Old Trafford on Wednesday (Manchester United News, 2026), and that is a chance to show this was more than a one-off."
+    ],
+    "sources": [
+      {
+        "label": "Manchester United -- Fernandes and Rashford link up for new record",
+        "url": "https://www.manutd.com/en/news/fernandes-rashford-link-up-sets-new-record-dec-2026"
+      },
+      {
+        "label": "Manchester United News -- Report, reaction, highlights: United 2 Forest 0",
+        "url": "https://www.manutd.com/en/news/report-manchester-united-2-nottingham-forest-0-dec-2026"
+      },
+      {
+        "label": "Sky Sports -- Man Utd 2-0 Nottingham Forest: Marcus Rashford comes to Mauricio Pochettino's aid as United move out of relegation zone",
+        "url": "https://www.skysports.com/football/news/13626810/man-utd-2-0-nottingham-forest-marcus-rashford-comes-to-mauricio-pochettinos-aid-as-united-move-out-of-relegation-zone"
+      },
+      {
+        "label": "Sky Sports News -- Marcus Rashford transfer news: Mauricio Pochettino says Man Utd exit 'not on the table' amid Bayern Munich interest",
+        "url": "https://www.skysports.com/football/news/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest"
+      },
+      {
+        "label": "ESPN -- Man Utd 2-0 Nottm Forest (Dec 27, 2026) Game Analysis",
+        "url": "https://www.espn.com/soccer/report/_/gameId/401879195"
+      },
+      {
+        "label": "ESPN News -- Marcus Rashford scores for Man United for the first time in more than two years",
+        "url": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest"
+      },
+      {
+        "label": "France 24 -- Man Utd beat Forest to climb out of Premier League relegation zone",
+        "url": "https://www.france24.com/en/live-news/20261227-man-utd-beat-forest-to-climb-out-of-premier-league-relegation-zone"
+      },
+      {
+        "label": "The Analyst -- Manchester United 2-0 Nottingham Forest Stats: Rashford on Target as Pochettino's Side Move Out of the Drop Zone",
+        "url": "https://theanalyst.com/articles/manchester-united-vs-nottingham-forest-stats-premier-league-12-2026"
+      },
+      {
+        "label": "Goal -- 'I hate myself today!' Nottingham Forest boss Oliver Glasner takes 'full responsibility' for set-piece failures in Man Utd defeat",
+        "url": "https://www.goal.com/en-sa/news/oliver-glasner-takes-responsibility-nottingham-forest-set-piece-failures-man-utd-defeat/blt3ef6f15dcb423a25"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ]
+  },
+  {
     "id": 60,
     "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
     "type": "Match Preview",
