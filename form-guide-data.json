@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:00:42.107Z",
+  "generatedAt": "2026-12-29T01:23:30.141Z",
   "teams": {
     "Arsenal": [
       "D",
@@ -127,6 +127,13 @@
       "W",
       "L"
     ],
+    "Sunderland": [
+      "L",
+      "W",
+      "D",
+      "D",
+      "W"
+    ],
     "Tottenham Hotspur": [
       "D",
       "D",
@@ -144,13 +151,6 @@
     "Real Madrid": [
       "W",
       "D",
-      "W",
-      "W",
-      "W"
-    ],
-    "Barcelona": [
-      "W",
-      "W",
       "W",
       "W",
       "W"
@@ -191,8 +191,8 @@
       "D"
     ],
     "Porto": [
-      "W",
       "D",
+      "W",
       "W",
       "W",
       "W"
