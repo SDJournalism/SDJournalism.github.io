@@ -6,7 +6,23 @@
   <atom:link href="https://sdjournalism.github.io/rss.xml" rel="self" type="application/rss+xml" />
   <description>Student Football Writer and Analyst -- match reports, tactical analysis and Tactical Lab breakdowns.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sat, 12 Dec 2026 11:31:43 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 07:48:57 GMT</lastBuildDate>
+  <item>
+    <title>Aston Villa vs Liverpool Preview: Iraola Has Never Beaten Emery, and Now a Top-Four Place Is on the Line</title>
+    <link>https://sdjournalism.github.io/articles/96.html</link>
+    <guid isPermaLink="true">https://sdjournalism.github.io/articles/96.html</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Match Preview</category>
+    <description>Villa are 13 league games unbeaten and two points behind Liverpool in the race for the top four. Andoni Iraola has to stop them without several injured or suspended players.</description>
+  </item>
+  <item>
+    <title>Fulham vs Arsenal Preview: Arbeloa Fights for His Job as the Leaders Search for a Clean Sheet</title>
+    <link>https://sdjournalism.github.io/articles/95.html</link>
+    <guid isPermaLink="true">https://sdjournalism.github.io/articles/95.html</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Match Preview</category>
+    <description>Fulham are nine league games without a win and their own fans want Alvaro Arbeloa gone. Next up at Craven Cottage are the champions, who have a problem of their own to fix.</description>
+  </item>
   <item>
     <title>Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer</title>
     <link>https://sdjournalism.github.io/articles/60.html</link>
@@ -230,22 +246,6 @@
     <pubDate>Mon, 24 Aug 2026 00:00:00 GMT</pubDate>
     <category>Match Report</category>
     <description>Dominik Szoboszlai&apos;s stoppage-time penalty rescued a 2-2 draw for Liverpool at St James&apos; Park, as Andoni Iraola&apos;s first game in charge and Matthias Jaissle&apos;s competitive Newcastle debut both ended in chaotic, contentious fashion.</description>
-  </item>
-  <item>
-    <title>Brentford 3-0 Tottenham Hotspur: Bees Stun De Zerbi on Opening Day</title>
-    <link>https://sdjournalism.github.io/articles/35.html</link>
-    <guid isPermaLink="true">https://sdjournalism.github.io/articles/35.html</guid>
-    <pubDate>Sun, 23 Aug 2026 00:00:00 GMT</pubDate>
-    <category>Match Report</category>
-    <description>Roberto De Zerbi&apos;s first game in charge of Tottenham ended in a chastening 3-0 defeat at Brentford, with Keane Lewis-Potter, Vitaly Janelt and Michael Kayode all scoring as Keith Andrews began life after Thomas Frank in perfect fashion.</description>
-  </item>
-  <item>
-    <title>Premier League Transfer Round-Up: Tottenham&apos;s Double Swoop Nears Completion as Baleba&apos;s Manchester United Move Gets There</title>
-    <link>https://sdjournalism.github.io/articles/34.html</link>
-    <guid isPermaLink="true">https://sdjournalism.github.io/articles/34.html</guid>
-    <pubDate>Sun, 23 Aug 2026 00:00:00 GMT</pubDate>
-    <category>Analysis</category>
-    <description>With the summer window closing on 1 September, the past week has brought Savinho&apos;s Tottenham medical, real movement on Omar Marmoush, confirmation on Carlos Baleba&apos;s move to Manchester United, and fresh business at Villa Park, Old Trafford and Anfield.</description>
   </item>
 </channel>
 </rss>
