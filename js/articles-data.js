@@ -66,6 +66,185 @@
 
 const articles = [
   {
+    "id": 96,
+    "title": "Aston Villa vs Liverpool Preview: Iraola Has Never Beaten Emery, and Now a Top-Four Place Is on the Line",
+    "type": "Match Preview",
+    "competition": "Premier League",
+    "date": "2026-12-29",
+    "scoreline": "",
+    "kickoff": "2026-12-30T20:15:00+00:00",
+    "image": "images/villaliverpoolpreview.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:St._Louis_City_vs_Aston_Villa_(Jul_2025)_04.jpg",
+    "imageCredit": "Photo: u/reepers_hellcat / Wikimedia Commons (CC BY 4.0)",
+    "excerpt": "Villa are 13 league games unbeaten and two points behind Liverpool in the race for the top four. Andoni Iraola has to stop them without several injured or suspended players.",
+    "content": [
+      "Fifth hosts fourth at Villa Park on Wednesday night, and the gap between them is just two points. Liverpool have 30 points from 17 games and Aston Villa have 28 (The Analyst, 2026), so a home win would take Villa above them.",
+      "Kick-off is at 8.15pm (ESPN, 2026), and it is the last game of 2026 for both clubs. Only one of them arrives in great form.",
+      "Villa are chasing club history",
+      "Unai Emery's side are unbeaten in their last 13 Premier League games, with seven wins and six draws. Avoid defeat on Wednesday and they will match their longest unbeaten run in the competition, a 14-game streak from 1998 (The Analyst, 2026).",
+      "They beat Leeds 2-0 on Boxing Day. Nicolas Jackson scored his 10th league goal of the season, and an Ilia Gruev own goal did the rest (Aston Villa, 2026). It was Villa's third league win in a row (Sky Sports, 2026).",
+      "Ross Barkley came back into the team for that game and sounded like a player who can't wait for the next one. \"Back at home, big game, great game to play in and confidence is flying,\" he said (Aston Villa News, 2026).",
+      ">> \"Back at home, big game, great game to play in and confidence is flying.\"",
+      "Liverpool keep letting leads slip",
+      "Liverpool drew 1-1 at Hull on Boxing Day. Alexis Mac Allister headed them in front just before half-time, but John Egan equalised on the hour (Liverpool FC Report, 2026).",
+      "It is becoming a habit. Liverpool have conceded an equaliser in five of their last eight games in all competitions (Liverpool FC, 2026).",
+      "Goalkeeper Alisson knows it has to stop. \"What we cannot do is make the same mistake twice,\" he said, although he pointed out that the goals have come from different situations. He also said Liverpool don't go anywhere afraid to play (Liverpool FC, 2026).",
+      "There is a problem at the other end too. Alexander Isak's goal drought has now reached seven Premier League games (Yahoo Sports, 2026).",
+      "Who is missing?",
+      "Liverpool's list is a long one. Milos Kerkez is suspended, while Ryan Gravenberch, Conor Bradley, Wataru Endo and Hugo Ekitike are all out injured. Virgil van Dijk is a doubt with a knee problem (ESPN, 2026).",
+      "Bradley Barcola and Cody Gakpo both missed the Hull game. Iraola explained that one was ill and the other had some niggles (Liverpool FC News, 2026), and both are rated as doubts (ESPN, 2026). The good news is that defender Ronald Araujo is back from a ban (Sports Mole, 2026).",
+      "Villa look healthier. Victor Lindelof is a doubt with a hamstring issue, and Alysson could also miss out after being absent against Leeds for personal reasons. Emiliano Buendia is expected to play in the number 10 role behind Jackson (Sports Mole, 2026).",
+      "Iraola's Emery problem",
+      "Iraola has faced Emery eight times as a manager and has never won, with three draws and five defeats. Those games came when he was in charge of Rayo Vallecano and Bournemouth (ESPN, 2026), so this is his first go at it with Liverpool's players.",
+      "Recent history at this ground is not kind to Liverpool either. They lost 4-2 here in May, the night Villa sealed Champions League football (Aston Villa Archive, 2026).",
+      "Expect goals",
+      "This fixture hardly ever disappoints. The last nine Premier League meetings at Villa Park have produced 43 goals, and Liverpool have scored at least twice in every one of them (The Analyst, 2026).",
+      "Opta's supercomputer makes Villa favourites, with a 43.5% chance of winning compared with 29.8% for Liverpool (The Analyst, 2026).",
+      "I think the key battle is Jackson against whichever defence Iraola can put together. If Van Dijk is missing again, Villa will fancy their chances of going into the new year in the top four."
+    ],
+    "sources": [
+      {
+        "label": "The Analyst -- Aston Villa vs Liverpool Prediction: Premier League Preview",
+        "url": "https://theanalyst.com/articles/aston-villa-vs-liverpool-prediction-premier-league-preview-12-2026"
+      },
+      {
+        "label": "ESPN -- Liverpool team news, injury updates vs. Aston Villa",
+        "url": "https://www.espn.com/soccer/story/_/id/50899447/liverpool-vs-aston-villa-team-news-injury-updates"
+      },
+      {
+        "label": "Aston Villa -- Emery 'so, so happy' after Leeds win",
+        "url": "https://www.avfc.co.uk/news/2026/december/26/postmatch-emery-so-so-happy-after-leeds-win/"
+      },
+      {
+        "label": "Aston Villa News -- Barkley beams after victory over Leeds",
+        "url": "https://www.avfc.co.uk/news/2026/december/27/postmatch-interview-barkley-beams-after-victory-over-leeds/"
+      },
+      {
+        "label": "Aston Villa Archive -- 'Absolutely fantastic, brilliant': Emery reacts to Liverpool win, May 2026",
+        "url": "https://www.avfc.co.uk/news/2026/may/15/postmatch-unai-emery-liverpool-reaction/"
+      },
+      {
+        "label": "Sky Sports -- Aston Villa 2-0 Leeds: Ilia Gruev's own goal after Nicolas Jackson's opener helps Villa leapfrog opponents into fifth",
+        "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/5619626684301403232"
+      },
+      {
+        "label": "Liverpool FC -- Alisson Becker: Aston Villa away is tough - but we don't go to any place afraid to play",
+        "url": "https://www.liverpoolfc.com/news/alisson-becker-aston-villa-liverpool-preview"
+      },
+      {
+        "label": "Liverpool FC Report -- Match report: Liverpool held to draw at Hull City on Boxing Day",
+        "url": "https://www.liverpoolfc.com/news/match-report-liverpool-held-to-draw-at-hull-city-on-boxing-day"
+      },
+      {
+        "label": "Liverpool FC News -- Andoni Iraola explains Barcola, Gakpo and Van Dijk absences at Hull City",
+        "url": "https://www.liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city"
+      },
+      {
+        "label": "Yahoo Sports -- 'We are here to help him' - Alisson urges Liverpool to back Alexander Isak through goal drought after Hull City draw",
+        "url": "https://ca.sports.yahoo.com/news/help-him-alisson-urges-liverpool-154021693.html"
+      },
+      {
+        "label": "Sports Mole -- Preview: Aston Villa vs Liverpool - prediction, team news, lineups",
+        "url": "https://www.sportsmole.co.uk/football/aston-villa/top-four-race/preview/aston-villa-vs-liverpool-prediction-team-news-lineups_611993.html"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Aston Villa",
+      "Liverpool"
+    ]
+  },
+  {
+    "id": 95,
+    "title": "Fulham vs Arsenal Preview: Arbeloa Fights for His Job as the Leaders Search for a Clean Sheet",
+    "type": "Match Preview",
+    "competition": "Premier League",
+    "date": "2026-12-29",
+    "scoreline": "",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "image": "images/fulhamarsenalpreview.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:West_Ham_United_v_Arsenal_F.C.,_16_April_2023_(l).jpg",
+    "imageCredit": "Photo: Thomas Dahlstrøm Nielsen / Wikimedia Commons (CC BY-SA 4.0), cropped",
+    "excerpt": "Fulham are nine league games without a win and their own fans want Alvaro Arbeloa gone. Next up at Craven Cottage are the champions, who have a problem of their own to fix.",
+    "content": [
+      "There are kinder fixtures for a manager under pressure. Alvaro Arbeloa's Fulham host league leaders Arsenal at Craven Cottage on Wednesday, with a 7.30pm kick-off (The False 9, 2026), and it could decide whether he keeps his job.",
+      "Fulham have not won any of their last nine Premier League games. It is their longest winless run in a single top-flight season since 2020-21 (The Analyst, 2026), and it has left them 18th with 13 points (The False 9, 2026).",
+      "Booed off on Boxing Day",
+      "The low point came on Saturday, when Brighton won 4-0 at Craven Cottage. Home fans sang that Arbeloa was getting sacked in the morning, and he was booed as he held up a hand to apologise at full-time (Sky Sports, 2026).",
+      "Arbeloa didn't hide from it. He said it was the first time he had felt that it was not his team out there, and that he had to take responsibility. He also said he still felt the confidence of the board (Sky Sports, 2026).",
+      "Not everyone is so sure. Sports Mole report that Fulham have already identified possible replacements, with Vitor Pereira seen as the most realistic option (Sports Mole News, 2026). That is a report and not something the club has confirmed.",
+      "Arbeloa only took over in July, on a three-year deal, after Marco Silva left for Benfica (ESPN, 2026).",
+      "A manager who still believes",
+      "Before leaving the ground on Saturday, Arbeloa was already looking ahead to Arsenal. \"It's not going to be easy, but we can win if we get it right,\" he said (Fulham, 2026).",
+      ">> \"It's not going to be easy, but we can win if we get it right.\"",
+      "He should have two important players back. Antonee Robinson and Shea Charles both return from suspension. Ryan Sessegnon, Oscar Bobb, Josh King and Benjamin Lecomte are all still injured (Sports Mole, 2026).",
+      "The bigger worry is at the back. Fulham have conceded 27 league goals this season, and 17 of them have come in the last nine games (Sports Mole, 2026).",
+      "Arsenal are top, but not happy",
+      "Arsenal have a four-point lead and are unbeaten in 12 league matches. That sounds perfect, but five of their last seven have been draws, and they have not kept a clean sheet in any of those seven (The Analyst, 2026).",
+      "The latest frustration was Sunday's 1-1 draw at Crystal Palace. \"We need to look at ourselves in the mirror,\" Mikel Arteta said afterwards (ESPN News, 2026).",
+      "The lead could be smaller by the time they kick off. Second-placed Manchester City play at Everton on Tuesday night (Manchester City, 2026), and a win there would cut the gap to a single point.",
+      "Will Saka be back?",
+      "Bukayo Saka has been out with a thigh problem since 21 October, but he is getting close to a return (The Analyst, 2026). Before the Palace game, Arteta said the winger was \"actually ahead\" of where the club expected him to be (Arsenal, 2026).",
+      "Whether Wednesday comes too soon is unclear, because reports differ. Sports Mole give him a small chance of being involved (Sports Mole, 2026), while others expect him to miss out (The False 9, 2026).",
+      "What to expect",
+      "Opta's supercomputer gives Arsenal a 58.2% chance of winning and Fulham 20.5% (The Analyst, 2026). Arsenal also won 1-0 on their last league visit to Craven Cottage, in October 2025 (The Analyst Archive, 2025).",
+      "On paper it looks like an away win. But Arsenal keep giving teams a way back into games, and Fulham have a manager with very little left to lose. If the home side score first, it could be a nervous night for the champions."
+    ],
+    "sources": [
+      {
+        "label": "The Analyst -- Fulham vs Arsenal Prediction: Premier League Preview",
+        "url": "https://theanalyst.com/articles/fulham-vs-arsenal-prediction-premier-league-preview-12-2026"
+      },
+      {
+        "label": "The Analyst Archive -- Fulham 0-1 Arsenal Stats: Gunners Go Top Again After Yet Another Clean Sheet",
+        "url": "https://theanalyst.com/articles/fulham-vs-arsenal-stats-premier-league-10-2025"
+      },
+      {
+        "label": "Sky Sports -- Alvaro Arbeloa insists 'that's not my team' after Fulham thrashed 4-0 by Brighton as fans call for his sacking",
+        "url": "https://www.skysports.com/football/news/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking"
+      },
+      {
+        "label": "Fulham -- Post-Brighton Press Conference",
+        "url": "https://www.fulhamfc.com/news/2026/december/26/post-brighton-press-conference"
+      },
+      {
+        "label": "Sports Mole -- Preview: Fulham vs Arsenal - prediction, team news, lineups",
+        "url": "https://www.sportsmole.co.uk/football/arsenal/preview/fulham-vs-arsenal-prediction-team-news-lineups_611947.html"
+      },
+      {
+        "label": "Sports Mole News -- Alvaro Arbeloa facing 'sack threat' ahead of Arsenal clash as Fulham identify three potential replacements",
+        "url": "https://www.sportsmole.co.uk/football/fulham/news/arbeloa-facing-sack-threat-as-fulham-identify-three-potential-replacements_611948.html"
+      },
+      {
+        "label": "ESPN -- Alvaro Arbeloa appointed Fulham boss after Real Madrid exit",
+        "url": "https://www.espn.com/soccer/story/_/id/49151991/alvaro-arbeloa-appointed-fulham-boss-real-madrid-exit"
+      },
+      {
+        "label": "ESPN News -- Arsenal must 'look in the mirror' after Crystal Palace draw - Mikel Arteta",
+        "url": "https://www.espn.com/soccer/story/_/id/50895294/arsenal-frustrated-crystal-palace-draw-arteta"
+      },
+      {
+        "label": "Arsenal -- Every word of Mikel's pre-Crystal Palace press conference",
+        "url": "https://www.arsenal.com/news/every-word-of-mikels-pre-crystal-palace-press-conference-aOCb90I2MhHw"
+      },
+      {
+        "label": "Manchester City -- Everton v City: Kick-off time and TV information",
+        "url": "https://www.mancity.com/news/mens/everton-v-man-city-premier-league-match-preview-29-december-63933899"
+      },
+      {
+        "label": "The False 9 -- Fulham vs Arsenal Lineups and Team News: Saka Set to Miss Out, Robinson Back",
+        "url": "https://thefalse9.com/2026/12/fulham-vs-arsenal-lineups-team-news-saka-robinson-30-december.html"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ]
+  },
+  {
     "id": 60,
     "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
     "type": "Match Preview",
