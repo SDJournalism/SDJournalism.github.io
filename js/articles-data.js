@@ -66,6 +66,196 @@
 
 const articles = [
   {
+    "id": 98,
+    "title": "Tottenham 1-1 Brighton: Marmoush Answers De Zerbi, but Spurs Are Left Counting Their Missed Chances",
+    "type": "Match Report",
+    "competition": "Premier League",
+    "date": "2026-12-30",
+    "scoreline": "Tottenham Hotspur 1-1 Brighton & Hove Albion",
+    "image": "images/spursbrightonreport.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Tottenham_Hotspur_Stadium_March_2025.jpg",
+    "imageCredit": "Photo: Ecco4k / Wikimedia Commons (CC BY 4.0)",
+    "excerpt": "Dropped on Boxing Day, Omar Marmoush scored inside four minutes on his return. Then came a disputed free-kick, two shots against the woodwork and a point that felt like a loss for Spurs.",
+    "content": [
+      "Omar Marmoush needed a big night and he nearly had a perfect one. The forward put Tottenham ahead inside four minutes against Brighton on Tuesday, but Charalampos Kostoulas equalised before the break and Spurs could not find a winner in a 1-1 draw (Sky Sports, 2026).",
+      "The point leaves Spurs 11th at the end of 2026, while Brighton stay third (Sky Sports, 2026).",
+      "Marmoush gets the message",
+      "The build-up was all about one player. Marmoush was left out of the squad for the 1-0 win over Bournemouth on Boxing Day (Tottenham Hotspur, 2026), and Roberto De Zerbi then said that what the forward was doing was not enough for the level of Tottenham (Sky Sports News, 2026).",
+      "De Zerbi put him straight back in for his first start since 6 December (ESPN, 2026), and it took less than four minutes to pay off. Mathys Tel flicked the ball on and Marmoush sped onto it to steer the ball past Bart Verbruggen (Tottenham Hotspur, 2026).",
+      "It was the earliest goal Spurs have scored in a Premier League match since January 2025 (The Analyst, 2026). It was also only his second goal since he arrived from Manchester City in August (ESPN, 2026).",
+      "A free-kick Spurs did not see coming",
+      "Brighton's equaliser arrived in the 33rd minute, and it annoyed the home side. Conor Gallagher was penalised for handball, Brighton took the free-kick quickly and Kostoulas flicked it past Antonin Kinsky (Yahoo Sports, 2026). The delivery came from Pascal Gross (Brighton, 2026).",
+      "Kinsky and Archie Gray protested to referee Jarred Gillett about how faint the whistle had been (Yahoo Sports, 2026). Sky Sports report that it was later confirmed Gillett blew as Gross ran up to take it (Sky Sports, 2026).",
+      "Andy Robertson was unhappy with the timing, but he also accepted that Spurs had to react faster (Robertson Reaction, 2026).",
+      "Brighton will not mind the argument. They have now scored 12 set-piece goals this season without counting penalties, more than any other Premier League side (The Analyst, 2026). For Kostoulas, who is still only 19, it was a 10th goal of the season (Brighton, 2026).",
+      "One-way traffic after the break",
+      "The second half belonged to Spurs. They went from 0.2 expected goals before half-time to 1.96 after it, while Brighton managed just 0.12 in the second period (The Analyst, 2026). Expected goals, or xG, measures how good the chances in a game were.",
+      "The best of those chances fell to Marmoush. Just before the hour he hit the crossbar from close range when he should have made it 2-1 (The Analyst, 2026). Pedro Porro then struck a post late on (Sky Sports, 2026).",
+      "De Zerbi had no doubt about what the result should have been. \"We deserved to win,\" he said (Spursplay, 2026).",
+      ">> \"We deserved to win.\"",
+      "He was much happier with his striker. De Zerbi said he had asked Marmoush for a performance of pride, and called him a top player for Spurs when he plays like that (Tottenham Press Conference, 2026).",
+      "Brighton hang on",
+      "Fabian Hurzeler praised his team's character and togetherness, and felt a draw was a fair reflection of the game. He did admit they could not keep up their first-half intensity (Brighton, 2026).",
+      "\"It was an important point,\" Kostoulas said (Kostoulas Interview, 2026). It means Brighton are now unbeaten in six league games (The Analyst, 2026).",
+      "What happens next",
+      "Spurs go to Manchester City on Sunday 3 January, with a 4.30pm kick-off (Manchester City, 2026). Marmoush will have to watch that one, because he is on loan from City and cannot play against them (Rotowire, 2026).",
+      "I think that is the cruel part for De Zerbi. He has finally got a reaction from Marmoush, and now he has to go to the Etihad without him. If Spurs create that many chances again they should be fine, but someone else will have to finish them."
+    ],
+    "sources": [
+      {
+        "label": "Sky Sports -- Tottenham 1-1 Brighton: Omar Marmoush scores but misses big chance as Spurs' wastefulness costs them win",
+        "url": "https://www.skysports.com/football/news/13626739/tottenham-1-1-brighton-omar-marmoush-scores-but-misses-big-chance-as-spurs-wastefulness-costs-them-win"
+      },
+      {
+        "label": "Sky Sports News -- Spurs boss Roberto De Zerbi says Omar Marmoush has not delivered at required level",
+        "url": "https://www.skysports.com/football/news/13627527/spurs-boss-roberto-de-zerbi-says-omar-marmoush-has-not-delivered-at-required-level-with-attacking-issues-in-focus"
+      },
+      {
+        "label": "The Analyst -- Tottenham 1-1 Brighton Stats: Kostoulas Keeps Seagulls' Unbeaten Run Intact",
+        "url": "https://theanalyst.com/articles/tottenham-1-1-brighton-stats-kostoulas-marmoush"
+      },
+      {
+        "label": "ESPN -- Marmoush scores, earns De Zerbi praise after Spurs boss' public criticism",
+        "url": "https://www.espn.com/soccer/story/_/id/50913810/tottenham-omar-marmoush-roberto-de-zerbi"
+      },
+      {
+        "label": "Tottenham Hotspur -- Spoils shared with Seagulls: match report",
+        "url": "https://www.tottenhamhotspur.com/news/1272376/spurs-vs-brighton-match-report"
+      },
+      {
+        "label": "Tottenham Press Conference -- Spurs 1-1 Brighton: Every word of Roberto's post-match press conference",
+        "url": "https://www.tottenhamhotspur.com/news/1272390/spurs-1-1-brighton-every-word-of-robertos-post-match-press-conference"
+      },
+      {
+        "label": "Spursplay -- \"We deserved to win\": Roberto on draw with Brighton",
+        "url": "https://www.tottenhamhotspur.com/spursplay/video/1074794/we-deserved-to-win-roberto-on-draw-with-brighton"
+      },
+      {
+        "label": "Brighton -- Hurzeler: We showed character to earn a point",
+        "url": "https://www.brightonandhovealbion.com/media-article/hurzeler-we-showed-character-to-earn-a-point"
+      },
+      {
+        "label": "Kostoulas Interview -- Brighton & Hove Albion: It was an important point",
+        "url": "https://www.brightonandhovealbion.com/media-article/player-interview-post-spurs-december-2026"
+      },
+      {
+        "label": "Yahoo Sports -- Tottenham Hotspur 1-1 Brighton & Hove Albion: a tale of two halves ends in stalemate",
+        "url": "https://sports.yahoo.com/soccer/articles/tottenham-hotspur-1-1-brighton-215348510.html"
+      },
+      {
+        "label": "Robertson Reaction -- Yahoo Sports: Fair cop! Robertson backs Marmoush after horror miss as Spurs rue slow reaction to Brighton free-kick",
+        "url": "https://sports.yahoo.com/soccer/articles/fair-cop-robertson-backs-marmoush-070012512.html"
+      },
+      {
+        "label": "Manchester City -- City's Christmas and New Year fixtures",
+        "url": "https://www.mancity.com/news/mens/city-new-year-and-christmas-fixtures-63924639"
+      },
+      {
+        "label": "Rotowire -- Omar Marmoush: Scores Tuesday, ineligible for next game",
+        "url": "https://www.rotowire.com/soccer/headlines/omar-marmoush-news-scores-tuesday-ineligible-for-next-game-555653"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Tottenham Hotspur",
+      "Brighton & Hove Albion"
+    ]
+  },
+  {
+    "id": 97,
+    "title": "Everton 0-0 Man City: Rulli Rescues a Point After Maresca Drops Donnarumma",
+    "type": "Match Report",
+    "competition": "Premier League",
+    "date": "2026-12-30",
+    "scoreline": "Everton 0-0 Manchester City",
+    "image": "images/evertoncityreport.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Erling_Haaland_2023.jpg",
+    "imageCredit": "Photo: Jacek Stanislawek / Wikimedia Commons (CC BY-SA 4.0), cropped",
+    "excerpt": "Enzo Maresca finally left out Gianluigi Donnarumma, and his replacement was City's best player. The bigger worry was at the other end, where City managed one shot on target all night.",
+    "content": [
+      "Manchester City's goalkeeper was the talking point before this game and after it, but for once it was for a good reason. Geronimo Rulli made his Premier League debut in place of the dropped Gianluigi Donnarumma, and his saves earned City a 0-0 draw at Everton on Tuesday night (Sky Sports, 2026).",
+      "City are now three points behind leaders Arsenal, having played a game more (Manchester City, 2026). Arsenal visit Fulham on Wednesday, and a win there would send them six points clear (The Analyst, 2026).",
+      "Why Donnarumma was left out",
+      "Maresca had hinted this was coming. On Boxing Day, Donnarumma threw the ball to Newcastle's Jacob Murphy, who scored, although City still won 2-1 (ESPN, 2026). The Italian has made four errors leading to goals in the league this season, more than any other player (ESPN News, 2026).",
+      "So in came Rulli, a summer signing from Marseille (Sky Sports, 2026). In the 28th minute he made the save of the night, or rather two of them (The Analyst, 2026). He blocked Tyrique George's shot, then reacted quickly to stop Charly Alcaraz scoring the rebound (Yahoo Sports, 2026).",
+      "He needed some luck too. Kiernan Dewsbury-Hall hit the frame of the goal shortly before half-time (Sky Sports, 2026).",
+      "\"The performance was very good,\" Maresca said of his goalkeeper (Maresca Press Conference, 2026).",
+      "City had no spark",
+      "The bigger problem was City's attack. They had one shot on target, their fewest in a Premier League game since January, and created just 0.08 expected goals in the first half (The Analyst, 2026). Expected goals, or xG, measures how good the chances in a game were.",
+      "Erling Haaland had only one touch inside the Everton box before the break (Sky Sports, 2026). He went closest in the second half, when James Tarkowski headed his volley off the line. Late on, Vitalii Mykolenko also cleared an Antoine Semenyo effort off the line (Manchester City, 2026).",
+      "Over the 90 minutes Everton had 0.81 xG from 11 shots, compared with City's 0.52 from nine (The Analyst, 2026). Neither number is huge, but it backs up what the game looked like. Everton were the better side.",
+      "\"We didn't win but we didn't lose\"",
+      "Maresca did not pretend it was a great performance. He said it was not City's best game of the season with the ball and that they struggled to create chances, but he felt it was a point gained (Maresca Reaction, 2026).",
+      "\"I think, overall, we didn't win but we didn't lose,\" he said (Maresca Reaction, 2026).",
+      ">> \"I think, overall, we didn't win but we didn't lose.\"",
+      "He has a case. City are unbeaten in eight league games in a row (Manchester City, 2026).",
+      "A much better night for Everton",
+      "Everton badly needed this. They had lost three league games in a row and have not won one since 6 November (The Analyst, 2026). The last of those defeats was 2-0 at home to Sunderland on Boxing Day (Everton, 2026).",
+      "David Moyes made five changes, and they worked. Alcaraz went close twice on his first league start of the season (Moyes Reaction, 2026). James Garner, another of the five, was voted player of the match (Garner And Tarkowski, 2026).",
+      "\"Very unfortunate not to take three points tonight,\" Moyes said (Sky Sports, 2026). The fans seemed to agree, because Everton got a rousing reception at full-time (Moyes Reaction, 2026).",
+      "So who starts in goal on Sunday?",
+      "City host Tottenham on Sunday 3 January at 4.30pm (City Fixtures, 2026). Asked which goalkeeper would play, Maresca said: \"It's too early\" (ESPN, 2026).",
+      "I think Rulli has to keep his place. He did nothing wrong, and dropping him now would be hard to explain. But if City play like this again it won't matter much who is in goal, because you can't catch Arsenal with one shot on target."
+    ],
+    "sources": [
+      {
+        "label": "Sky Sports -- Everton 0-0 Man City: Geronimo Rulli justifies replacing Gianluigi Donnarumma as saves earn a point",
+        "url": "https://www.skysports.com/football/news/13626741/everton-0-0-man-city-geronimo-rulli-justifies-replacing-gianluigi-donnarumma-as-saves-earn-a-point"
+      },
+      {
+        "label": "The Analyst -- Everton 0-0 Man City Stats: Hill Dickinson Stalemate Offers Arsenal Chance to Move Six Points Clear",
+        "url": "https://theanalyst.com/articles/everton-0-0-man-city-stats-stalemate-offers-arsenal-chance-six-points-top"
+      },
+      {
+        "label": "ESPN -- Donnarumma benched as replacement Rulli shines in Man City draw at Everton",
+        "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton"
+      },
+      {
+        "label": "ESPN News -- Another Christmas gift: Donnarumma leads Premier League for errors leading to goal",
+        "url": "https://africa.espn.com/football/story/_/id/50886794/gianluigi-donnarumma-man-city"
+      },
+      {
+        "label": "Manchester City -- City end the year with stalemate at Everton",
+        "url": "https://www.mancity.com/news/mens/everton-v-city-29-december-2026-63934169"
+      },
+      {
+        "label": "Maresca Press Conference -- Manchester City: Maresca pleased with 'very good' Rulli performance",
+        "url": "https://www.mancity.com/citytv/mens/maresca-press-conference-everton-v-city-pl-29-dec-63934182"
+      },
+      {
+        "label": "Maresca Reaction -- Yahoo Sports: Maresca feels Man City gained a point with draw at Everton",
+        "url": "https://sports.yahoo.com/soccer/articles/maresca-feels-man-city-gained-233335722.html"
+      },
+      {
+        "label": "City Fixtures -- Manchester City: Christmas and New Year fixtures",
+        "url": "https://www.mancity.com/news/mens/city-new-year-and-christmas-fixtures-63924639"
+      },
+      {
+        "label": "Yahoo Sports -- Rulli shines as Man City draws 0-0 at Everton after Donnarumma benched",
+        "url": "https://ca.sports.yahoo.com/news/high-flying-leeds-fourth-premier-215044059.html"
+      },
+      {
+        "label": "Everton -- Spirited Blues Seal Point From Impressive City Display",
+        "url": "https://www.evertonfc.com/news/2026/december/29/city-report"
+      },
+      {
+        "label": "Moyes Reaction -- Everton: Moyes On City Positives & Everton Players Who Impressed",
+        "url": "https://www.evertonfc.com/news/2026/december/29/moyes-on-city-positives---players-who-impressed"
+      },
+      {
+        "label": "Garner And Tarkowski -- Everton: Tarkowski & Garner On Pre-Match Talk & Optimism After City Display",
+        "url": "https://www.evertonfc.com/news/2026/december/29/tarkowski---garner-on-pre-match-talk---optimism-after-city-display"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Everton",
+      "Manchester City"
+    ]
+  },
+  {
     "id": 60,
     "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
     "type": "Match Preview",
