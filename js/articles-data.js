@@ -66,6 +66,204 @@
 
 const articles = [
   {
+    "id": 100,
+    "title": "Aston Villa 2-5 Liverpool: Mings Sees Red and Iraola's Side Make Premier League History",
+    "type": "Match Report",
+    "competition": "Premier League",
+    "date": "2026-12-31",
+    "scoreline": "Aston Villa 2-5 Liverpool",
+    "image": "images/villaliverpoolreport.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Andoni_Iraola_Liverpool_FC_20261103_(3).JPG",
+    "imageCredit": "Photo: Zafer / Wikimedia Commons (CC BY-SA 4.0)",
+    "excerpt": "Liverpool were 2-0 down and being outplayed at Villa Park. Then Tyrone Mings was sent off, five goals followed and a forgotten man scored with his first touch.",
+    "content": [
+      "No team in Premier League history had ever gone two goals down away from home and won by three. Liverpool have now done it, coming from 2-0 behind to beat 10-man Aston Villa 5-2 at Villa Park on Wednesday night (The Analyst, 2026).",
+      "The win puts Liverpool back in the top four and drops Villa to eighth (ESPN, 2026). It also ends Villa's 13-game unbeaten league run (Sky Sports, 2026).",
+      "It all turned on one tackle five minutes before half-time.",
+      "Villa were flying",
+      "For 40 minutes this looked like Villa's night. In the 21st minute John McGinn swung in a corner from the right, Taylor Harwood-Bellis flicked it on and Pau Torres finished (Sky Sports, 2026).",
+      "Five minutes later it was 2-0. Alexis Mac Allister fouled Johan Manzambi in the box and McGinn scored the penalty (The Analyst, 2026).",
+      "Andoni Iraola did not hide from how poor that spell was. He said Villa were much better than his team after they scored, right up until the red card (NBC Sports, 2026).",
+      "The tackle that changed everything",
+      "Then Mings lunged in on Mac Allister. Referee Andy Madley showed a yellow card at first, but he was sent to the screen by VAR and changed it to a red (Sky Sports, 2026). The Premier League said the decision was for serious foul play (Yahoo Sports, 2026).",
+      "Unai Emery did not agree. He argued that Mings was trying to get the ball, and that \"a yellow card is enough\" (Sky Sports, 2026). He also described how his team competed before the red card as \"really fantastic\" (Aston Villa, 2026).",
+      "Liverpool hit back before the break. In the eighth minute of stoppage time, Trey Nyoni danced through to the edge of the six-yard box and shot low past Zion Suzuki (Liverpool FC, 2026). Iraola said that goal settled things down (NBC Sports, 2026).",
+      "Chiesa's moment",
+      "Villa still had a chance to make it 3-1. Ibrahim Mbaye raced through on goal around the hour, but Alisson kept him out (ESPN, 2026).",
+      "Mac Allister made Villa pay in the 62nd minute, finishing from a Dominik Szoboszlai cross. The goal survived a VAR check for offside (ESPN, 2026). He had given away a penalty, been on the end of the red card tackle and scored the equaliser, all in just over an hour.",
+      "Then came the best story of the night. Federico Chiesa had made just two substitute appearances this season before Wednesday (ESPN Feature, 2026). He came off the bench and scored with his first touch to put Liverpool 3-2 up (ESPN News, 2026).",
+      "\"I am delighted honestly,\" Iraola said about Chiesa. He also praised his substitutes for giving the team energy when so many players were missing (ESPN News, 2026).",
+      "Lewis Koumas tapped in Florian Wirtz's low cross for the fourth. Wirtz then lifted a clever finish over the line from Szoboszlai's pass for the fifth (Liverpool FC, 2026).",
+      "Three games in one",
+      "\"From the red card until the end, we have been clearly better,\" Iraola said. He felt it was like having three different games in one night (NBC Sports, 2026).",
+      ">> \"From the red card until the end, we have been clearly better.\"",
+      "It ends a personal wait for him too. Before Wednesday, Iraola had faced Emery eight times as a manager without winning (ESPN Preview, 2026).",
+      "It is also rare to see Villa throw a lead away. They had been unbeaten in 58 games in all competitions when leading by two or more goals (The Analyst, 2026).",
+      "What happens next",
+      "Liverpool host Coventry at Anfield on Saturday (Liverpool FC Fixtures, 2026), and Villa go to Bournemouth on the same day (Aston Villa Report, 2026).",
+      "I think Liverpool should enjoy this one without getting carried away. They were second best with 11 against 11, and they won't always get a red card to help them. But Nyoni and Chiesa have given Iraola something to think about, and that might matter more than the record."
+    ],
+    "sources": [
+      {
+        "label": "The Analyst -- Aston Villa 2-5 Liverpool Stats: Tyrone Mings VAR Red Sparks Huge Reds Comeback",
+        "url": "https://theanalyst.com/articles/aston-villa-vs-liverpool-stats-premier-league-12-2026"
+      },
+      {
+        "label": "Sky Sports -- Aston Villa 2-5 Liverpool: Tyrone Mings' red card turns the game as Reds come from two down to score five in big win",
+        "url": "https://www.skysports.com/football/news/13626759/aston-villa-2-5-liverpool-tyrone-mings-red-card-turns-the-game-as-reds-come-from-two-down-to-score-five-in-big-win"
+      },
+      {
+        "label": "NBC Sports -- Andoni Iraola reaction: What did Liverpool boss say in interview, post-match press conference?",
+        "url": "https://www.nbcsports.com/soccer/news/andoni-iraola-reaction-what-did-liverpool-boss-say-after-comeback-win-vs-aston-villa"
+      },
+      {
+        "label": "Yahoo Sports -- Premier League share VAR explanation for Tyrone Mings red card against Liverpool",
+        "url": "https://sports.yahoo.com/soccer/articles/premier-league-share-var-explanation-213400325.html"
+      },
+      {
+        "label": "ESPN -- Aston Villa 2-5 Liverpool: Game Analysis",
+        "url": "https://www.espn.com/soccer/report/_/gameId/401879194"
+      },
+      {
+        "label": "ESPN News -- Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
+        "url": "https://www.espn.com/soccer/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola"
+      },
+      {
+        "label": "ESPN Feature -- Liverpool's forgotten man Federico Chiesa delivers when it matters most",
+        "url": "https://www.espn.com/soccer/story/_/id/50924347/federico-chiesa-liverpool-premier-league"
+      },
+      {
+        "label": "ESPN Preview -- Liverpool team news, injury updates vs. Aston Villa",
+        "url": "https://www.espn.com/soccer/story/_/id/50899447/liverpool-vs-aston-villa-team-news-injury-updates"
+      },
+      {
+        "label": "Aston Villa -- Emery on Liverpool loss",
+        "url": "https://www.avfc.co.uk/news/2026/december/30/postmatch-unai-emery-post-liverpool-"
+      },
+      {
+        "label": "Aston Villa Report -- Aston Villa 2-5 Liverpool",
+        "url": "https://www.avfc.co.uk/news/2026/december/30/report-aston-villa-liverpool-premier-league"
+      },
+      {
+        "label": "Liverpool FC -- Match report: Liverpool score five in comeback victory over 10-man Aston Villa",
+        "url": "https://www.liverpoolfc.com/news/aston-villa-2-5-liverpool-premier-league-match-report"
+      },
+      {
+        "label": "Liverpool FC Fixtures -- Liverpool v Coventry City, Premier League, Anfield",
+        "url": "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-coventry-city-english-premier-league-20270102"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Aston Villa",
+      "Liverpool"
+    ]
+  },
+  {
+    "id": 99,
+    "title": "Fulham 1-2 Arsenal: Raya's Huge Throw Sends the Champions Six Points Clear and Leaves Arbeloa on the Brink",
+    "type": "Match Report",
+    "competition": "Premier League",
+    "date": "2026-12-31",
+    "scoreline": "Fulham 1-2 Arsenal",
+    "image": "images/fulhamarsenalreport.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:1_kai_havertz_2026.jpg",
+    "imageCredit": "Photo: Chensiyuan / Wikimedia Commons (CC BY-SA 4.0)",
+    "excerpt": "Arsenal fell behind again and still found a way. David Raya's throw set up the winner at Craven Cottage, while Alvaro Arbeloa insists he will still be in charge on Saturday.",
+    "content": [
+      "Arsenal will start 2027 six points clear at the top of the Premier League. They came from behind to beat Fulham 2-1 at Craven Cottage on Wednesday, with Christos Tzolis scoring the winner shortly before half-time (Yahoo Sports, 2026).",
+      "For Fulham it was a fourth defeat in a row (Goal, 2026) and a tenth league game without a win (Sky Sports, 2026). Their manager, Alvaro Arbeloa, is running out of time.",
+      "A gift for Fulham",
+      "The home side got the start they needed, and Arsenal helped them. In the 12th minute Gabriel made a mess of a clearance and the ball fell straight to Calvin Bassey, who scored from close range (ESPN, 2026).",
+      "It means Arsenal have now gone eight league games in a row without a clean sheet (The Analyst, 2026). For a team that wants to retain the title, that is a real worry.",
+      "The lead lasted eight minutes. Noni Madueke fired a low cross through the six-yard box and Piero Hincapie slid in at the far post to equalise (Arsenal, 2026).",
+      "Fulham almost went back in front when Timothy Castagne headed against the crossbar (ESPN, 2026).",
+      "The throw of the season?",
+      "The winner was all about the goalkeeper. In the 41st minute David Raya launched a throw from inside his own box to release Kai Havertz, who got past Antonee Robinson and set up Tzolis (Sky Sports, 2026). Tzolis had a tap-in (ESPN, 2026).",
+      "Mikel Arteta had one word for Raya's throw: \"Unbelievable\" (Sky Sports, 2026).",
+      "Arsenal could have made it more comfortable after the break. Bernd Leno, who used to play for them, tipped a Madueke shot onto the bar and also saved from Martin Odegaard (Arsenal, 2026).",
+      "Fulham kept fighting, but they did not manage a shot on target in the second half (The Hard Tackle, 2026).",
+      "Arteta's relief",
+      "\"We needed a win like this, it's been a while since we've won away from home,\" Arteta said (France 24, 2026).",
+      ">> \"We needed a win like this, it's been a while since we've won away from home.\"",
+      "He also felt it was a shame that his team did not finish the game off in the second half (Arteta Press Conference, 2026).",
+      "Going behind does not seem to scare this team. Arsenal have won 12 points from losing positions in the league this season, more than anyone else. It was also their 39th win of 2026 in all competitions, their most in a calendar year since 2002 (The Analyst, 2026).",
+      "\"I will be here until the last day\"",
+      "Arbeloa was asked by Sky Sports if he expects to still be at the club on Saturday. \"Yes, of course. I will be here until the last day,\" he said (Sky Sports, 2026). He also said that he and the board are already talking about plans for the January transfer window (Yahoo Sports News, 2026).",
+      "He was disappointed to end the year without any points, but pleased with how much his team had improved (Fulham, 2026). They had lost 4-0 at home to Brighton on Boxing Day (Goal News, 2026).",
+      "His players are still behind him, according to Bassey. \"We believe in him,\" the defender said (Goal, 2026).",
+      "The table is less kind. Fulham are joint-bottom with 13 points (ESPN, 2026) and three points from safety (Sky Sports, 2026).",
+      "What happens next",
+      "Both teams play again on Saturday 2 January. Arsenal host Ipswich (Arsenal Fixtures, 2026), while Fulham go to Nottingham Forest (Sky Sports Fixtures, 2026).",
+      "I think Fulham showed enough here to suggest the players haven't given up on Arbeloa. But good performances don't keep you up without points, and Forest away now looks like a game he can't afford to lose. As for Arsenal, they aren't at their best and they are still six clear. That should worry Manchester City more than anything."
+    ],
+    "sources": [
+      {
+        "label": "Yahoo Sports -- Fulham 1-2 Arsenal: Gunners move six points clear as Christos Tzolis goal secures London derby win",
+        "url": "https://sports.yahoo.com/articles/fulham-1-2-arsenal-gunners-212313222.html"
+      },
+      {
+        "label": "Yahoo Sports News -- Arbeloa expects to keep Fulham job despite Arsenal defeat",
+        "url": "https://sports.yahoo.com/soccer/articles/arbeloa-expects-keep-fulham-job-221600946.html"
+      },
+      {
+        "label": "Sky Sports -- Fulham 1-2 Arsenal: Gunners go six points clear at top of Premier League as pressure mounts on Alvaro Arbeloa",
+        "url": "https://www.skysports.com/football/news/13626749/fulham-1-2-arsenal-gunners-go-six-points-clear-at-top-of-premier-league-as-pressure-mounts-on-alvaro-arbeloa"
+      },
+      {
+        "label": "Sky Sports Fixtures -- Nottingham Forest: Premier League 2026/27 fixtures and schedule",
+        "url": "https://www.skysports.com/football/news/13555677/nottingham-forest-premier-league-2026-27-fixtures-and-schedule"
+      },
+      {
+        "label": "ESPN -- Fulham 1-2 Arsenal: Game Analysis",
+        "url": "https://www.espn.com/soccer/report/_/gameId/401879191"
+      },
+      {
+        "label": "The Analyst -- Fulham 1-2 Arsenal Stats: Champions Come From Behind to End 2026 With Another Win",
+        "url": "https://theanalyst.com/articles/fulham-vs-arsenal-stats-premier-league-12-2026"
+      },
+      {
+        "label": "Arsenal -- Match report: Fulham 1-2 Arsenal",
+        "url": "https://www.arsenal.com/news/match-report-fulham-1-2-arsenal-aKyZq7B1hDuI"
+      },
+      {
+        "label": "Arteta Press Conference -- Arsenal: Every word from Arteta's post-Fulham presser",
+        "url": "https://www.arsenal.com/news/every-word-from-artetas-post-fulham-presser-aCfXs1y15rkc"
+      },
+      {
+        "label": "Arsenal Fixtures -- Fixture and Event Timings for Local Residents",
+        "url": "https://help.arsenal.com/support/solutions/articles/101000594163-fixture-and-event-timings-for-local-residents"
+      },
+      {
+        "label": "The Hard Tackle -- Fulham 1-2 Arsenal: Report and Player Ratings",
+        "url": "https://thehardtackle.com/round-up/2026/12/31/fulham-1-2-arsenal-report-and-player-ratings-as-quickfire-direct-goals-lead-to-a-deserved-comback/"
+      },
+      {
+        "label": "France 24 -- 'We needed this': Arteta relieved as Arsenal beat Fulham",
+        "url": "https://www.france24.com/en/live-news/20261230-we-needed-this-arteta-relieved-as-arsenal-beat-fulham"
+      },
+      {
+        "label": "Goal -- 'We believe in him!' Goalscorer Calvin Bassey rallies behind Alvaro Arbeloa as Fulham end 2026 in the relegation zone",
+        "url": "https://www.goal.com/en-us/news/calvin-bassey-rallies-behind-alvaro-arbeloa-fulham-relegation-zone/blt00c1974d4b3e1142"
+      },
+      {
+        "label": "Goal News -- Arbeloa faces the sack: Angry fans, questionable signings and an overlooked former Bayern talent",
+        "url": "https://www.goal.com/en/news/angry-fans-questionable-real-madrid-signings-and-an-overlooked-former-bayern-talent-alvaro-arbeloa-already-faces-the-sack/blt710005b811b4ef98"
+      },
+      {
+        "label": "Fulham -- Post-Arsenal Press Conference",
+        "url": "https://www.fulhamfc.com/news/2026/december/30/post-arsenal-press-conference"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ]
+  },
+  {
     "id": 60,
     "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
     "type": "Match Preview",
