@@ -66,6 +66,199 @@
 
 const articles = [
   {
+    "id": 102,
+    "title": "Arsenal vs Ipswich Preview: Leaders Can Go Nine Clear Against a Side With One Goal in Six Games",
+    "type": "Match Preview",
+    "competition": "Premier League",
+    "date": "2027-01-01",
+    "scoreline": "",
+    "kickoff": "2027-01-02T15:00:00+00:00",
+    "image": "images/arsenalipswichpreview.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:West_Ham_United_v_Arsenal_F.C.,_16_April_2023_(l).jpg",
+    "imageCredit": "Photo: Thomas Dahlstrøm Nielsen / Wikimedia Commons (CC BY-SA 4.0), cropped",
+    "excerpt": "First hosts last at the Emirates on Saturday. Arsenal have lost one league game all season, Ipswich have not won in 12, and caretaker Sone Aluko does not know if this is his final game in charge.",
+    "content": [
+      "First against last. Arsenal host Ipswich Town at the Emirates Stadium on Saturday at 3pm (ESPN, 2027), and on paper it looks like the most one-sided game of the weekend.",
+      "Arsenal have 41 points from 18 league games and have lost just one of them. Ipswich are 20th with 13 points and three wins (Sky Sports, 2026). Opta's supercomputer makes Arsenal the biggest favourites of any team in this round of matches (The Analyst, 2026).",
+      "A chance to go nine clear",
+      "Arsenal's lead at the top is back to six points after they came from behind to win 2-1 at Fulham on Wednesday (The Analyst, 2026). Manchester City do not play until Sunday, when they host Tottenham at 4.30pm (Manchester City, 2026). So a win here would put Arsenal nine points ahead for at least a day.",
+      "Mikel Arteta's side are on a 13-match unbeaten run in the league, and they won their last two home games, against Bournemouth and Manchester United (WhoScored, 2026).",
+      "There is one weakness. The Fulham win was their eighth league game in a row without a clean sheet (The Analyst Report, 2026). If that run is ever going to end, this looks like the day.",
+      "Ipswich cannot score",
+      "Ipswich scored only one goal in six Premier League games in December (The Analyst, 2026). They have now gone 12 league matches without a win and have not scored in any of their last four (WhoScored, 2026).",
+      "Wednesday was another bad night. Chelsea won 4-0 at Portman Road, and three of the four goals came from set pieces (TWTD, 2026).",
+      "Who is in charge?",
+      "Gary O'Neil was sacked on 20 December after a 4-0 defeat at Brighton. Talks with England assistant Anthony Barry then ended, and the club moved on to former Valencia boss Carlos Corberan (ESPN News, 2026). I could not find any confirmation of an appointment when this was written on Friday morning.",
+      "That leaves caretaker Sone Aluko. Asked if he expected to lead the team at Arsenal, he said: \"Probably, at this point\" (Morning Star, 2026). He has also said he is getting on with the job. \"Until told otherwise I'm preparing the team as best I can,\" he said (Yahoo Sports, 2026).",
+      ">> \"Until told otherwise I'm preparing the team as best I can.\"",
+      "His record so far is a goalless draw with Brentford and the defeat to Chelsea (Morning Star, 2026).",
+      "Is Saka ready?",
+      "The big Arsenal question is Bukayo Saka. He has not played since going off injured in the 2-2 draw at Bayern Munich on 21 October. He is back in training and has a chance of making the squad, but Arteta has the final say (Yahoo Sports News, 2026).",
+      "Arteta has been careful about it. \"We're not going to rush him back,\" he said before Christmas (Yahoo Sports News, 2026). Goalkeeper Kepa Arrizabalaga is also a doubt (Squawka, 2026).",
+      "Ipswich have problems too. Sasa Lukic went off against Chelsea with a hamstring injury, and Aluko doubts he will be available (TWTD News, 2026). Exequiel Palacios and Darnell Furlong are doubts as well (WhoScored, 2026).",
+      "They have met already",
+      "These teams played each other in the Carabao Cup third round in September. Arsenal won 4-2 at Portman Road, with teenager Max Dowman scoring twice (Arsenal, 2026).",
+      "My prediction",
+      "I think Arsenal win this 3-0. Ipswich aren't scoring, they don't have a permanent manager and they are going to the home of the champions. Their best hope is to keep it goalless for half an hour and make the crowd nervous. But if Arsenal score early, it could be a long afternoon for Aluko's side."
+    ],
+    "sources": [
+      {
+        "label": "ESPN -- Arsenal vs. Ipswich (Jan 2, 2027)",
+        "url": "https://www.espn.com/soccer/match/_/gameId/401879185/ipswich-town-arsenal"
+      },
+      {
+        "label": "ESPN News -- Ipswich in advance talks with Carlos Corberan over head coach role",
+        "url": "https://www.espn.com/soccer/story/_/id/50902995/carlos-corberan-ipswich-town"
+      },
+      {
+        "label": "Sky Sports -- Arsenal: news, fixtures, results and table",
+        "url": "https://www.skysports.com/arsenal"
+      },
+      {
+        "label": "The Analyst -- Premier League Match Predictions: The Opta Supercomputer's Picks for This Week",
+        "url": "https://theanalyst.com/articles/premier-league-match-predictions"
+      },
+      {
+        "label": "The Analyst Report -- Fulham 1-2 Arsenal Stats: Champions Come From Behind to End 2026 With Another Win",
+        "url": "https://theanalyst.com/articles/fulham-vs-arsenal-stats-premier-league-12-2026"
+      },
+      {
+        "label": "Manchester City -- City v Tottenham Hotspur: Kick-off time and TV information",
+        "url": "https://www.mancity.com/news/mens/city-v-spurs-match-preview-pl-3-jan-2027-63934167"
+      },
+      {
+        "label": "WhoScored -- Arsenal-Ipswich: Premier League 2026/2027 Statistical Preview",
+        "url": "https://www.whoscored.com/matches/1983693/preview/england-premier-league-2026-2027-arsenal-ipswich"
+      },
+      {
+        "label": "TWTD -- Aluko: The Margin For Error Is So Small",
+        "url": "https://www.twtd.co.uk/ipswich-town-news/53519"
+      },
+      {
+        "label": "TWTD News -- Aluko: Lukic Felt His Hamstring",
+        "url": "https://www.twtd.co.uk/ipswich-town-news/53518"
+      },
+      {
+        "label": "Morning Star -- Ipswich caretaker Aluko expects to remain in charge for Arsenal trip",
+        "url": "https://morningstaronline.co.uk/article/ipswich-caretaker-aluko-expects-remain-charge-arsenal-trip"
+      },
+      {
+        "label": "Yahoo Sports -- 'Until told otherwise I'm preparing the team as best I can'",
+        "url": "https://sports.yahoo.com/soccer/articles/until-told-otherwise-im-preparing-135525523.html"
+      },
+      {
+        "label": "Yahoo Sports News -- Bukayo Saka Injury Update Ahead of Arsenal vs Ipswich Town Clash",
+        "url": "https://sports.yahoo.com/soccer/articles/bukayo-saka-injury-ahead-arsenal-111210390.html"
+      },
+      {
+        "label": "Squawka -- Arsenal vs Ipswich Town Prediction: Stats & Lineups",
+        "url": "https://www.squawka.com/us/news/premier-league/match-preview-arsenal-vs-ipswich-town-02-01-27-premier-league/"
+      },
+      {
+        "label": "Arsenal -- Report: Ipswich Town 2-4 Arsenal",
+        "url": "https://www.arsenal.com/news/report-ipswich-town-2-4-arsenal-ajWTj8V8S3qK"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Arsenal",
+      "Ipswich Town"
+    ]
+  },
+  {
+    "id": 101,
+    "title": "Manchester United 2-0 Sunderland: Fernandes Makes Up for Penalty Miss as United Finally Win Two in a Row",
+    "type": "Match Report",
+    "competition": "Premier League",
+    "date": "2027-01-01",
+    "scoreline": "Manchester United 2-0 Sunderland",
+    "image": "images/unitedsunderlandreport.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_v_PSG_preseason_2026.jpg",
+    "imageCredit": "Photo: Jahrenvisuals / Wikimedia Commons (CC BY 4.0)",
+    "excerpt": "Marcus Rashford needed 101 seconds to score and Bruno Fernandes put a saved penalty behind him. Bottom at Christmas, Manchester United start 2027 in 15th.",
+    "content": [
+      "Manchester United were bottom of the Premier League at Christmas (The Analyst News, 2026). They start the new year in 15th, four points clear of the bottom three, after beating Sunderland 2-0 at Old Trafford on Wednesday (Sky Sports, 2026).",
+      "Marcus Rashford scored early and Bruno Fernandes added the second after having a penalty saved. It is the first time United have won back-to-back league games this season (Manchester United, 2026).",
+      "The perfect start",
+      "There were just 101 seconds on the clock when Rashford scored (The Analyst, 2026). Bryan Mbeumo set him up with a clever turn and flick (Manchester United, 2026).",
+      "It did not lead to a wild first half. The two teams managed only four shots between them before the break, the fewest in the first half of any Premier League game this season (The Analyst, 2026).",
+      "Fernandes misses, then scores",
+      "United should have been 2-0 up by half-time. Reinildo fouled Harry Maguire in the box, but Robin Roefs saved Fernandes' penalty (Sky Sports, 2026). The goalkeeper guessed the right way and held the ball low to his left (The Analyst, 2026).",
+      "Fernandes put it right in the 67th minute. Rashford found him from the left and the captain finished it off (Sky Sports, 2026).",
+      "It finished a superb year for him on a personal level. Fernandes was involved in 31 Premier League goals in 2026, with 12 goals and 19 assists, two more than any other player (The Analyst, 2026).",
+      "He was more interested in the table. United need points for their league position, he told Sky Sports. \"Very happy with the two results we've had. Now we have to carry on\" (Manchester United News, 2026).",
+      ">> \"Very happy with the two results we've had. Now we have to carry on.\"",
+      "Solid at last",
+      "The other good news for United was at the back. Sunderland ended the game without a shot on target (Sky Sports, 2026), and it was United's second league clean sheet in a row (The Analyst, 2026).",
+      "Mauricio Pochettino saved his biggest praise for Kobbie Mainoo. He called him one of the best midfielders in the Premier League, Europe and the world (ESPN News, 2026).",
+      "But the manager is not getting carried away. He said United still need signings in the January window, even after two wins (ESPN Transfers, 2026). He also gave a hopeful answer when asked if Rashford will definitely stay beyond January: \"Why not?\" (Yahoo Sports News, 2026).",
+      "Sunderland's injury problem",
+      "The defeat ended Sunderland's four-game unbeaten league run (Sunderland AFC, 2026). Regis Le Bris had 12 players out and had to use some inexperienced young ones (Yahoo Sports, 2026).",
+      "He did not want to hide behind that. \"We could find excuses, but that's not the case with this group,\" he said (Sunderland AFC News, 2026). He admitted that his team were punished straight away for an early mistake, but felt they grew into the game (Sunderland AFC News, 2026).",
+      "The two teams are now level on points (Sky Sports, 2026).",
+      "What happens next",
+      "United go to Brighton on Saturday at 12.30pm (Manchester United Fixtures, 2027).",
+      "I think Brighton will tell us more about this United team than Sunderland did. Beating a side with 12 players missing is what you should do at home. But two wins and two clean sheets is a real step forward for a team that was bottom a week ago. If Rashford and Fernandes keep linking up like this, I don't think United will be in this relegation fight by spring."
+    ],
+    "sources": [
+      {
+        "label": "Sky Sports -- Man Utd 2-0 Sunderland: Bruno Fernandes scores after penalty miss as United ease relegation fears with back-to-back wins",
+        "url": "https://www.skysports.com/football/manchester-united-vs-sunderland/report/559621"
+      },
+      {
+        "label": "Manchester United -- Report, reaction and highlights: Man Utd 2 Sunderland 0",
+        "url": "https://www.manutd.com/en/news/report-manchester-united-2-sunderland-0"
+      },
+      {
+        "label": "Manchester United News -- Fernandes and Mainoo insist Man Utd must continue momentum",
+        "url": "https://www.manutd.com/en/news/bruno-fernandes-and-kobbie-mainoo-reaction-to-sunderland-win-dec-2026"
+      },
+      {
+        "label": "Manchester United Fixtures -- Brighton & Hove Albion v Manchester United, 2 January 2027",
+        "url": "https://www.manutd.com/en/matches/mens-team/brighton-hove-albion-v-manchester-united-premier-league-20270102"
+      },
+      {
+        "label": "The Analyst -- Man Utd 2-0 Sunderland Stats: Rashford and Fernandes Fire United to Second Straight Win",
+        "url": "https://theanalyst.com/articles/man-utd-vs-sunderland-stats-premier-league-12-2026"
+      },
+      {
+        "label": "The Analyst News -- Man Utd to Spend Christmas Bottom of Top-Flight Table for First Time in 90 Years",
+        "url": "https://theanalyst.com/articles/manchester-united-bottom-premier-league-table-christmas-arsenal-defeat"
+      },
+      {
+        "label": "ESPN News -- Mainoo 'one of the best' midfielders in the world - Man United boss Pochettino",
+        "url": "https://www.espn.com/soccer/story/_/id/50929013/kobbie-mainoo-man-united-mauricio-pochettino"
+      },
+      {
+        "label": "ESPN Transfers -- Pochettino: Man United still need signings despite easing relegation fears",
+        "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland"
+      },
+      {
+        "label": "Yahoo Sports -- Man Utd 2-0 Sunderland: What Le Bris said",
+        "url": "https://sports.yahoo.com/soccer/articles/man-utd-2-0-sunderland-084618985.html"
+      },
+      {
+        "label": "Yahoo Sports News -- 'Why not?': Pochettino on Rashford's future",
+        "url": "https://sports.yahoo.com/soccer/articles/why-not-mauricio-pochettino-breaks-223848811.html"
+      },
+      {
+        "label": "Sunderland AFC -- Sunderland beaten at Old Trafford",
+        "url": "https://www.safc.com/news/2026/december/30/sunderland-beaten-at-old-trafford"
+      },
+      {
+        "label": "Sunderland AFC News -- Le Bris: We must continue to build",
+        "url": "https://www.safc.com/news/2026/december/30/le-bris--we-must-continue-to-build"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Manchester United",
+      "Sunderland"
+    ]
+  },
+  {
     "id": 60,
     "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
     "type": "Match Preview",
