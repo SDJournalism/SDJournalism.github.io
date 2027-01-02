@@ -66,6 +66,207 @@
 
 const articles = [
   {
+    "id": 104,
+    "title": "Man City vs Tottenham Preview: Maresca Has a Goalkeeper to Pick and a Bogey Team to Beat",
+    "type": "Match Preview",
+    "competition": "Premier League",
+    "date": "2027-01-02",
+    "scoreline": "",
+    "kickoff": "2027-01-03T16:30:00+00:00",
+    "image": "images/cityspurspreview.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Rangers_v_Tottenham_Hotspur_(James_Maddison).jpg",
+    "imageCredit": "Photo: Jim Easton / Wikimedia Commons (CC0), cropped",
+    "excerpt": "Spurs have won on their last two league visits to the Etihad. They are also struggling to finish their chances, and Omar Marmoush is not allowed to play. Something has to give on Sunday.",
+    "content": [
+      "Manchester City start 2027 chasing Arsenal, and their first game is against a team that keeps causing them trouble. Tottenham visit the Etihad Stadium on Sunday, with kick-off at 4.30pm (Manchester City, 2027).",
+      "City are second with 35 points from 18 games. Spurs are 12th with 24 (City Opta Analysis, 2027). City began the weekend six points behind Arsenal (The Analyst, 2027).",
+      "Spurs like it at the Etihad",
+      "On paper this is a home win. Opta's supercomputer gives City a 58.6% chance of winning and Spurs just 19.9% (The Analyst, 2027).",
+      "Recent history says something different. Spurs won this fixture 4-0 and 2-0 in the last two seasons, and City have won only four of their last 14 league games against them (The Analyst, 2027).",
+      "Rulli or Donnarumma?",
+      "The biggest question for City is who plays in goal. Enzo Maresca dropped Gianluigi Donnarumma for Tuesday's 0-0 draw at Everton, and Geronimo Rulli kept a clean sheet in his place (Yahoo Sports, 2027).",
+      "Donnarumma has made four errors leading to goals in the league this season, more than any other player (ESPN, 2026).",
+      "Maresca would not say who starts on Sunday. \"Both keepers they are ready to go, so we'll see at the end which one we pick,\" he said (Yahoo Sports, 2027).",
+      ">> \"Both keepers they are ready to go, so we'll see at the end which one we pick.\"",
+      "City also need more going forward. They managed just one shot on target at Everton (The Analyst Report, 2026). The good news is that they have scored at least twice in each of their last five home games (Sports Mole, 2027).",
+      "Phil Foden is waiting for his chance too. He has not started a league game since 21 November, but Maresca says it is \"a matter of time\" (ESPN News, 2027).",
+      "Spurs have a finishing problem",
+      "Tottenham's trouble is easy to spot. They have scored 19 league goals from 271 shots, a conversion rate of 7%, which is their lowest on record in a single season (City Opta Analysis, 2027).",
+      "James Maddison is their top scorer in the league with five. Nobody else has more than two (The Analyst, 2027).",
+      "It has been even harder away from home. Spurs have scored six goals in eight away league games (The Analyst, 2027). They lost the last two, 2-0 at Hull and 2-1 at Liverpool (WhoScored, 2027).",
+      "But they are hard to break down. Spurs have the fourth-best defence in the league (City Opta Analysis, 2027).",
+      "Who is missing?",
+      "Omar Marmoush scored against Brighton on Tuesday (Sky Sports, 2026), but he is on loan from City and cannot face them. Dominic Solanke will probably lead the line instead (City Opta Analysis, 2027).",
+      "There was better news on Sandro Tonali and Mohammed Kudus. Both missed the 1-1 draw with Brighton, Tonali with a fever and Kudus with a minor knee problem, but Roberto De Zerbi expects them to be available (AOL, 2027).",
+      "For City, Mateo Kovacic has been sidelined and is not expected to feature (Yahoo News UK, 2027).",
+      "Old friends on the touchline",
+      "The two managers go back a long way. They were in the Milan academy together as boys. Maresca said he has known De Zerbi for more than 30 years and had \"just nice words\" for him (Yahoo Sports News, 2027).",
+      "My prediction",
+      "I am going for Manchester City 2-0 Tottenham. Spurs have a great record here, but I can't see where their goals come from without Marmoush. If Maddison and Kudus both start, they have a chance. If not, I think City's home form is too strong."
+    ],
+    "sources": [
+      {
+        "label": "Manchester City -- City v Tottenham Hotspur: Kick-off time and TV information",
+        "url": "https://www.mancity.com/news/mens/city-v-spurs-match-preview-pl-3-jan-2027-63934167"
+      },
+      {
+        "label": "City Opta Analysis -- Manchester City: Analysing Spurs ahead of Sunday's Premier League clash",
+        "url": "https://www.mancity.com/news/mens/tottenham-hotspur-opta-analysis-january-2027-63934419"
+      },
+      {
+        "label": "The Analyst -- Man City vs Tottenham Prediction: Premier League Preview",
+        "url": "https://theanalyst.com/articles/man-city-vs-tottenham-prediction-premier-league-preview-01-27"
+      },
+      {
+        "label": "The Analyst Report -- Everton 0-0 Man City Stats: Hill Dickinson Stalemate Offers Arsenal Chance to Move Six Points Clear",
+        "url": "https://theanalyst.com/articles/everton-0-0-man-city-stats-stalemate-offers-arsenal-chance-six-points-top"
+      },
+      {
+        "label": "Yahoo Sports -- Enzo Maresca Issues Update on Which Man City Goalkeeper Will Start Against Tottenham",
+        "url": "https://sports.yahoo.com/soccer/articles/enzo-maresca-issues-man-city-115757502.html"
+      },
+      {
+        "label": "Yahoo Sports News -- Enzo Maresca Full of \"Nice Words\" For Roberto De Zerbi Before Tottenham Clash",
+        "url": "https://sports.yahoo.com/soccer/articles/enzo-maresca-full-nice-words-140252504.html"
+      },
+      {
+        "label": "ESPN -- Another Christmas gift: Donnarumma leads Premier League for errors leading to goal",
+        "url": "https://africa.espn.com/football/story/_/id/50886794/gianluigi-donnarumma-man-city"
+      },
+      {
+        "label": "ESPN News -- Maresca on Foden's lack of minutes at Man City: 'It's a matter of time'",
+        "url": "https://www.espn.com/soccer/story/_/id/50937519/enzo-maresca-phil-foden-minutes-manchester-city"
+      },
+      {
+        "label": "Sports Mole -- Preview: Manchester City vs Tottenham Hotspur - prediction, team news, lineups",
+        "url": "https://www.sportsmole.co.uk/football/man-city/preview/man-city-vs-spurs-prediction-team-news-lineups_612253.html"
+      },
+      {
+        "label": "WhoScored -- Manchester City-Tottenham: Premier League 2026/2027 Statistical Preview",
+        "url": "https://www.whoscored.com/matches/1983711/preview/england-premier-league-2026-2027-manchester-city-tottenham"
+      },
+      {
+        "label": "Sky Sports -- Tottenham 1-1 Brighton: Omar Marmoush scores but misses big chance as Spurs' wastefulness costs them win",
+        "url": "https://www.skysports.com/football/news/13626739/tottenham-1-1-brighton-omar-marmoush-scores-but-misses-big-chance-as-spurs-wastefulness-costs-them-win"
+      },
+      {
+        "label": "AOL -- Tottenham XI vs Man City: Confirmed team news, predicted lineup, injury latest",
+        "url": "https://www.aol.co.uk/articles/tottenham-xi-vs-man-city-132814000.html"
+      },
+      {
+        "label": "Yahoo News UK -- Man City XI vs Tottenham: Confirmed team news, predicted lineup, injury latest",
+        "url": "https://uk.news.yahoo.com/man-city-xi-vs-tottenham-123731971.html"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Manchester City",
+      "Tottenham Hotspur"
+    ]
+  },
+  {
+    "id": 103,
+    "title": "Leeds 3-1 Everton: Calvert-Lewin Haunts His Old Club as Farke's Side Go Fourth",
+    "type": "Match Report",
+    "competition": "Premier League",
+    "date": "2027-01-02",
+    "scoreline": "Leeds United 3-1 Everton",
+    "image": "images/leedsevertonreport.jpg",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Dominic_Calvert-Lewin_Leeds_v_Sunderland_30_July_2026-072.jpg",
+    "imageCredit": "Photo: Bryan Berlin / Wikimedia Commons (CC BY-SA 4.0), cropped",
+    "excerpt": "One goal, one assist and a night that meant \"more than football\" for Dominic Calvert-Lewin. Leeds are in the top four, while Everton have now gone nine league games without a win.",
+    "content": [
+      "Dominic Calvert-Lewin scored one and set up another as Leeds beat his old club Everton 3-1 at Elland Road on New Year's Day (Sky Sports, 2027). All three Leeds goals came before half-time.",
+      "The win puts Leeds fourth with 33 points. Everton stay 14th with 19 (Premier League, 2027).",
+      "Over by half-time",
+      "It took nine minutes for Leeds to go in front. Calvert-Lewin flicked the ball on and Noah Okafor finished low past Jordan Pickford (Leeds United, 2027).",
+      "Sean Longstaff got the second midway through the half, curling a left-footed shot into the bottom corner (ESPN, 2027).",
+      "The third was the one everybody will remember. Just before the break, Pickford could only push out Jayden Bogle's low shot, and Calvert-Lewin was there to score the rebound (Leeds United, 2027). It was his first goal against Everton since he left them (ESPN, 2027).",
+      "Leeds had seven shots to Everton's two in that first half (VAVEL, 2027). Everton were booed off by their own fans (Sky Sports, 2027).",
+      "Charly Alcaraz pulled one back in the 80th minute, but it was only a consolation (ESPN, 2027).",
+      "\"More than football\"",
+      "Calvert-Lewin had a reason to enjoy this one. He told Sky Sports that his family received death threats after his final home game for Everton in May 2025, when his wife posted a message online supporting him (Sky Sports News, 2027). Everton strongly condemned the abuse she received (Sky Sports News, 2027).",
+      "\"It was a difficult ending to my Everton career,\" he said (Sky Sports News, 2027).",
+      ">> \"It was a difficult ending to my Everton career.\"",
+      "On the pitch he is flying. He now has 12 goals this season, with six in his last six games (ABC News, 2027). Daniel Farke said his striker had fire in his heart but found a good balance (Farke Reaction, 2027).",
+      "A good week for Farke",
+      "The day before the game, Farke signed a new contract until the summer of 2029. His old deal would have run out in six months (Sky Sports Contract, 2026).",
+      "His team then showed why Leeds wanted to keep him. This was a fifth league win in a row at Elland Road, and they are now unbeaten in 13 home league games (ESPN, 2027).",
+      "\"Can't complain with 3-0 at half-time,\" Farke said (Farke Reaction, 2027). He did admit his players looked a bit tired in the second half, which is fair enough in their third game in six days (Farke Reaction, 2027).",
+      "Everton are in trouble",
+      "Everton have now gone nine league games without a win (Sky Sports, 2027). At full-time, angry fans pushed to the front of the away end to shout at the players, and Pickford offered his shirt to one supporter to try to calm things down (Yahoo Sports, 2027).",
+      "David Moyes did not make excuses. He said the performance levels were not good enough and that his side gave away \"three really bad goals\" (Sky Sports, 2027). He also said he understood the anger and hoped the fans knew he felt the same way (Yahoo Sports News, 2027).",
+      "What happens next",
+      "Leeds may not be fourth for long, because Liverpool are only behind them on goal difference (ESPN, 2027) and play Coventry on Saturday (WhoScored, 2027). Leeds are next in action on Wednesday 6 January, when Manchester City come to Elland Road (Leeds Fixtures, 2027). Everton host Aston Villa on Tuesday (ToffeeWeb, 2026).",
+      "I think Leeds are in this top-four race for real. Their home form is what you need, and they have a striker who looks like he will score every week. I'm more worried about Everton. They got a good point against Manchester City on Tuesday, then played like this three days later. If they don't beat Villa, the pressure on Moyes is only going to grow."
+    ],
+    "sources": [
+      {
+        "label": "Sky Sports -- Leeds 3-1 Everton: Dominic Calvert-Lewin shines and Jordan Pickford has difficult night as Daniel Farke's side move fourth",
+        "url": "https://www.skysports.com/football/news/13626788/leeds-3-1-everton-dominic-calvert-lewin-shines-and-jordan-pickford-has-difficult-night-as-daniel-farkes-move-fourth"
+      },
+      {
+        "label": "Sky Sports News -- Dominic Calvert-Lewin: Leeds striker says goal against Everton was about more than football after death threats",
+        "url": "https://www.skysports.com/football/news/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats"
+      },
+      {
+        "label": "Sky Sports Contract -- Daniel Farke: Leeds manager signs new contract until the summer of 2029",
+        "url": "https://www.skysports.com/football/news/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029"
+      },
+      {
+        "label": "Premier League -- Leeds go fourth after dominant win over Everton",
+        "url": "https://www.premierleague.com/en/news/4808730/leeds-go-fourth-after-dominant-win-over-everton"
+      },
+      {
+        "label": "Leeds United -- Full-time report as Leeds United blow Everton away in stellar first half",
+        "url": "https://www.leedsunited.com/en/news/full-time-report-as-leeds-united-blow-everton-away-in-stellar-first-half"
+      },
+      {
+        "label": "Farke Reaction -- Leeds United: Farke on Leeds United performance and Calvert-Lewin's 'fire' against former club Everton",
+        "url": "https://www.leedsunited.com/en/news/farke-on-leeds-united-performance-and-calvert-lewins-fire-against-former-club-everton"
+      },
+      {
+        "label": "Leeds Fixtures -- Leeds United: First Team fixtures",
+        "url": "https://www.leedsunited.com/en/matches/mens/fixtures"
+      },
+      {
+        "label": "ESPN -- Leeds 3-1 Everton (Jan 1, 2027) Game Analysis",
+        "url": "https://www.espn.com/soccer/report/_/gameId/401879182"
+      },
+      {
+        "label": "ABC News -- Leeds eases past struggling Everton 3-1 to climb into fourth place in Premier League",
+        "url": "https://abcnews.com/Sports/wireStory/leeds-eases-past-struggling-everton-3-1-climb-139302078"
+      },
+      {
+        "label": "VAVEL -- Leeds United 3-1 Everton, Calvert-Lewin stars in rampant first-half display",
+        "url": "https://www.vavel.com/en/football/2027/01/01/1285747-leeds-united-vs-everton-live-latest-score-goals-and-premier-league-updates.html"
+      },
+      {
+        "label": "Yahoo Sports -- Everton supporters' patience snaps as football's most damning sound heard in away end at Leeds",
+        "url": "https://uk.sports.yahoo.com/news/everton-supporters-patience-snaps-footballs-232606701.html"
+      },
+      {
+        "label": "Yahoo Sports News -- Moyes 'knows Everton DNA' - but can he stop their slump?",
+        "url": "https://sports.yahoo.com/soccer/articles/moyes-knows-everton-dna-stop-235503524.html"
+      },
+      {
+        "label": "WhoScored -- Liverpool-Coventry: Premier League 2026/2027 Statistical Preview",
+        "url": "https://www.whoscored.com/matches/1983708/preview/england-premier-league-2026-2027-liverpool-coventry"
+      },
+      {
+        "label": "ToffeeWeb -- Carabao Cup semi-final dates set as two Everton fixtures changed in the New Year",
+        "url": "https://www.toffeeweb.com/carabao-cup-semi-final-dates-set-as-two-everton-fixtures-changed-in-the-new-year"
+      }
+    ],
+    "featured": true,
+    "players": [],
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ]
+  },
+  {
     "id": 60,
     "title": "Crystal Palace vs Manchester United Preview: Thomas Frank and Pochettino Meet in a Relegation Six-Pointer",
     "type": "Match Preview",
